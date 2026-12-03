@@ -283,7 +283,10 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .mini__m { margin-top: 6px; color: var(--mute); font-size: 12px; }
 .mini--wide { grid-column: 1 / -1; }
 .mini__gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-@media (min-width: 760px) { .mini__gallery { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 760px) {
+  .mini__gallery { grid-template-columns: repeat(4, 1fr); }
+  .mini__gallery--3 { grid-template-columns: repeat(3, 1fr); }
+}
 .mini__gallery img { display: block; width: 100%; height: auto; background: #c9c9c9; }
 
 /* DoseLatch: full-width phone galleries, and the box at a modest size */
