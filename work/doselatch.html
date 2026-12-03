@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="only light">
+  <title>DoseLatch | Andi Naufal</title>
+  <meta name="description" content="DoseLatch: a smart pill box that knows when it's opened, with an iPhone app for schedules, doses and family.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap top__bar">
+      <a href="../index.html">Andi Naufal | Portfolio</a>
+      <nav class="top__nav" aria-label="Work">
+        <a href="alertaapp.html">Alerta</a>
+        <a href="doselatch.html" aria-current="page">DoseLatch</a>
+        <a href="nusatravela.html">NusaTravela</a>
+        <a href="other.html">Other projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="case">
+    <section class="cs-hero">
+      <div class="dateline mono">
+        <span>Case study 02 / 03</span>
+        <span>IoT with an iOS app</span>
+      </div>
+      <h1 class="cs-title"><span>DoseLatch</span></h1>
+      <p class="cs-deck">A smart pill box that knows when it's <em>opened</em>. The iPhone app sets the schedule, the box confirms the dose, and the family can see it.</p>
+
+      <dl class="cs-meta mono">
+        <div><dt>Product</dt><dd>iPhone app and an ESP32 smart pill box</dd></div>
+        <div><dt>Sensor</dt><dd>Reed switch on the lid</dd></div>
+        <div><dt>Sign-in</dt><dd>Sign in with Apple</dd></div>
+        <div><dt>For</dt><dd>People on regular medication, and the family who help them</dd></div>
+      </dl>
+    </section>
+
+    <figure class="dl-gallery">
+      <div class="mini__gallery">
+        <img src="../assets/doselatch/web/01-sign-in.jpg" alt="DoseLatch sign-in screen: Smart Box. Simple Tracking. Safe Family." width="736" height="920" fetchpriority="high">
+        <img src="../assets/doselatch/web/02-home-devices.jpg" alt="DoseLatch home with a connected pill box and today's doses" width="736" height="920">
+        <img src="../assets/doselatch/web/03-home-schedule.jpg" alt="DoseLatch home schedule listing missed doses" width="736" height="920">
+        <img src="../assets/doselatch/web/04-my-medicines.jpg" alt="DoseLatch My Medicines list" width="736" height="920">
+      </div>
+      <figcaption class="cs-figcap mono">Fig. 1: Sign in, the box on Home, today's schedule, and the medicine list.</figcaption>
+    </figure>
+
+    <!-- § 01 Problem -->
+    <section class="cs-block" id="problem">
+      <div class="cs-block__label">
+        <span class="mono">§ 01</span>
+        <h2>The problem</h2>
+      </div>
+      <div class="cs-block__body">
+        <p class="lead">A reminder app can tell you it's time. It can't tell whether you actually opened the box.</p>
+        <p>Many people forget to take medicine on time, especially when they manage several medicines or look after a family member. DoseLatch links the schedule to the box itself: instead of relying on someone tapping "taken", opening the lid is the signal.</p>
+      </div>
+    </section>
+
+    <!-- § 02 How it works -->
+    <section class="cs-block" id="how">
+      <div class="cs-block__label">
+        <span class="mono">§ 02</span>
+        <h2>How it works</h2>
+      </div>
+      <div class="cs-block__body">
+        <ol class="cs-steps">
+          <li><span class="mono">01</span><p><strong>Set a schedule</strong>Daily, weekly or hourly, with a grace period before and after each dose.</p></li>
+          <li><span class="mono">02</span><p><strong>The box knows</strong>An ESP32 with a reed switch notices when the lid opens and sends the event to the app.</p></li>
+          <li><span class="mono">03</span><p><strong>Taken, late or missed</strong>Opened inside the window, the dose counts as taken. If not, DoseLatch sends follow-up reminders, records it as taken late, or marks it missed.</p></li>
+        </ol>
+        <figure class="dl-box">
+          <img src="../assets/doselatch/web/box.jpg" alt="The DoseLatch smart pill box: a clear box of medicine with a latch and a green status light" width="526" height="607" loading="lazy">
+          <figcaption class="cs-figcap mono">Fig. 2: The box. The latch carries the sensor and a status light.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- § 03 Who it's for -->
+    <section class="cs-block" id="family">
+      <div class="cs-block__label">
+        <span class="mono">§ 03</span>
+        <h2>Built around the family</h2>
+      </div>
+      <div class="cs-block__body">
+        <p class="lead">Medicine is often a family job, so a family shares its boxes and schedules.</p>
+        <p>The app is for people who take medicine regularly, family caregivers who help them remember, and older adults whose family helps manage their schedule. Everyone signs in with Apple, then creates a family or joins one with a code.</p>
+      </div>
+    </section>
+
+    <!-- § 04 Screens -->
+    <section class="cs-block" id="screens">
+      <div class="cs-block__label">
+        <span class="mono">§ 04</span>
+        <h2>Screens</h2>
+      </div>
+      <div class="cs-block__body">
+        <p class="lead">Detail, editing, a new schedule, and the profile.</p>
+      </div>
+    </section>
+
+    <figure class="dl-gallery">
+      <div class="mini__gallery">
+        <img src="../assets/doselatch/web/05-medicine-detail.jpg" alt="DoseLatch medicine detail with stock and dose history" width="736" height="920" loading="lazy">
+        <img src="../assets/doselatch/web/06-edit-medicine.jpg" alt="DoseLatch editing a medicine's device, status and stock" width="736" height="920" loading="lazy">
+        <img src="../assets/doselatch/web/07-change-schedule.jpg" alt="DoseLatch changing a schedule to hourly with a grace period" width="736" height="920" loading="lazy">
+        <img src="../assets/doselatch/web/08-profile.jpg" alt="DoseLatch profile with devices, family and settings" width="736" height="920" loading="lazy">
+      </div>
+      <figcaption class="cs-figcap mono">Fig. 3: Medicine detail, editing a medicine, changing to an hourly schedule, and the profile.</figcaption>
+    </figure>
+
+    <a class="cs-next" href="nusatravela.html">
+      <span class="cs-next__label mono">Next case study: 03 / 03</span>
+      <span class="cs-next__title"><span>NusaTravela</span><span aria-hidden="true">→</span></span>
+    </a>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div>
+          <p>Andi Naufal Falah Muhamad</p>
+          <p class="dim"><span class="nc">i</span>OS developer &amp; UI/UX designer</p>
+          <p style="margin-top:20px"><a class="foot__mail" href="mailto:andinaufal0608@gmail.com">andinaufal0608@gmail.com</a></p>
+        </div>
+        <ul>
+          <li><a href="https://linkedin.com/in/andinaufalfm" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://www.behance.net/andinaufal2" target="_blank" rel="noopener">Behance ↗</a></li>
+          <li><a href="https://github.com/sgtandi" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="../assets/cv_andinaufal.pdf" target="_blank" rel="noopener">Résumé ↗</a></li>
+        </ul>
+        <ul>
+          <li><a href="../index.html">All work</a></li>
+          <li><a href="#">Back to top</a></li>
+        </ul>
+      </div>
+      <div class="foot__base"><span>© 2026 Andi Naufal</span><span>Bali / <time data-clock="Asia/Makassar">--:--</time> WITA</span></div>
+    </div>
+  </footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

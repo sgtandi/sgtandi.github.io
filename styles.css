@@ -281,6 +281,15 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .mini__t { margin-top: 14px; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
 .mini__d { margin-top: 4px; max-width: 46ch; }
 .mini__m { margin-top: 6px; color: var(--mute); font-size: 12px; }
+.mini--wide { grid-column: 1 / -1; }
+.mini__gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+@media (min-width: 760px) { .mini__gallery { grid-template-columns: repeat(4, 1fr); } }
+.mini__gallery img { display: block; width: 100%; height: auto; background: #c9c9c9; }
+
+/* DoseLatch: full-width phone galleries, and the box at a modest size */
+.dl-gallery { margin: 0 0 24px; }
+.dl-box { margin: 32px 0 0; max-width: 360px; }
+.dl-box img { display: block; width: 100%; height: auto; background: #f3f3f3; }
 
 .scope { display: grid; gap: var(--gutter); }
 @media (min-width: 760px) { .scope { grid-template-columns: repeat(3, 1fr); } }
