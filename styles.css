@@ -106,17 +106,9 @@ b, strong { font-weight: 600; }
 }
 .toc > li + li { margin-top: 0; }
 .toc__n, .toc__t { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: -0.01em; }
-.toc__sub li + li { border-top: 1px solid var(--rule); }
-.toc__sub a, .toc__sub li > span {
-  display: grid; grid-template-columns: 30px 14px 1fr;
-  padding: 2px 0 8px;
-  font-size: 9.5px; text-transform: uppercase; letter-spacing: 0;
-}
-.toc__sub li + li a { padding-top: 6px; }
-.toc__sub a span:first-child { color: var(--mute); }
+.toc > li:last-child { border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
 @media (max-width: 560px) {
   .toc > li { grid-template-columns: 30px 1fr; }
-  .toc__sub { grid-column: 2; margin: 6px 0 4px; }
 }
 
 /* ---------- Header (case studies): the running head ---------- */
