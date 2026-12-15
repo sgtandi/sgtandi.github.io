@@ -30,9 +30,9 @@ if (reel) {
   const nameEl = now.querySelector('.works__name');
   const note = now.querySelector('.works__note');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let x = 0, last = 0, pinned = null, active = null, filter = 'all';
+  let x = 0, last = 0, pinned = null, active = null, filter = null;
 
-  const matches = (li) => filter === 'all' || li.dataset.tags.split(' ').includes(filter);
+  const matches = (li) => !filter || li.dataset.tags.split(' ').includes(filter);
   const show = (li) => {
     if (li === active) return;
     if (active) active.classList.remove('is-active');
@@ -76,8 +76,9 @@ if (reel) {
 
   const filters = [...document.querySelectorAll('[data-filter]')];
   filters.forEach((btn) => btn.addEventListener('click', () => {
-    filters.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-    filter = btn.dataset.filter;
+    // pick a project to show only its pictures; pick it again to show everything
+    filter = filter === btn.dataset.filter ? null : btn.dataset.filter;
+    filters.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
     items.forEach((li) => li.classList.toggle('is-dim', !matches(li)));
     if (active) active.classList.remove('is-active');
     active = null;
