@@ -88,27 +88,48 @@ b, strong { font-weight: 600; }
 .rows li span + span { color: var(--mute); }
 .rows li span.rows__d { color: var(--ink); margin-top: 4px; max-width: 52ch; }
 
-/* Contents: running head, then a ruled table in the lower right */
-.contents { display: flex; flex-direction: column; }
+/* Works: a slowly moving reel of thumbnails. The one in the middle (or under the cursor)
+   grows, and the large name below follows it. */
 .runhead {
   display: flex; justify-content: space-between; gap: 16px;
   font-size: 10.5px; text-transform: uppercase; letter-spacing: 0;
 }
+.runhead h2 { font: inherit; }
 .runhead--foot { margin-top: 48px; color: var(--mute); }
-.toc {
-  margin: auto 0 0 auto; padding-top: 96px;
-  width: min(100%, 560px);
+.works { display: flex; flex-direction: column; }
+.works__bar { display: flex; gap: 24px; margin-top: 28px; font-size: 11px; text-transform: uppercase; }
+.works__label { color: var(--mute); }
+.works__list { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.works__list button { font: inherit; text-transform: inherit; color: #a6a6a6; background: none; border: 0; padding: 0; cursor: pointer; }
+.works__list button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.works__list button:hover { color: var(--ink); }
+
+.reel {
+  margin: clamp(48px, 10vh, 120px) calc(-1 * var(--side)) 0;
+  overflow: hidden; padding: 24px 0 8px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
 }
-.toc > li {
-  display: grid; grid-template-columns: 42px minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 12px;
-  border-top: 1px solid var(--rule);
-  padding-top: 8px;
+.reel__track { display: flex; align-items: flex-end; gap: 10px; width: max-content; will-change: transform; }
+.reel__item { flex: none; width: clamp(64px, 6.6vw, 104px); transition: width .45s cubic-bezier(.2, .7, .2, 1), opacity .3s; }
+.reel__item.is-active { width: clamp(120px, 13vw, 210px); }
+.reel__item.is-dim { opacity: .18; }
+.reel__item a { display: block; position: relative; }
+.reel__item img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #eee; user-select: none; }
+.reel__n { position: absolute; left: 0; top: -16px; font-size: 9px; color: var(--mute); }
+
+.works__now { display: block; text-align: center; margin-top: clamp(40px, 8vh, 96px); }
+.works__kicker { display: block; font-size: 10.5px; text-transform: uppercase; color: var(--mute); }
+.works__name {
+  display: block; margin-top: 10px;
+  font-size: clamp(48px, 9vw, 150px); font-weight: 500; line-height: .9; letter-spacing: -0.05em; text-transform: uppercase;
 }
-.toc > li + li { margin-top: 0; }
-.toc__n, .toc__t { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: -0.01em; }
-.toc > li:last-child { border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
-@media (max-width: 560px) {
-  .toc > li { grid-template-columns: 30px 1fr; }
+.works__note { display: block; margin-top: 14px; font-size: 11px; text-transform: uppercase; }
+.works__now:hover .works__name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reel { overflow-x: auto; }
+  .reel__item { transition: none; }
 }
 
 /* ---------- Header (case studies): the running head ---------- */

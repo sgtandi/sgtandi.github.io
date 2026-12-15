@@ -25,28 +25,73 @@
       </h1>
     </section>
 
-    <!-- Contents -->
-    <section class="board contents" id="work" aria-labelledby="contents-h">
-      <div class="runhead"><span>Andi Naufal | Portfolio</span><h2 id="contents-h">Contents</h2></div>
+    <!-- Works -->
+    <section class="board works" id="work" aria-labelledby="works-h">
+      <div class="runhead"><span>Andi Naufal | Portfolio</span><h2 id="works-h">Works</h2></div>
 
-      <ol class="toc">
-        <li>
-          <span class="toc__n">01</span>
-          <a class="toc__t" href="work/alertaapp.html">Alerta</a>
-        </li>
-        <li>
-          <span class="toc__n">02</span>
-          <a class="toc__t" href="work/doselatch.html">DoseLatch</a>
-        </li>
-        <li>
-          <span class="toc__n">03</span>
-          <a class="toc__t" href="work/nusatravela.html">NusaTravela</a>
-        </li>
-        <li>
-          <span class="toc__n">04</span>
-          <a class="toc__t" href="work/other.html">Other projects</a>
-        </li>
-      </ol>
+      <div class="works__bar">
+        <span class="works__label">Type</span>
+        <ul class="works__list" aria-label="Filter works by type">
+          <li><button type="button" data-filter="all" aria-pressed="true">All</button></li>
+          <li><button type="button" data-filter="ios" aria-pressed="false">iOS app</button></li>
+          <li><button type="button" data-filter="iot" aria-pressed="false">IoT</button></li>
+          <li><button type="button" data-filter="research" aria-pressed="false">UX research</button></li>
+          <li><button type="button" data-filter="side" aria-pressed="false">Side projects</button></li>
+        </ul>
+      </div>
+
+      <div class="reel" aria-label="Projects">
+        <ul class="reel__track">
+          <li class="reel__item" data-tags="ios research" data-n="01" data-name="Alerta" data-note="On a run, the alert on the armband">
+            <a href="work/alertaapp.html"><span class="reel__n">01</span><img src="assets/works/alerta-run.jpg" alt="Alerta: On a run, the alert on the armband" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="ios research" data-n="01" data-name="Alerta" data-note="Welcome">
+            <a href="work/alertaapp.html"><span class="reel__n">01</span><img src="assets/works/alerta-welcome.jpg" alt="Alerta: Welcome" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="ios research" data-n="01" data-name="Alerta" data-note="Countdown before a run">
+            <a href="work/alertaapp.html"><span class="reel__n">01</span><img src="assets/works/alerta-countdown.jpg" alt="Alerta: Countdown before a run" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="ios research" data-n="01" data-name="Alerta" data-note="On the handlebars">
+            <a href="work/alertaapp.html"><span class="reel__n">01</span><img src="assets/works/alerta-cycle.jpg" alt="Alerta: On the handlebars" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="ios iot" data-n="02" data-name="DoseLatch" data-note="The smart pill box">
+            <a href="work/doselatch.html"><span class="reel__n">02</span><img src="assets/works/doselatch-box.jpg" alt="DoseLatch: The smart pill box" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="ios iot" data-n="02" data-name="DoseLatch" data-note="Sign in">
+            <a href="work/doselatch.html"><span class="reel__n">02</span><img src="assets/works/doselatch-signin.jpg" alt="DoseLatch: Sign in" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="ios iot" data-n="02" data-name="DoseLatch" data-note="Home and today's doses">
+            <a href="work/doselatch.html"><span class="reel__n">02</span><img src="assets/works/doselatch-home.jpg" alt="DoseLatch: Home and today's doses" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="research" data-n="03" data-name="NusaTravela" data-note="Destination detail">
+            <a href="work/nusatravela.html"><span class="reel__n">03</span><img src="assets/works/nusa-destination.jpg" alt="NusaTravela: Destination detail" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="research" data-n="03" data-name="NusaTravela" data-note="Home">
+            <a href="work/nusatravela.html"><span class="reel__n">03</span><img src="assets/works/nusa-home.jpg" alt="NusaTravela: Home" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="research" data-n="03" data-name="NusaTravela" data-note="Booking">
+            <a href="work/nusatravela.html"><span class="reel__n">03</span><img src="assets/works/nusa-booking.jpg" alt="NusaTravela: Booking" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="side ios" data-n="04" data-name="Other projects" data-note="Qourt">
+            <a href="work/other.html"><span class="reel__n">04</span><img src="assets/works/other-qourt.jpg" alt="Other projects: Qourt" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="side ios" data-n="04" data-name="Other projects" data-note="Spendify">
+            <a href="work/other.html"><span class="reel__n">04</span><img src="assets/works/other-spendify.jpg" alt="Other projects: Spendify" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="side" data-n="04" data-name="Other projects" data-note="Remunerasi Pegawai">
+            <a href="work/other.html"><span class="reel__n">04</span><img src="assets/works/other-remunerasi.jpg" alt="Other projects: Remunerasi Pegawai" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+          <li class="reel__item" data-tags="side" data-n="04" data-name="Other projects" data-note="adiClub">
+            <a href="work/other.html"><span class="reel__n">04</span><img src="assets/works/other-adiclub.jpg" alt="Other projects: adiClub" width="520" height="650" loading="lazy" draggable="false"></a>
+          </li>
+        </ul>
+      </div>
+
+      <a class="works__now" href="work/alertaapp.html" aria-live="polite">
+        <span class="works__kicker">Project <span class="works__num">01</span></span>
+        <span class="works__name">Alerta</span>
+        <span class="works__note">On a run, the alert on the armband</span>
+      </a>
 
       <div class="runhead runhead--foot"><span>© 2026 Andi Naufal</span></div>
     </section>
