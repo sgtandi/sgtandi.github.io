@@ -35,6 +35,7 @@
       <p class="cs-deck">A smart pill box that knows when it's <em>opened</em>. The iPhone app sets the schedule, the box confirms the dose, and the family can see it.</p>
 
       <dl class="cs-meta mono">
+        <div><dt>My role</dt><dd>Design, in IoTeam with four developers</dd></div>
         <div><dt>Product</dt><dd>iPhone app and an ESP32 smart pill box</dd></div>
         <div><dt>Sensor</dt><dd>Reed switch on the lid</dd></div>
         <div><dt>Sign-in</dt><dd>Sign in with Apple</dd></div>
@@ -60,14 +61,61 @@
       </div>
       <div class="cs-block__body">
         <p class="lead">A reminder app can tell you it's time. It can't tell whether you actually opened the box.</p>
-        <p>Many people forget to take medicine on time, especially when they manage several medicines or look after a family member. DoseLatch links the schedule to the box itself: instead of relying on someone tapping "taken", opening the lid is the signal.</p>
+        <p>Many people forget to take medicine on time, especially when they manage several medicines or look after a family member. In most homes the job lands on one worried relative, who ends up texting and calling to ask: "Did you take your pills today?" That turns a simple health routine into daily friction for both of them.</p>
+        <p>Reminder apps only move the problem. They still depend on the person remembering to tap "taken", and the family still has to take their word for it.</p>
       </div>
     </section>
 
-    <!-- § 02 How it works -->
-    <section class="cs-block" id="how">
+    <!-- § 02 Options -->
+    <section class="cs-block" id="options">
       <div class="cs-block__label">
         <span class="mono">§ 02</span>
+        <h2>The options</h2>
+      </div>
+      <div class="cs-block__body">
+        <p class="lead">What should count as proof that a dose was taken?</p>
+        <div class="table-scroll">
+        <table class="cs-table cs-table--wide">
+          <thead class="mono"><tr><th scope="col">Option</th><th scope="col">What we'd gain</th><th scope="col">What we'd give up</th><th scope="col">Risk</th></tr></thead>
+          <tbody>
+            <tr><td>An app with a "taken" button</td><td>No hardware. Quick to build and easy to try.</td><td>Proof. It records a tap, not a dose.</td><td>The family keeps asking, because a tap is easy to forget or fake.</td></tr>
+            <tr class="is-chosen"><td>A box that notices when its lid opens<span class="cs-pick mono">Chosen</span></td><td>Opening the box is the record. Nobody has to remember to log anything, or even have a phone in the room.</td><td>Certainty about the pill: it knows the lid opened, not what was swallowed.</td><td>Two medicines in one box could be confused.</td></tr>
+            <tr><td>Sensors for each compartment, or pill recognition</td><td>Knows which pill was taken.</td><td>Time and cost: more hardware, more pairing, more to break.</td><td>Too much to build and test in one challenge.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="mono cs-sub">How the box connects</p>
+        <div class="table-scroll">
+        <table class="cs-table cs-table--wide">
+          <thead class="mono"><tr><th scope="col">Option</th><th scope="col">What we'd gain</th><th scope="col">What we'd give up</th><th scope="col">Risk</th></tr></thead>
+          <tbody>
+            <tr class="is-chosen"><td>Bluetooth to set it up, then Wi-Fi<span class="cs-pick mono">Chosen</span></td><td>Set up from the phone, nearby. After that, the box reports on its own.</td><td>Smart-home integration.</td><td>Setup can fail, so it needs clear retry and help screens.</td></tr>
+            <tr><td>Matter</td><td>Works with other smart-home apps.</td><td>Time: more to build.</td><td>Scope grows past the timeline.</td></tr>
+            <tr><td>Apple Home (HomeKit)</td><td>Native to the iPhone.</td><td>Speed: a commercial accessory needs Apple certification.</td><td>Launch depends on someone else's approval.</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- § 03 Decision -->
+    <section class="cs-block" id="decision">
+      <div class="cs-block__label">
+        <span class="mono">§ 03</span>
+        <h2>The decision</h2>
+      </div>
+      <div class="cs-block__body">
+        <p class="lead">Let the box be the signal, and be honest about what it can't see.</p>
+        <p>The lid sensor was the only option that took the job off the patient's memory and the family's trust at the same time, and it fitted what we could build and test. Its weakness is real: an open lid isn't a swallowed pill. So the design treats it as what it is, a box-confirmed dose, and keeps a one-tap confirmation as a fallback.</p>
+        <p>Bluetooth and Wi-Fi won over Matter and HomeKit for the same reason: they let us get a working box into people's hands without waiting on certification. The smart-home routes stay open for later.</p>
+        <p>The same thinking carried into the interface. Reminders use orange, not red. Orange draws the eye with some urgency but still feels warm, while red stays for errors and missed doses. A reminder shouldn't feel like an alarm.</p>
+      </div>
+    </section>
+
+    <!-- § 03.1 How it works -->
+    <section class="cs-block" id="how">
+      <div class="cs-block__label">
+        <span class="mono">§ 03.1</span>
         <h2>How it works</h2>
       </div>
       <div class="cs-block__body">
@@ -83,10 +131,10 @@
       </div>
     </section>
 
-    <!-- § 03 Who it's for -->
+    <!-- § 03.2 Who it's for -->
     <section class="cs-block" id="family">
       <div class="cs-block__label">
-        <span class="mono">§ 03</span>
+        <span class="mono">§ 03.2</span>
         <h2>Built around the family</h2>
       </div>
       <div class="cs-block__body">
@@ -95,10 +143,10 @@
       </div>
     </section>
 
-    <!-- § 04 Screens -->
+    <!-- § 03.3 Screens -->
     <section class="cs-block" id="screens">
       <div class="cs-block__label">
-        <span class="mono">§ 04</span>
+        <span class="mono">§ 03.3</span>
         <h2>Screens</h2>
       </div>
       <div class="cs-block__body">
@@ -114,6 +162,30 @@
       </div>
       <figcaption class="cs-figcap mono">Fig. 3: Changing to an hourly schedule, editing a medicine, and the profile.</figcaption>
     </figure>
+
+    <!-- § 04 Outcome -->
+    <section class="cs-block" id="outcome">
+      <div class="cs-block__label">
+        <span class="mono">§ 04</span>
+        <h2>The outcome</h2>
+      </div>
+      <div class="cs-block__body">
+        <p class="lead">A working pair: the iPhone app and the box, talking to a live backend.</p>
+        <table class="cs-table">
+          <tbody>
+            <tr><th scope="row" class="mono">What changed</th><td>A dose no longer depends on someone remembering to log it. Opening the box records it, and the whole family sees the same schedule and status. The app works in English and Indonesian, in light and dark mode.</td></tr>
+            <tr><th scope="row" class="mono">My part</th><td>I designed the app's screens and its design system: the colours and why, the type scale, a 4-point spacing grid, and components with every state, from default to loading and error.</td></tr>
+            <tr><th scope="row" class="mono">Measuring it</th><td>DoseLatch is a prototype, so there are no usage numbers yet. The next step is testing with families, starting with whether people can pair a box and trust what the log says.</td></tr>
+          </tbody>
+        </table>
+        <p class="mono cs-sub">What I learned</p>
+        <ol class="cs-steps">
+          <li><span class="mono">01</span><p><strong>Name what the sensor really knows</strong>"Box opened" and "pill taken" aren't the same thing, and the interface shouldn't pretend they are.</p></li>
+          <li><span class="mono">02</span><p><strong>Design for two people at once</strong>The patient wants to be left alone. The caregiver wants to know. The shared schedule has to serve both.</p></li>
+          <li><span class="mono">03</span><p><strong>Colour carries tone</strong>The same reminder in red reads as a scolding. In orange it reads as a nudge.</p></li>
+        </ol>
+      </div>
+    </section>
 
     <a class="cs-next" href="nusatravela.html">
       <span class="cs-next__label mono">Next case study: 03 / 03</span>

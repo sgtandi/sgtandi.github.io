@@ -198,6 +198,11 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .cs-table th, .cs-table td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
 .cs-table tr:last-child > * { border-bottom: 1px solid var(--line); }
 .cs-table th { font-weight: 400; color: var(--mute); font-size: 12px; }
+/* options tables: the chosen row */
+.cs-sub { margin: 28px 0 8px; color: var(--mute); font-size: 12px; }
+.cs-table .is-chosen td { color: var(--ink); }
+.cs-table .is-chosen td:first-child { padding-left: 12px; box-shadow: inset 3px 0 0 var(--ink); font-weight: 600; }
+.cs-pick { display: block; margin-top: 6px; font-size: 11px; font-weight: 400; color: var(--mute); }
 
 /* timeline */
 .timeline-grid { display: grid; grid-template-columns: repeat(6, minmax(110px, 1fr)); border: 1px solid var(--line); overflow-x: auto; }
