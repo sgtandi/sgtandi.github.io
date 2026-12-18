@@ -167,6 +167,10 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .cs-cover { margin: 0 0 24px; }
 .cs-cover--crop img { object-fit: cover; padding: 0; object-position: 72% 50%; }
 @media (min-width: 960px) { .cs-cover { width: 66%; } }
+/* presentation boards: shown whole, no frame */
+.cs-cover--board img, .plate--board img { aspect-ratio: auto; padding: 0; border: 0 !important; object-fit: initial; }
+@media (min-width: 960px) { .cs-cover--board { width: 100%; } }
+.plate--board + .plate--board { margin-top: 24px; }
 .cs-figcap { margin-top: 8px; color: var(--mute); font-size: 12px; text-transform: none; letter-spacing: 0; }
 
 .cs-block {
