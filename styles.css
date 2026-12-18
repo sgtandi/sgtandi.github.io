@@ -294,6 +294,15 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .mini__d { margin-top: 4px; max-width: 46ch; }
 .mini__m { margin-top: 6px; color: var(--mute); font-size: 12px; }
 .mini--wide { grid-column: 1 / -1; }
+.mini__img--board { background: none; }
+.mini__boards { display: grid; gap: 24px var(--gutter); margin-top: 32px; }
+.mini__boards img { display: block; width: 100%; height: auto; }
+.mini__boards figcaption { margin-top: 8px; color: var(--mute); font-size: 12px; }
+@media (min-width: 760px) {
+  .mini--feature { display: grid; grid-template-columns: 1.4fr 1fr; gap: 0 var(--gutter); align-items: start; }
+  .mini--feature .mini__body .mini__t { margin-top: 0; }
+  .mini__boards { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+}
 .mini__pod { margin-top: 16px; border-top: 1px solid var(--line); }
 .mini__pod > div { display: grid; grid-template-columns: 76px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .mini__pod dt { color: var(--mute); font-size: 12px; padding-top: 2px; }

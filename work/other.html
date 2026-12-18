@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261218d">
+  <link rel="stylesheet" href="../styles.css?v=20261218e">
 </head>
 <body>
 
@@ -62,17 +62,23 @@
         </dl>
       </article>
 
-      <article class="mini reveal" id="spendify">
-        <div class="mini__img"><img src="../assets/other/spendify.png" alt="Spendify app icon: a dark card with a gold chip" width="800" height="800" loading="lazy"></div>
+      <article class="mini mini--wide mini--feature reveal" id="spendify">
+        <div class="mini__img mini__img--board"><img src="../assets/other/spendify-cover.jpg" alt="Spendify cover: 'Snap the receipt. Skip the typing.' beside the home screen and a scanned receipt on two iPhones, with the app's 3D objects: a receipt, a mug, a card and popcorn." width="1600" height="1200" loading="lazy"></div>
+        <div class="mini__body">
         <h2 class="mini__t">Spendify</h2>
         <p class="mini__d">An expense tracker that reads your receipts for you.</p>
-        <p class="mini__m mono">iPhone</p>
+        <p class="mini__m mono">iPhone · SwiftUI</p>
         <dl class="mini__pod">
           <div><dt class="mono">Problem</dt><dd>Typing in every receipt is the reason most people stop tracking their spending.</dd></div>
           <div><dt class="mono">Options</dt><dd>Manual entry only, cloud AI to read receipts, or text recognition on the iPhone.</dd></div>
           <div><dt class="mono">Decision</dt><dd>Scan on the iPhone by default, so receipts stay private and it works offline. Adding your own Gemini key gives better reading, and it falls back to on-device if that fails. Either way you review the items before anything is saved.</dd></div>
           <div><dt class="mono">Outcome</dt><dd>A working app that turns a photo of a receipt into an expense with its line items. I designed and built it on my own.</dd></div>
         </dl>
+        </div>
+        <div class="mini__boards">
+          <figure><img src="../assets/other/spendify-flow.jpg" alt="Three steps on three iPhones: Scan Receipt with camera, library or sample; the Receipt Breakdown with shop, total, category and three items; and the home screen with totals and a category breakdown." width="1600" height="1200" loading="lazy"><figcaption class="mono">From paper to expense: scan, check what it read, see where it went.</figcaption></figure>
+          <figure><img src="../assets/other/spendify-grid.jpg" alt="Ten Spendify screens: splash, three onboarding steps, empty home, new entry, receipt breakdown, transactions, home and profile." width="1600" height="1200" loading="lazy"><figcaption class="mono">Onboarding, manual entry, scanning, insights and settings. Captured from the app in the simulator.</figcaption></figure>
+        </div>
       </article>
 
       <article class="mini reveal" id="activandi">
@@ -131,6 +137,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=20261218d" defer></script>
+  <script src="../script.js?v=20261218e" defer></script>
 </body>
 </html>
