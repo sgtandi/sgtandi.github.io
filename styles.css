@@ -268,6 +268,9 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 
 .screens { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
 .screens li { border: 1px solid var(--line); padding: 10px; aspect-ratio: 1 / 1; display: flex; align-items: flex-end; font-size: 12px; }
+.screens--shots li { aspect-ratio: auto; flex-direction: column; align-items: stretch; padding: 0 0 10px; overflow: hidden; }
+.screens--shots img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; margin-bottom: 10px; }
+.screens--shots span { padding: 0 10px; }
 
 .todo { border: 1px dashed var(--mute); padding: 12px; color: var(--mute); font-size: 12px; text-transform: none; letter-spacing: 0; }
 
