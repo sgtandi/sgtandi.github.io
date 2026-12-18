@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261218i">
+  <link rel="stylesheet" href="../styles.css?v=20261218j">
 </head>
 <body>
 
@@ -56,17 +56,21 @@
       </article>
 
       <article class="mini mini--wide mini--feature reveal" id="remunerasi">
-        <div class="mini__img mini__img--top"><img src="../assets/other/remunerasi.jpg" alt="Remunerasi Puskesmas dashboard for a pay period" width="1440" height="903" loading="lazy"></div>
+        <div class="mini__img mini__img--board"><img src="../assets/other/remunerasi-cover.jpg" alt="Remunerasi Puskesmas cover: the name in teal beside two browser windows, the November 2026 pay period for Puskesmas Jatirejo and a staff member's own pay of Rp 1,311,078, with three features: each Puskesmas enters its own data, it is verified, funded and signed off in order, and every change is kept in an audit trail." width="1600" height="1200" loading="lazy"></div>
         <div class="mini__body">
         <h2 class="mini__t">Remunerasi Pegawai</h2>
         <p class="mini__d">Calculating and checking staff pay for Puskesmas in Kabupaten Mojokerto.</p>
-        <p class="mini__m mono">Web app</p>
+        <p class="mini__m mono">Web app · Laravel · Filament</p>
         <dl class="mini__pod">
           <div><dt class="mono">Problem</dt><dd>Pay for about 1,000 staff across 27 Puskesmas was worked out in one Excel workbook. Every Puskesmas fed it by hand, and a single changed row could shift everyone's share.</dd></div>
           <div><dt class="mono">Options</dt><dd>Keep improving the workbook, or replace it with a web system. For the system: Laravel, Django, or a React framework.</dd></div>
-          <div><dt class="mono">Decision</dt><dd>A web system where each Puskesmas enters its own data, a verifier checks it and the head signs off. Laravel and Filament won because local vendors and government IT teams can maintain them after the first builder leaves.</dd></div>
+          <div><dt class="mono">Decision</dt><dd>A web system that follows the sign-off chain the workbook hid: each Puskesmas enters its own data, a verifier checks it row by row, finance confirms the funds and the head makes it final. Dinkes keeps the rules as versioned settings. Laravel and Filament won because local vendors and government IT teams can maintain them after the first builder leaves.</dd></div>
           <div><dt class="mono">Outcome</dt><dd>Every planned feature runs on sample data, and results must match the workbook to the rupiah. Next is a pilot at one Puskesmas, run side by side with Excel for a month.</dd></div>
         </dl>
+        </div>
+        <div class="mini__boards">
+          <figure><img src="../assets/other/remunerasi-chain.jpg" alt="Four browser windows: the admin's period checklist, the verifier approving rows, finance confirming the pool and a BPJS claim, and the head of the Puskesmas about to sign off the November 2026 period." width="1600" height="1200" loading="lazy"><figcaption class="mono">Each pay period moves from admin to verifier to finance to the head of the Puskesmas.</figcaption></figure>
+          <figure><img src="../assets/other/remunerasi-rules.jpg" alt="Four browser windows: a CSV import preview flagging a bad row, the Dinkes rule parameters for the 2026 final report, a staff member's own pay breakdown, and the audit trail of changes." width="1600" height="1200" loading="lazy"><figcaption class="mono">Imports catch mistakes, Dinkes owns the rules, and every change is recorded.</figcaption></figure>
         </div>
       </article>
 
@@ -171,6 +175,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=20261218i" defer></script>
+  <script src="../script.js?v=20261218j" defer></script>
 </body>
 </html>
