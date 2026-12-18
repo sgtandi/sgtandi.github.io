@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261218e">
+  <link rel="stylesheet" href="../styles.css?v=20261218g">
 </head>
 <body>
 
@@ -81,21 +81,46 @@
         </div>
       </article>
 
-      <article class="mini reveal" id="activandi">
-        <div class="mini__img mini__img--fit"><img src="../assets/other/activandi.jpg" alt="Activandi home screen listing daily activities" width="638" height="1200" loading="lazy"></div>
+      <article class="mini mini--wide mini--feature reveal" id="pelooks">
+        <div class="mini__img mini__img--board"><img src="../assets/other/pelooks-cover.jpg" alt="Pelooks cover: the name in pink beside the to-do list and the streak path on two iPhones, with three features: daily streaks that unlock badges, a milestone path, and a Spontaneity button that checks your day first." width="1600" height="1200" loading="lazy"></div>
+        <div class="mini__body">
+        <h2 class="mini__t">Pelooks</h2>
+        <p class="mini__d">A to-do app that keeps an Academy friend consistent, and leaves room for spontaneity.</p>
+        <p class="mini__m mono">iPhone · Figma concept · Apple Developer Academy, Challenge 1</p>
+        <dl class="mini__pod">
+          <div><dt class="mono">Problem</dt><dd>The brief was to help an Academy friend. Ours, Pelangi, wanted to stay consistent with her daily tasks without the day feeling rigid.</dd></div>
+          <div><dt class="mono">Options</dt><dd>A plain to-do list, a habit tracker that counts streaks, or a journey where streaks move you along a path and unlock rewards.</dd></div>
+          <div><dt class="mono">Decision</dt><dd>A milestone path where daily streaks unlock badges, plus a Spontaneity button. Before it adds anything, it checks the day: "Turns out you can!" when there's room, "Your schedule is full" when there isn't.</dd></div>
+          <div><dt class="mono">Outcome</dt><dd>A high-fidelity prototype in Figma, presented with our team of six to mentors Darma and Javier. It isn't built yet.</dd></div>
+        </dl>
+        </div>
+        <div class="mini__boards">
+          <figure><img src="../assets/other/pelooks-flow.jpg" alt="Four steps on four iPhones: the day's tasks; the 'Turns out you can!' popup offering a spontaneous activity until 11 PM; the 'Your schedule is full today!' popup; and the list with the spontaneous activity added." width="1600" height="1200" loading="lazy"><figcaption class="mono">The Spontaneity button checks the day before adding anything.</figcaption></figure>
+          <figure><img src="../assets/other/pelooks-path.jpg" alt="Four steps on four iPhones: the Complete your Streak sheet, the streak path with a 4-day streak, the Unlock the Bronze Badge popup, and the profile with badges and progress." width="1600" height="1200" loading="lazy"><figcaption class="mono">Streaks become a path with badges, and the profile shows the progress.</figcaption></figure>
+        </div>
+      </article>
+      <article class="mini mini--wide mini--feature reveal" id="activandi">
+        <div class="mini__img mini__img--board"><img src="../assets/other/activandi-cover.jpg" alt="Activandi cover: the name beside the activities list and the journal on two iPhones, with three features: a card and a log for every activity, a journal with moods and categories, and a streak with a mood breakdown." width="1600" height="1200" loading="lazy"></div>
+        <div class="mini__body">
         <h2 class="mini__t">Activandi</h2>
-        <p class="mini__d">Daily activities and a journal to keep up with them.</p>
-        <p class="mini__m mono">iPhone · 2026</p>
+        <p class="mini__d">Daily activities and a journal, so each day leaves something to look back on.</p>
+        <p class="mini__m mono">iPhone · SwiftUI · Apple Developer Academy, Challenge 0</p>
         <dl class="mini__pod">
           <div><dt class="mono">Problem</dt><dd>Daily habits slip when nothing shows you how the day went.</dd></div>
           <div><dt class="mono">Options</dt><dd>A plain checklist of activities, or a journal you write in each day.</dd></div>
-          <div><dt class="mono">Decision</dt><dd>Both on one screen: a list of the day's activities to tick off, beside a journal entry for reflecting on it.</dd></div>
-          <div><dt class="mono">Outcome</dt><dd>My first iPhone app at the Apple Developer Academy, designed and built on my own as the opening challenge.</dd></div>
+          <div><dt class="mono">Decision</dt><dd>Both, as two tabs. Activities gives each habit a card, a note on what to record and its own log. Journal holds reflections with a mood and a category, plus a streak and a mood breakdown.</dd></div>
+          <div><dt class="mono">Outcome</dt><dd>My first iPhone app at the Apple Developer Academy, designed and built on my own in SwiftUI as the opening challenge.</dd></div>
         </dl>
+        </div>
+        <div class="mini__boards">
+          <figure><img src="../assets/other/activandi-activities.jpg" alt="Four iPhones: the activities list, then Clean Room and Kitchen, Pray 5 Times a Day and Cook for Iftar, each with a photo, a note on what to record and an activity log." width="1600" height="1200" loading="lazy"><figcaption class="mono">Activities: every habit has a note on what to record and its own log.</figcaption></figure>
+          <figure><img src="../assets/other/activandi-journal.jpg" alt="Four iPhones: the journal with a day streak and mood breakdown, the new entry form with mood and category, the searchable list of reflections, and one reflection opened." width="1600" height="1200" loading="lazy"><figcaption class="mono">Journal: write with a mood and a category, then search or filter it later.</figcaption></figure>
+        </div>
       </article>
 
-      <article class="mini reveal" id="adiclub">
+      <article class="mini mini--wide mini--feature reveal" id="adiclub">
         <div class="mini__img mini__img--fit"><img src="../assets/adiclub/pass-level-2.png" alt="adiClub level 2 pass in Apple Wallet, orange with white type" width="686" height="1006" loading="lazy"></div>
+        <div class="mini__body">
         <h2 class="mini__t">adiClub</h2>
         <p class="mini__d">Membership passes for Apple Wallet, where the colour shows your level.</p>
         <p class="mini__m mono">Apple Wallet · Concept, not affiliated with adidas</p>
@@ -105,6 +130,7 @@
           <div><dt class="mono">Decision</dt><dd>An Apple Wallet pass whose colour changes with your level, so you can tell your level at a glance, even from the Lock Screen.</dd></div>
           <div><dt class="mono">Outcome</dt><dd>A design concept with a pass for each level. It isn't built or affiliated with adidas.</dd></div>
         </dl>
+        </div>
       </article>
     </section>
 
@@ -137,6 +163,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=20261218e" defer></script>
+  <script src="../script.js?v=20261218g" defer></script>
 </body>
 </html>
