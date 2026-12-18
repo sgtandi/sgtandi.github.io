@@ -289,6 +289,8 @@ main.case { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .mini__img { aspect-ratio: 4 / 3; overflow: hidden; background: #f3f3f3; }
 .mini__img img { width: 100%; height: 100%; object-fit: cover; }
 .mini__img--top img { object-position: top left; }
+.mini--feature .mini__img--top { aspect-ratio: auto; }
+.mini--feature .mini__img--top img { height: auto; }
 .mini__img--fit img { object-fit: contain; padding: 24px 0; }
 .mini__t { margin-top: 14px; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
 .mini__d { margin-top: 4px; max-width: 46ch; }

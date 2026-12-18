@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261218g">
+  <link rel="stylesheet" href="../styles.css?v=20261218i">
 </head>
 <body>
 
@@ -36,21 +36,28 @@
     </section>
 
     <section class="minis" aria-label="Projects">
-      <article class="mini reveal" id="qourt">
-        <div class="mini__img"><img src="../assets/other/qourt.jpg" alt="Qourt live match screen on an iPhone, next to an Apple Watch" width="1100" height="880" loading="lazy"></div>
+      <article class="mini mini--wide mini--feature reveal" id="qourt">
+        <div class="mini__img mini__img--board"><img src="../assets/other/qourt-cover.jpg" alt="Qourt cover: the name in green beside an iPad scoreboard, the Wednesday Sesh queue on an iPhone and a score on an Apple Watch, with three features: queues and courts for the host, joining with a QR code and no account, and a courtside scoreboard on iPad and Watch." width="1600" height="1200" loading="lazy"></div>
+        <div class="mini__body">
         <h2 class="mini__t">Qourt</h2>
         <p class="mini__d">Court rotations, queues and live scoreboards for badminton open play.</p>
-        <p class="mini__m mono">iPhone · Apple Watch · 2026</p>
+        <p class="mini__m mono">iPhone · iPad · Apple Watch · 2026</p>
         <dl class="mini__pod">
           <div><dt class="mono">Problem</dt><dd>Open play runs on a whiteboard or a pegboard. The admin manages the line all session instead of playing, and players never quite know when it's their turn or which court to go to.</dd></div>
           <div><dt class="mono">Options</dt><dd>Invent a simpler rotation of our own, or support the formats clubs already use. Make everyone install the app, or let guests join from a browser.</dd></div>
-          <div><dt class="mono">Decision</dt><dd>Five rotation formats admins already know, so it fits how people play. A QR code or link lets anyone join from a browser with no account, and the Watch shows only the court, time left and whose turn it is.</dd></div>
-          <div><dt class="mono">Outcome</dt><dd>iPhone and Watch apps with live queues, courts, brackets and scores, shown at the Academy exhibition. Success means admins leaving the whiteboard behind and coming back for a second game.</dd></div>
+          <div><dt class="mono">Decision</dt><dd>Formats admins already know, from manual to king of the court, so it fits how people play. A QR code, join code or link lets anyone join with no account. At the court, an iPad becomes a scoreboard both sides can read, and the Watch scores with a tap.</dd></div>
+          <div><dt class="mono">Outcome</dt><dd>Live queues, courts and scores across iPhone, iPad and Apple Watch, shown at the Academy exhibition. Success means admins leaving the whiteboard behind and coming back for a second game.</dd></div>
         </dl>
+        </div>
+        <div class="mini__boards">
+          <figure><img src="../assets/other/qourt-host.jpg" alt="Four iPhones: choosing to join as host or member, the Create new game form with game formats, Invite Players with a QR code and join code, and the Wednesday Sesh with two courts and a queue of three." width="1600" height="1200" loading="lazy"><figcaption class="mono">On iPhone, the host goes from setup to a full queue in four screens.</figcaption></figure>
+          <figure><img src="../assets/other/qourt-court.jpg" alt="An iPad scoreboard split blue and red showing 0 to 0, beside four Apple Watch screens: scores of 0-0, 1-0 and 2-0, and Match Options with undo, swap sides, reset and a 21-point limit." width="1600" height="1200" loading="lazy"><figcaption class="mono">At the court, the iPad shows the score and the Watch keeps it.</figcaption></figure>
+        </div>
       </article>
 
-      <article class="mini reveal" id="remunerasi">
+      <article class="mini mini--wide mini--feature reveal" id="remunerasi">
         <div class="mini__img mini__img--top"><img src="../assets/other/remunerasi.jpg" alt="Remunerasi Puskesmas dashboard for a pay period" width="1440" height="903" loading="lazy"></div>
+        <div class="mini__body">
         <h2 class="mini__t">Remunerasi Pegawai</h2>
         <p class="mini__d">Calculating and checking staff pay for Puskesmas in Kabupaten Mojokerto.</p>
         <p class="mini__m mono">Web app</p>
@@ -60,6 +67,7 @@
           <div><dt class="mono">Decision</dt><dd>A web system where each Puskesmas enters its own data, a verifier checks it and the head signs off. Laravel and Filament won because local vendors and government IT teams can maintain them after the first builder leaves.</dd></div>
           <div><dt class="mono">Outcome</dt><dd>Every planned feature runs on sample data, and results must match the workbook to the rupiah. Next is a pilot at one Puskesmas, run side by side with Excel for a month.</dd></div>
         </dl>
+        </div>
       </article>
 
       <article class="mini mini--wide mini--feature reveal" id="spendify">
@@ -163,6 +171,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=20261218g" defer></script>
+  <script src="../script.js?v=20261218i" defer></script>
 </body>
 </html>
