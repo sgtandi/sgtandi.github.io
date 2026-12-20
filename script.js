@@ -88,7 +88,7 @@ if (wave) {
     if (best !== upI) {
       upI = best;
       all.forEach((c, i) => c.classList.toggle('is-up', i % n === upI));
-      const row = Math.min(upI, 3);
+      const row = Math.min(upI, 4);
       if (row !== onRow) { onRow = row; tocRows.forEach((r, i) => r.classList.toggle('is-on', i === row)); }
     }
     requestAnimationFrame(frame);

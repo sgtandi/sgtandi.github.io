@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="only light">
+  <title>Qourt | Andi Naufal</title>
+  <meta name="description" content="Qourt, a case study for a badminton app that runs the queue, the courts and the score across iPhone, iPad and Apple Watch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261220r">
+  <link rel="stylesheet" href="qourt.css?v=6">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap top__bar">
+      <a href="../index.html">Andi Naufal | Portfolio</a>
+      <nav class="top__nav" aria-label="Work">
+        <a href="alertaapp.html">Alerta</a>
+        <a href="doselatch.html">DoseLatch</a>
+        <a href="qourt.html" aria-current="page">Qourt</a>
+        <a href="nusatravela.html">NusaTravela</a>
+        <a href="other.html">Other projects</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="case q">
+    <section class="q-hero">
+      <div class="dateline mono"><span>Case study 03 / 04</span><span>iPhone, iPad and Apple Watch</span><span>2026</span></div>
+      <h1 class="q-sr">Qourt</h1>
+      <div class="q-cover">
+        <svg class="q-word" viewBox="0 0 1010 352" fill="none" stroke="#fff" stroke-width="66" aria-hidden="true"><rect x="33" y="89" width="154" height="158" rx="76"/><path d="M187 160V350"/><rect x="269" y="89" width="154" height="158" rx="76"/><path d="M505 56V171a77 77 0 0 0 154 0V56"/><path d="M741 280V166a77 77 0 0 1 77-77h14"/><path d="M889 0V176a71 71 0 0 0 71 71h8"/><path d="M856 89h112" stroke="#f63f00"/></svg>
+        <div class="q-cover__card">
+          <p class="q-cover__top">Badminton queue and scoring app<br>Andi Naufal</p>
+          <div class="q-cover__txt">
+            <img src="../assets/qourt/icon.webp" alt="Qourt app icon" width="640" height="640">
+            <p>Everyone knows who’s up next</p>
+            <p>Qourt runs a badminton session from the host’s iPhone: the queue, the courts and the score.</p>
+          </div>
+          <img class="q-cover__hand" src="../assets/qourt/hand-phone.webp" alt="A hand holding an iPhone with Qourt open on Wednesday Sesh: two courts and a queue of three players" width="1400" height="1803" fetchpriority="high">
+        </div>
+      </div>
+      <div class="q-about">
+        <div>
+          <p class="q-k">About the project</p>
+          <h2>Fill the courts, share a code and keep the score <span>without a whiteboard.</span></h2>
+          <ul class="q-tags"><li>Queue</li><li>Courts</li><li>Join code</li><li>Scoreboard</li><li>Tournaments</li></ul>
+        </div>
+        <dl class="q-facts">
+          <div><dt>Type</dt><dd>Team project, Apple Developer Academy</dd></div>
+          <div><dt>Platforms</dt><dd>iPhone, iPad and Apple Watch, plus a web page for visitors</dd></div>
+          <div><dt>For</dt><dd>Badminton club hosts and their players</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="q-sec" aria-label="Goal">
+      <div class="q-board q-goal">
+        <div>
+          <p class="q-k">Goal</p>
+          <p class="q-goal__q">“Am I up next?”</p>
+          <p class="q-sub">The question players keep asking the host at open play. The aim was to make nobody need to ask it.</p>
+          <ul>
+            <li><h3>Set up in under two minutes</h3>The host fills in one form. After that, no bookkeeping by hand.</li>
+            <li><h3>Join without an account</h3>Visitors scan a QR code, tap a link or type a short code.</li>
+            <li><h3>Live in under two seconds</h3>The target for the queue, courts and scores to reach every device.</li>
+          </ul>
+        </div>
+        <img class="q-goal__img" src="../assets/qourt/phone-sun.webp" alt="A hand in sunlight holding an iPhone with the Wednesday Sesh queue, against an orange wall" width="2280" height="2560" loading="lazy">
+      </div>
+    </section>
+
+    <section class="q-sec">
+      <p class="q-k">Problem and solution</p>
+      <h2>The host came to play, and <em>ends up running the line</em></h2>
+      <div class="q-bento">
+        <div class="q-prob"><h3>Problem</h3><p>Open play runs on a whiteboard, a pegboard or someone shouting names. The host spends the session managing the line, and players aren’t sure when it’s their turn or which court to go to.</p>
+          <div class="q-slips" aria-hidden="true"><span>Whose turn is it?</span><span>Which court?</span><span>What’s the score?</span><span>Who am I playing with?</span></div></div>
+        <div class="q-sol"><h3>Solution</h3><p>The host sets up the session on an iPhone, and the app keeps the queue, the courts and the scores. Players see all of it live on their own phone.</p>
+          <div class="q-slips" aria-hidden="true"><span>Your place in line</span><span>Your court</span><span>Your partner</span><span>The live score</span></div></div>
+        <div class="q-join"><div class="q-join__t"><div><h3>Quick join</h3><p>Players choose to join as a host or a member, then scan the code on the host’s phone. Visitors can skip signing in altogether.</p></div>
+          <ul class="q-ways"><li><b>Host</b>Create a room for your members to join</li><li><b>Member</b>Find your name on the member’s list</li><li><b>Visitor</b>See the queue without logging in</li></ul></div>
+          <img class="q-join__img" src="../assets/qourt/phone-dusk.webp" alt="A hand at dusk holding an iPhone with the Qourt start screen: join as host, log in as member, or continue as a visitor" width="2160" height="2400" loading="lazy"></div>
+      </div>
+      <div class="q-band" aria-hidden="true">
+        <div class="q-band__a"><img src="../assets/qourt/st-player-forehand.webp" alt="" loading="lazy" style="height:84%;width:auto;left:12%;bottom:4%"><img src="../assets/qourt/st-game-on.webp" alt="" loading="lazy" style="width:24%;right:33%;top:12%;transform:rotate(-4deg)"><img src="../assets/qourt/st-running-man.webp" alt="" loading="lazy" style="height:50%;width:auto;right:6%;bottom:7%"></div>
+        <div class="q-band__b"><img src="../assets/qourt/st-player-celebration.webp" alt="" loading="lazy" style="height:82%;width:auto;left:50%;bottom:4%;transform:translateX(-50%)"></div>
+      </div>
+    </section>
+
+    <section class="q-sec">
+      <p class="q-k">Design process</p>
+      <h2>From a whiteboard to <em>three devices</em> in four steps</h2>
+      <ol class="q-steps">
+        <li><i>01</i><span><b>Define</b>The problem, who it’s for and what to leave out</span></li>
+        <li><i>02</i><span><b>Structure</b>Screen flows for hosts, players, visitors and the Watch</span></li>
+        <li><i>03</i><span><b>Design</b>Colours, type, components and screens</span></li>
+        <li><i>04</i><span><b>Build</b>SwiftUI for iPhone and Watch, a web page for visitors</span></li>
+      </ol>
+    </section>
+
+    <div class="q-photo"><img class="" src="../assets/qourt/watch-wrist.webp" alt="A raised wrist wearing an Apple Watch with Qourt open at 1 to 0, dark against orange" width="2400" height="1296" loading="lazy"></div>
+
+    <section class="q-sec">
+      <p class="q-k">01 Define</p>
+      <h2>Five rotations <em>clubs already use</em></h2>
+      <p class="q-sub">The options were to invent one simpler rotation, or to support the ones hosts already know. We went with theirs, so nobody has to learn new rules on the night. The host picks one format for each game.</p>
+      <div class="q-tbl" tabindex="0" role="region" aria-label="How the five formats compare"><table><thead><tr><th scope="col">How it works</th><th scope="col">King of the court</th><th scope="col">Peg board</th><th scope="col">Four off, four on</th><th scope="col">Challenge court</th><th scope="col">Half court kingminton</th></tr></thead><tbody><tr><th scope="row">Runs on a timer</th><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td></tr><tr><th scope="row">Plays to a set score</th><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i></i><span class="q-sr">No</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td></tr><tr><th scope="row">Winners stay on</th><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td></tr><tr><th scope="row">Everyone steps off after a game</th><td><i></i><span class="q-sr">No</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td></tr><tr><th scope="row">A player picks the match</th><td><i></i><span class="q-sr">No</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td></tr><tr><th scope="row">Good for a big crowd on few courts</th><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i></i><span class="q-sr">No</span></td><td><i class="y"></i><span class="q-sr">Yes</span></td></tr></tbody></table></div>
+    </section>
+
+    <section class="q-sec">
+      <p class="q-k">01 Define</p>
+      <h2>What made the first version</h2>
+      <p class="q-sub">Everything had to pass one test: does it help a host run the session, or help a player know what’s happening?</p>
+      <div class="q-scope">
+        <div><h3>In the first version</h3><ul><li>Live queue</li><li>Courts and timers</li><li>Five rotations</li><li>Tournament brackets</li><li>QR code, link and join code</li><li>Visitors in a browser</li><li>Live scores</li><li>Apple Watch</li></ul></div>
+        <div><h3>Maybe later</h3><ul><li>Two formats in one game</li><li>Skill levels that update themselves</li><li>A spectator role</li><li>Club member list</li><li>More languages</li></ul></div>
+        <div><h3>Left out</h3><ul><li>Android app</li><li>Payments</li><li>Chat between players</li></ul></div>
+      </div>
+    </section>
+
+    <section class="q-sec">
+      <p class="q-k">02 Structure</p>
+      <h2>Three ways into <em>the same game</em></h2>
+      <p class="q-sub">The host, the player and the visitor all end up looking at the same live queue. Only the way in changes.</p>
+      <div class="q-flow"><h3>Host: run the session</h3><ol><li class="s">Sign in with Apple</li><li class="a" aria-hidden="true"></li><li class="p"><span class="ph" style=--w:clamp(120px,9.4vw,150px)><img src="../assets/qourt/games-menu.webp" alt="The My games menu: create a game, start from a template or join as co-admin" width="720" height="1565" loading=lazy></span></li><li class="a" aria-hidden="true"></li><li class="n">Fill in one form and pick a format</li><li class="a" aria-hidden="true"></li><li class="p"><span class="ph" style=--w:clamp(120px,9.4vw,150px)><img src="../assets/qourt/invite.webp" alt="Invite players with a QR code and the join code W5JUXA" width="720" height="1565" loading=lazy></span></li><li class="a" aria-hidden="true"></li><li class="d">Approve new players?</li><li class="a" aria-hidden="true"></li><li class="p"><span class="ph" style=--w:clamp(120px,9.4vw,150px)><img src="../assets/qourt/sesh-queue.webp" alt="Two courts and a queue of three" width="720" height="1565" loading=lazy></span></li><li class="a" aria-hidden="true"></li><li class="e">End the game, see the summary</li></ol><p>A finished game can be saved as a template and started again next time.</p></div>
+      <div class="q-flow"><h3>Player: join and play</h3><ol><li class="s">Open Qourt</li><li class="a" aria-hidden="true"></li><li class="p"><span class="ph" style=--w:clamp(120px,9.4vw,150px)><img src="../assets/qourt/scan.webp" alt="The QR code scanner" width="720" height="1565" loading=lazy></span></li><li class="a" aria-hidden="true"></li><li class="n">Set a skill level, first time only</li><li class="a" aria-hidden="true"></li><li class="n">Wait in the queue</li><li class="a" aria-hidden="true"></li><li class="d">Court free?</li><li class="a" aria-hidden="true"></li><li class="n">Phone and Watch say which court</li><li class="a" aria-hidden="true"></li><li class="n">Play, then report the score</li><li class="a" aria-hidden="true"></li><li class="e">Back in line</li></ol><p>Reporting the score puts the players back in the rotation.</p></div>
+      <div class="q-flow"><h3>Visitor: no app needed</h3><ol><li class="s">Scan the code or open the link</li><li class="a" aria-hidden="true"></li><li class="n">Type a name</li><li class="a" aria-hidden="true"></li><li class="n">Join the queue in the browser</li><li class="a" aria-hidden="true"></li><li class="n">See the queue, court and score live</li><li class="a" aria-hidden="true"></li><li class="d">Want to keep the results?</li><li class="a" aria-hidden="true"></li><li class="e">Get the app and sign in</li></ol><p>A visitor’s place is tied to that browser for the length of the game.</p></div>
+    </section>
+
+    <section class="q-sec">
+      <div class="q-board q-scr">
+        <p class="q-k">03 Design</p>
+        <h2>One session, start to finish</h2>
+        <p class="q-sub">The main screens the host sees on the iPhone.</p>
+        <ul class="q-scr__row">
+          <li><span class="ph"><img src="../assets/qourt/games-ongoing.webp" alt="" width="720" height="1565" loading=lazy></span><b>My games</b><span class="c">Each game keeps its own courts, queue and code.</span></li>
+          <li><span class="ph"><img src="../assets/qourt/create-game-top.webp" alt="" width="720" height="1565" loading=lazy></span><b>Create a game</b><span class="c">Details first, then the format, on one page.</span></li>
+          <li><span class="ph"><img src="../assets/qourt/invite.webp" alt="" width="720" height="1565" loading=lazy></span><b>Invite players</b><span class="c">A big code to hold up, and six characters to read out.</span></li>
+          <li><span class="ph"><img src="../assets/qourt/sesh-queue.webp" alt="" width="720" height="1565" loading=lazy></span><b>The session</b><span class="c">Courts on top, the queue right below.</span></li>
+          <li><span class="ph"><img src="../assets/qourt/sesh-menu.webp" alt="" width="720" height="1565" loading=lazy></span><b>Host tools</b><span class="c">Roster, announcements, co-admins and pause in one menu.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="q-sec">
+      <p class="q-k">03 Design</p>
+      <h2>Pick a format by what it does</h2>
+      <p class="q-sub">Each card says in one line how the rotation feels to play, so a new host can choose without knowing the name.</p>
+      <div class="q-pills"><ul aria-hidden="true"><li>Manual</li><li>Four off, four on</li><li>Single elimination</li><li>King of the court</li><li>Challenge court</li><li>Double elimination</li><li>Peg board</li><li>Half court kingminton</li><li>King of the court</li><li>Challenge court</li><li>Double elimination</li><li>Peg board</li><li>Half court kingminton</li><li>Manual</li><li>Four off, four on</li><li>Single elimination</li><li>Peg board</li><li>Half court kingminton</li><li>Manual</li><li>Four off, four on</li><li>Single elimination</li><li>King of the court</li><li>Challenge court</li><li>Double elimination</li><li>Four off, four on</li><li>Single elimination</li><li>King of the court</li><li>Challenge court</li><li>Double elimination</li><li>Peg board</li><li>Half court kingminton</li><li>Manual</li><li>Challenge court</li><li>Double elimination</li><li>Peg board</li><li>Half court kingminton</li><li>Manual</li><li>Four off, four on</li><li>Single elimination</li><li>King of the court</li><li>Half court kingminton</li><li>Manual</li><li>Four off, four on</li><li>Single elimination</li><li>King of the court</li><li>Challenge court</li><li>Double elimination</li><li>Peg board</li><li>Single elimination</li><li>King of the court</li></ul><span class="ph"><img src="../assets/qourt/create-game.webp" alt="The Create new game form with eight format cards; Half court kingminton is selected" width="720" height="2185" loading=lazy></span></div>
+    </section>
+
+    <div class="q-photo"><img src="../assets/qourt/ipad-chair.webp" alt="An iPad lying on an orange velvet chair with the Qourt scoreboard at 1 to 0" width="2400" height="1600" loading="lazy"></div>
+
+    <section class="q-sec">
+      <p class="q-k">03 Design</p>
+      <h2>Colour and type</h2>
+      <p class="q-sub">Headings are narrow and heavy, like a scoreboard. Green is kept for what the host can act on, and a status never depends on colour alone.</p>
+      <div class="q-ct">
+        <div class="q-ct__a"><img src="../assets/qourt/din-condensed.webp" alt="DIN Condensed sample: Aa, Wednesday Sesh" loading="lazy"><h3>DIN Condensed</h3><p>Headings, court names and codes. 34, 26, 18 and 14 px.</p></div>
+        <div class="q-ct__b"><img src="../assets/qourt/din-alternate.webp" alt="DIN Alternate sample: Aa, 2 courts, 3 in the queue" loading="lazy"><h3>DIN Alternate</h3><p>Labels and supporting text. The same four sizes.</p></div>
+        <div class="q-sw">
+          <div style="background:#2c9c5b;color:#fff"><b>Court green</b>#2C9C5B, buttons and actions</div>
+          <div style="background:#4d3e00;color:#fff"><b>Olive</b>#4D3E00, section titles</div>
+          <div style="background:#000;color:#fff"><b>Black</b>#000000, headings</div>
+          <div style="background:#f9f8f4"><b>Paper</b>#F9F8F4, background</div>
+          <div style="background:#263f84;color:#fff"><b>Side A</b>Scoreboard</div>
+          <div style="background:#b72b35;color:#fff"><b>Side B</b>Scoreboard</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="q-sec">
+      <div class="q-board q-court">
+        <p class="q-k">03 Design</p>
+        <h2>Score from the wrist, read it across the court</h2>
+        <div class="q-court__row">
+          <div class="q-court__p"><img src="../assets/qourt/ipad-hands.webp" alt="Two hands holding up an iPad with the Qourt scoreboard: Side A 1, Side B 0" width="2400" height="1920" loading="lazy"></div>
+          <div class="q-court__w" style="--w:clamp(120px,11.5vw,176px)"><img class="" src="../assets/qourt/watch-steel-a.webp" alt="The same score on an Apple Watch" width="760" height="1203" loading="lazy"><img class="" src="../assets/qourt/watch-steel-b.webp" alt="Match Options on the Watch: undo, swap sides, reset and a limit of 11, 21 or 30 points" width="760" height="1203" loading="lazy"></div>
+        </div>
+        <ul>
+          <li><h3>Tap a side</h3>Half the screen is one button, so a player can score without looking closely.</li>
+          <li><h3>See who serves</h3>The orange tag sits under the serving side, with L or R for the service court.</li>
+          <li><h3>Fix it fast</h3>Undo sits on the net line. Swap, reset and the point limit are one swipe away.</li>
+        </ul>
+      </div>
+      <div class="q-pair">
+        <div><img src="../assets/qourt/ipad-desk.webp" alt="The scoreboard on an iPad stood on a wooden sideboard at the start of a match, 0 to 0" width="2400" height="2300" loading="lazy"></div>
+        <div><img src="../assets/qourt/ipad-sofa.webp" alt="An iPad on an orange sofa with Side B leading 2 to 0" width="1472" height="1740" loading="lazy"></div>
+      </div>
+      <div class="q-three">
+        <svg class="q-three__l" viewBox="0 0 1300 720" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M150 760C190 520 330 420 640 360S1120 190 1330 110" stroke="#3b1203" stroke-opacity=".45" stroke-width="5" stroke-dasharray="20 18" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="q-three__w" viewBox="0 0 1010 352" fill="none" stroke="#3b1203" stroke-width="66" role="img" aria-label="Qourt"><rect x="33" y="89" width="154" height="158" rx="76"/><path d="M187 160V350"/><rect x="269" y="89" width="154" height="158" rx="76"/><path d="M505 56V171a77 77 0 0 0 154 0V56"/><path d="M741 280V166a77 77 0 0 1 77-77h14"/><path d="M889 0V176a71 71 0 0 0 71 71h8"/><path d="M856 89h112" stroke="#f63f00"/></svg>
+        <img class="q-three__s" src="../assets/qourt/shuttle.webp" alt="" loading="lazy">
+        <svg class="q-three__q" viewBox="0 0 270 90" fill="none" stroke="#263f84" stroke-width="24" aria-hidden="true"><path d="M6 72c30 0 34-46 66-46s34 42 66 42 34-46 66-46 30 24 60 24"/></svg>
+        <img class="a" src="../assets/qourt/watch-loop-a.webp" alt="Start of a match on the Watch, 0 to 0" width="760" height="1243" loading="lazy"><img class="b" src="../assets/qourt/watch-loop-b.webp" alt="Side A leads 2 to 0 on the Watch" width="760" height="1243" loading="lazy"><img class="c" src="../assets/qourt/watch-loop-c.webp" alt="Match Options on the Watch" width="760" height="1243" loading="lazy">
+      </div>
+    </section>
+
+    <section class="q-sec">
+      <p class="q-k">03 Design</p>
+      <h2>Logo and stickers</h2>
+      <p class="q-sub">A heavy Q on court green, and a set of stickers made for the team’s photobooth.</p>
+      <div class="q-logo">
+        <div style="background:#cfe9d8"><img src="../assets/qourt/icon.webp" alt="Qourt app icon: a white Q with a dot on green" width="640" height="640" loading="lazy"></div>
+        <div class="q-logo__s"><div><img src="../assets/qourt/st-racket-shuttlecock.webp" alt="" loading="lazy" style=""><img src="../assets/qourt/st-good-rally.webp" alt="" loading="lazy" style=""><img src="../assets/qourt/st-trophy.webp" alt="" loading="lazy" style=""><img src="../assets/qourt/st-scoreboard-21.webp" alt="" loading="lazy" style=""><img src="../assets/qourt/st-team-qourt.webp" alt="" loading="lazy" style=""><img src="../assets/qourt/st-foam-finger.webp" alt="" loading="lazy" style=""></div></div>
+      </div>
+    </section>
+
+    <div class="q-photo q-big">
+      <svg class="q-big__w" viewBox="0 0 1010 352" fill="none" stroke="#fff" stroke-width="66" aria-hidden="true"><rect x="33" y="89" width="154" height="158" rx="76"/><path d="M187 160V350"/><rect x="269" y="89" width="154" height="158" rx="76"/><path d="M505 56V171a77 77 0 0 0 154 0V56"/><path d="M741 280V166a77 77 0 0 1 77-77h14"/><path d="M889 0V176a71 71 0 0 0 71 71h8"/><path d="M856 89h112" stroke="#fff"/></svg>
+      <svg class="q-big__c" viewBox="0 0 1300 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1300V260H0Z" fill="#2c9c5b"/><g stroke="#fff" stroke-opacity=".85" stroke-width="6" fill="none"><path d="M0 60H1300M650 60V260M330 0 60 260M970 0l270 260"/></g></svg>
+      <img class="q-big__i" src="../assets/qourt/watch-steel-c.webp" alt="Qourt on an Apple Watch: Side A leads 2 to 0" width="760" height="1203" loading="lazy">
+    </div>
+
+    <section class="q-sec">
+      <p class="q-k">Outcome</p>
+      <h2>Live across three devices, shown at the Academy exhibition</h2>
+      <div class="q-out">
+        <div><h3>What changed</h3><ul>
+          <li><b>The host gets to play</b>The queue and the courts no longer live in one person’s head.</li>
+          <li><b>Nobody has to install anything</b>A visitor with a phone camera can join the line.</li>
+          <li><b>The score is in one place</b>The Watch keeps it, and the iPad shows it to both sides.</li></ul></div>
+        <div><h3>What to measure next</h3><ul>
+          <li><b>Hosts who leave the whiteboard</b>How many run a full session in the app.</li>
+          <li><b>Hosts who come back</b>A second game within 30 days.</li>
+          <li><b>Fairness</b>How evenly games are spread across players.</li></ul></div>
+      </div>
+      <div class="q-board q-bye">
+        <img class="q-bye__p" src="../assets/qourt/watch-loop-b.webp" alt="" width="760" height="1243" loading="lazy">
+        <h2>Thank you <span>for watching</span></h2>
+        <p>Andi Naufal, <span class="nc">i</span>OS developer and UI/UX designer<br><a href="mailto:andinaufal0608@gmail.com">andinaufal0608@gmail.com</a></p>
+      </div>
+    </section>
+
+    <a class="cs-next" href="nusatravela.html">
+      <span class="cs-next__label mono">Next case study: 04 / 04</span>
+      <span class="cs-next__title"><span>NusaTravela</span><span aria-hidden="true">→</span></span>
+    </a>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div>
+          <p>Andi Naufal Falah Muhamad</p>
+          <p class="dim"><span class="nc">i</span>OS developer &amp; UI/UX designer</p>
+          <p style="margin-top:20px"><a class="foot__mail" href="mailto:andinaufal0608@gmail.com">andinaufal0608@gmail.com</a></p>
+        </div>
+        <ul>
+          <li><a href="https://linkedin.com/in/andinaufalfm" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://www.behance.net/andinaufal2" target="_blank" rel="noopener">Behance ↗</a></li>
+          <li><a href="https://github.com/sgtandi" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="../assets/cv_andinaufal.pdf" target="_blank" rel="noopener">Résumé ↗</a></li>
+        </ul>
+        <ul>
+          <li><a href="../index.html">All work</a></li>
+          <li><a href="#">Back to top</a></li>
+        </ul>
+      </div>
+      <div class="foot__base"><span>© 2026 Andi Naufal</span><span>Bali / <time data-clock="Asia/Makassar">--:--</time> WITA</span></div>
+    </div>
+  </footer>
+
+  <script src="../script.js?v=20261220r" defer></script>
+</body>
+</html>

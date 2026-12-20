@@ -409,7 +409,7 @@ main.case { max-width: none; margin: 0; padding: 0 var(--side); }
   position: absolute; top: 8px; right: 8px; padding: 3px 5px;
   background: var(--bg); color: var(--ink); font-size: 10px; font-variant-numeric: tabular-nums;
 }
-.wave__card[data-i="0"], .wave__card[data-i="2"] { --card-bg: #c8c8c8; }
+.wave__card[data-i="0"], .wave__card[data-i="3"] { --card-bg: #c8c8c8; }
 .wave__card[data-i="1"] { --card-bg: #eaeaea; }
 .wave__card[data-i="8"] { --card-bg: #f96c00; }
 .wave__card.is-up .wave__dot { background: var(--ink); }
