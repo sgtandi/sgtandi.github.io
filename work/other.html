@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="only light">
   <title>Other projects | Andi Naufal</title>
-  <meta name="description" content="Smaller apps and designs by Andi Naufal: Qourt, Activandi, Spendify, Remunerasi Pegawai, Pelooks, VibeCheck and adiClub.">
+  <meta name="description" content="Smaller apps and designs by Andi Naufal: Qourt, Spendify, VibeCheck, Pelooks, Activandi, Remunerasi Pegawai and adiClub.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261220l">
+  <link rel="stylesheet" href="../styles.css?v=20261220n">
 </head>
 <body>
 
@@ -57,25 +57,6 @@
         </div>
       </article>
 
-      <article class="mini mini--wide mini--feature reveal" id="remunerasi">
-        <div class="mini__img mini__img--board"><img src="../assets/other/remunerasi-thumb.jpg" alt="Remunerasi Puskesmas on a silver laptop seen from a low angle on a metal stand: the November 2026 pay period for Puskesmas Jatirejo, filled in and reviewed, waiting for the head's sign-off. Teal background with the letters REMUN behind it." width="1600" height="1200" loading="lazy"></div>
-        <div class="mini__body">
-        <h2 class="mini__t">Remunerasi Pegawai</h2>
-        <p class="mini__d">Calculating and checking staff pay for Puskesmas in Kabupaten Mojokerto.</p>
-        <p class="mini__m mono">Web app · Laravel · Filament</p>
-        <dl class="mini__pod">
-          <div><dt class="mono">Problem</dt><dd>Pay for about 1,000 staff across 27 Puskesmas was worked out in one Excel workbook. Every Puskesmas fed it by hand, and a single changed row could shift everyone's share.</dd></div>
-          <div><dt class="mono">Options</dt><dd>Keep improving the workbook, or replace it with a web system. For the system: Laravel, Django, or a React framework.</dd></div>
-          <div><dt class="mono">Decision</dt><dd>A web system that follows the sign-off chain the workbook hid: each Puskesmas enters its own data, a verifier checks it row by row, finance confirms the funds and the head makes it final. Dinkes keeps the rules as versioned settings. Laravel and Filament won because local vendors and government IT teams can maintain them after the first builder leaves.</dd></div>
-          <div><dt class="mono">Outcome</dt><dd>Every planned feature runs on sample data, and results must match the workbook to the rupiah. Next is a pilot at one Puskesmas, run side by side with Excel for a month.</dd></div>
-        </dl>
-        </div>
-        <div class="mini__boards">
-          <figure><img src="../assets/other/remunerasi-chain.jpg" alt="Four browser windows: the admin's period checklist, the verifier approving rows, finance confirming the pool and a BPJS claim, and the head of the Puskesmas about to sign off the November 2026 period." width="1600" height="1200" loading="lazy"><figcaption class="mono">Each pay period moves from admin to verifier to finance to the head of the Puskesmas.</figcaption></figure>
-          <figure><img src="../assets/other/remunerasi-rules.jpg" alt="Four browser windows: a CSV import preview flagging a bad row, the Dinkes rule parameters for the 2026 final report, a staff member's own pay breakdown, and the audit trail of changes." width="1600" height="1200" loading="lazy"><figcaption class="mono">Imports catch mistakes, Dinkes owns the rules, and every change is recorded.</figcaption></figure>
-        </div>
-      </article>
-
       <article class="mini mini--wide mini--feature reveal" id="spendify">
         <div class="mini__img mini__img--board"><img src="../assets/other/spendify-cover.jpg" alt="Spendify cover: 'Snap the receipt. Skip the typing.' beside the home screen and a scanned receipt on two iPhones, with the app's 3D objects: a receipt, a mug, a card and popcorn." width="1600" height="1200" loading="lazy"></div>
         <div class="mini__body">
@@ -92,6 +73,25 @@
         <div class="mini__boards">
           <figure><img src="../assets/other/spendify-flow.jpg" alt="Three steps on three iPhones: Scan Receipt with camera, library or sample; the Receipt Breakdown with shop, total, category and three items; and the home screen with totals and a category breakdown." width="1600" height="1200" loading="lazy"><figcaption class="mono">From paper to expense: scan, check what it read, see where it went.</figcaption></figure>
           <figure><img src="../assets/other/spendify-grid.jpg" alt="Ten Spendify screens: splash, three onboarding steps, empty home, new entry, receipt breakdown, transactions, home and profile." width="1600" height="1200" loading="lazy"><figcaption class="mono">Onboarding, manual entry, scanning, insights and settings. Captured from the app in the simulator.</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="mini mini--wide mini--feature reveal" id="vibecheck">
+        <div class="mini__img mini__img--board"><img src="../assets/other/vibecheck-thumb.jpg" alt="VibeCheck on an iPhone between a red card swiped left to delete and a green card swiped right to keep, on a background split red and green" width="1600" height="1200" loading="lazy"></div>
+        <div class="mini__body">
+        <h2 class="mini__t">VibeCheck</h2>
+        <p class="mini__d">Like Tinder, but for unsaved contacts: swipe right to keep a number, left to delete it and its messages.</p>
+        <p class="mini__m mono">iPhone · SwiftUI · Apple Developer Academy, Challenge 2</p>
+        <dl class="mini__pod">
+          <div><dt class="mono">Problem</dt><dd>Unsaved numbers pile up, and a bare phone number doesn't tell you who it belongs to or whether it's worth keeping.</dd></div>
+          <div><dt class="mono">Options</dt><dd>A long list to select and delete from, or a stack of cards you decide on one at a time.</dd></div>
+          <div><dt class="mono">Decision</dt><dd>Cards. Each one shows the number's recent messages and calls, so you can work out who it is. Swiping right asks for a name; swiping left moves it to Recently Deleted, where you can still recover it.</dd></div>
+          <div><dt class="mono">Outcome</dt><dd>A working SwiftUI prototype with sample contacts. It isn't connected to the phone's real contacts or messages yet.</dd></div>
+        </dl>
+        </div>
+        <div class="mini__boards">
+          <figure><img src="../assets/other/vibecheck-swipe.jpg" alt="Four iPhones: an unsaved number with its messages and calls, the card turning red when swiped left, turning green when swiped right, and the Save to Contacts popup asking for a name." width="1600" height="1200" loading="lazy"><figcaption class="mono">The card changes colour before you let go, so you know what the swipe will do.</figcaption></figure>
+          <figure><img src="../assets/other/vibecheck-deleted.jpg" alt="Four iPhones: all contacts in one stack, the Unsaved filter, the Recently Deleted list, and its menu with Recover, Delete and Block." width="1600" height="1200" loading="lazy"><figcaption class="mono">Deleted numbers wait in Recently Deleted until you recover, delete or block them.</figcaption></figure>
         </div>
       </article>
 
@@ -113,6 +113,7 @@
           <figure><img src="../assets/other/pelooks-path.jpg" alt="Four steps on four iPhones: the Complete your Streak sheet, the streak path with a 4-day streak, the Unlock the Bronze Badge popup, and the profile with badges and progress." width="1600" height="1200" loading="lazy"><figcaption class="mono">Streaks become a path with badges, and the profile shows the progress.</figcaption></figure>
         </div>
       </article>
+
       <article class="mini mini--wide mini--feature reveal" id="activandi">
         <div class="mini__img mini__img--board"><img src="../assets/other/activandi-thumb.jpg" alt="A dark hand holding an iPhone with the Activandi activities list, in front of the name Activandi in large white letters on a blue background." width="1600" height="1200" loading="lazy"></div>
         <div class="mini__body">
@@ -132,22 +133,22 @@
         </div>
       </article>
 
-      <article class="mini mini--wide mini--feature reveal" id="vibecheck">
-        <div class="mini__img mini__img--board"><img src="../assets/other/vibecheck-thumb.jpg" alt="VibeCheck on an iPhone between a red card swiped left to delete and a green card swiped right to keep, on a background split red and green" width="1600" height="1200" loading="lazy"></div>
+      <article class="mini mini--wide mini--feature reveal" id="remunerasi">
+        <div class="mini__img mini__img--board"><img src="../assets/other/remunerasi-thumb.jpg" alt="Remunerasi Puskesmas on a silver laptop seen from a low angle on a metal stand: the November 2026 pay period for Puskesmas Jatirejo, filled in and reviewed, waiting for the head's sign-off. Teal background with the letters REMUN behind it." width="1600" height="1200" loading="lazy"></div>
         <div class="mini__body">
-        <h2 class="mini__t">VibeCheck</h2>
-        <p class="mini__d">Like Tinder, but for unsaved contacts: swipe right to keep a number, left to delete it and its messages.</p>
-        <p class="mini__m mono">iPhone · SwiftUI · Apple Developer Academy, Challenge 2</p>
+        <h2 class="mini__t">Remunerasi Pegawai</h2>
+        <p class="mini__d">Calculating and checking staff pay for Puskesmas in Kabupaten Mojokerto.</p>
+        <p class="mini__m mono">Web app · Laravel · Filament</p>
         <dl class="mini__pod">
-          <div><dt class="mono">Problem</dt><dd>Unsaved numbers pile up, and a bare phone number doesn't tell you who it belongs to or whether it's worth keeping.</dd></div>
-          <div><dt class="mono">Options</dt><dd>A long list to select and delete from, or a stack of cards you decide on one at a time.</dd></div>
-          <div><dt class="mono">Decision</dt><dd>Cards. Each one shows the number's recent messages and calls, so you can work out who it is. Swiping right asks for a name; swiping left moves it to Recently Deleted, where you can still recover it.</dd></div>
-          <div><dt class="mono">Outcome</dt><dd>A working SwiftUI prototype with sample contacts. It isn't connected to the phone's real contacts or messages yet.</dd></div>
+          <div><dt class="mono">Problem</dt><dd>Pay for about 1,000 staff across 27 Puskesmas was worked out in one Excel workbook. Every Puskesmas fed it by hand, and a single changed row could shift everyone's share.</dd></div>
+          <div><dt class="mono">Options</dt><dd>Keep improving the workbook, or replace it with a web system. For the system: Laravel, Django, or a React framework.</dd></div>
+          <div><dt class="mono">Decision</dt><dd>A web system that follows the sign-off chain the workbook hid: each Puskesmas enters its own data, a verifier checks it row by row, finance confirms the funds and the head makes it final. Dinkes keeps the rules as versioned settings. Laravel and Filament won because local vendors and government IT teams can maintain them after the first builder leaves.</dd></div>
+          <div><dt class="mono">Outcome</dt><dd>Every planned feature runs on sample data, and results must match the workbook to the rupiah. Next is a pilot at one Puskesmas, run side by side with Excel for a month.</dd></div>
         </dl>
         </div>
         <div class="mini__boards">
-          <figure><img src="../assets/other/vibecheck-swipe.jpg" alt="Four iPhones: an unsaved number with its messages and calls, the card turning red when swiped left, turning green when swiped right, and the Save to Contacts popup asking for a name." width="1600" height="1200" loading="lazy"><figcaption class="mono">The card changes colour before you let go, so you know what the swipe will do.</figcaption></figure>
-          <figure><img src="../assets/other/vibecheck-deleted.jpg" alt="Four iPhones: all contacts in one stack, the Unsaved filter, the Recently Deleted list, and its menu with Recover, Delete and Block." width="1600" height="1200" loading="lazy"><figcaption class="mono">Deleted numbers wait in Recently Deleted until you recover, delete or block them.</figcaption></figure>
+          <figure><img src="../assets/other/remunerasi-chain.jpg" alt="Four browser windows: the admin's period checklist, the verifier approving rows, finance confirming the pool and a BPJS claim, and the head of the Puskesmas about to sign off the November 2026 period." width="1600" height="1200" loading="lazy"><figcaption class="mono">Each pay period moves from admin to verifier to finance to the head of the Puskesmas.</figcaption></figure>
+          <figure><img src="../assets/other/remunerasi-rules.jpg" alt="Four browser windows: a CSV import preview flagging a bad row, the Dinkes rule parameters for the 2026 final report, a staff member's own pay breakdown, and the audit trail of changes." width="1600" height="1200" loading="lazy"><figcaption class="mono">Imports catch mistakes, Dinkes owns the rules, and every change is recorded.</figcaption></figure>
         </div>
       </article>
 
@@ -196,6 +197,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=20261220l" defer></script>
+  <script src="../script.js?v=20261220n" defer></script>
 </body>
 </html>
