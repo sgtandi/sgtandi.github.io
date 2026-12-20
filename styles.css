@@ -411,7 +411,7 @@ main.case { max-width: none; margin: 0; padding: 0 var(--side); }
 }
 .wave__card[data-i="0"], .wave__card[data-i="2"] { --card-bg: #c8c8c8; }
 .wave__card[data-i="1"] { --card-bg: #eaeaea; }
-.wave__card[data-i="7"] { --card-bg: #f96c00; }
+.wave__card[data-i="8"] { --card-bg: #f96c00; }
 .wave__card.is-up .wave__dot { background: var(--ink); }
 .wave__card.is-up .wave__meta { opacity: 1; }
 .wave__card a:hover img { transform: scale(1.03); }
