@@ -1,0 +1,57 @@
+/* Other projects: a stack of cards you scroll through. Without JavaScript the plain list still shows. */
+.has-deck .cs-hero, .has-deck .minis, .has-deck .cs-next, .has-deck .foot { display: none; }
+/* the stack never ends, so the menu stays in view and the scrollbar would mean nothing */
+.has-deck { scrollbar-width: none; overflow-anchor: none; }
+.has-deck::-webkit-scrollbar { display: none; }
+.has-deck .top { position: sticky; top: 0; z-index: 5; background: #fff; }
+.deck { position: relative; --h: min(calc((100svh - 190px) / 2.06), 34vw); --w: calc(var(--h) * 4 / 3); }
+.deck__stage { position: sticky; top: var(--top, 60px); height: calc(100svh - var(--top, 60px)); min-height: 440px; display: grid; grid-template-columns: 1fr var(--w) 1fr; gap: clamp(20px, 3vw, 48px); align-items: end; padding-bottom: 34px; }
+.deck__side h1 { font-size: clamp(26px, 3vw, 44px); line-height: 1.05; letter-spacing: -.035em; }
+.deck__side p { margin-top: 10px; max-width: 26ch; font-size: 15px; line-height: 1.45; color: var(--mute); }
+.deck__side .deck__links { display: flex; gap: 16px; margin-top: 16px; color: var(--ink); font-size: 14px; }
+.deck__links a { text-decoration: underline; text-underline-offset: 3px; padding: 6px 0; }
+.deck__now { display: block; text-align: left; }
+.deck__count { font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
+.deck__name { display: block; font-size: 20px; font-weight: 600; margin-top: 6px; }
+.deck__now .deck__line { color: var(--ink); margin-top: 4px; }
+.deck__open { margin-top: 14px; font: inherit; font-size: 15px; padding: 11px 18px; border: 1px solid var(--ink); border-radius: 99px; background: none; color: var(--ink); cursor: pointer; }
+.deck__open:hover { background: var(--ink); color: #fff; }
+.deck__cards { position: relative; height: calc(var(--h) * 2.06); align-self: end; }
+.deck__card { position: absolute; left: 0; bottom: 0; width: var(--w); height: var(--h); padding: 0; border: 0; border-radius: clamp(14px, 1.5vw, 22px); overflow: hidden; background: #eee; cursor: pointer; transform-origin: 50% 0; will-change: transform; box-shadow: 0 -6px 24px rgba(0, 0, 0, .07); }
+.deck__card img { width: 100%; height: 100%; object-fit: cover; object-position: top; pointer-events: none; }
+.deck__card:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* the explanation */
+.sheet { width: min(1160px, 100vw - 32px); max-width: none; height: fit-content; max-height: calc(100dvh - 48px); margin: auto; padding: 0; border: 0; border-radius: 24px; background: #fff; color: var(--ink); overflow: auto; overscroll-behavior: contain; }
+.sheet::backdrop { background: rgba(16, 16, 16, .55); }
+.sheet[open] { animation: sheet .34s cubic-bezier(.2, .75, .2, 1); }
+.sheet[open]::backdrop { animation: shade .25s; }
+@keyframes sheet { from { transform: translateY(40px); opacity: 0; } }
+@keyframes shade { from { opacity: 0; } }
+.sheet__bar { position: sticky; top: 0; z-index: 2; height: 0; display: flex; justify-content: flex-end; }
+.sheet__x { width: 44px; height: 44px; margin: 14px 14px 0 0; flex: none; border: 0; border-radius: 50%; background: #161616; color: #fff; cursor: pointer; display: grid; place-items: center; }
+.sheet__x:hover { background: #444; }
+.sheet__x:focus-visible { outline: 2px solid #161616; outline-offset: 3px; }
+.sheet__in { padding: clamp(18px, 2.8vw, 36px); outline: 0; }
+.sheet .mini__img { border-radius: 14px; }
+.sheet .mini__boards img { border-radius: 14px; }
+.sheet .mini__t { font-size: 26px !important; padding-right: 48px; }
+.sheet .mini__d { font-size: 16px; line-height: 1.45; }
+html.is-locked { overflow: hidden; }
+
+@media (max-width: 859px) {
+  .deck { --h: min(calc((100svh - 345px) / 2.06), calc((100vw - 2 * var(--side)) * .75)); }
+  .deck__stage { grid-template-columns: 1fr; gap: 16px; align-content: space-between; justify-items: center; padding: 14px 0 12px; }
+  .deck__side { width: 100%; }
+  .deck__side p { max-width: none; margin-top: 4px; }
+  .deck__side .deck__links { margin-top: 4px; }
+  .deck__cards { width: var(--w); }
+  .deck__now { display: grid; grid-template-columns: 1fr auto; column-gap: 14px; align-items: center; min-height: 92px; }
+  .deck__now > * { grid-column: 1; } .deck__open { grid-column: 2; grid-row: 1 / 4; margin: 0; }
+  .deck__now .deck__line { margin: 2px 0 0; font-size: 14px; }
+  .deck__name { margin-top: 2px; }
+  .sheet { width: 100vw; max-height: calc(100dvh - 28px); margin: auto 0 0; border-radius: 22px 22px 0 0; }
+  .sheet__bar { height: 62px; background: #fff; align-items: center; } .sheet__x { margin: 0 12px 0 0; }
+  .sheet__in { padding-top: 0; } .sheet .mini__t { padding-right: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .sheet[open], .sheet[open]::backdrop { animation: none; } }
