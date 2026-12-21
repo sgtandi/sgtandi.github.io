@@ -229,3 +229,19 @@ body:has(.q) { --side: max(16px, 5vw); }
   .q-cover__txt { max-width: none; }
   .q-cover__hand { position: static; width: 100%; max-width: none; margin: 0; }
   .q-bye { min-height: 560px; justify-content: flex-start; gap: 20px; } .q-bye__p { width: 56%; top: auto; bottom: -22%; right: 7%; } }
+
+.q-team { display: grid; gap: clamp(10px, 1.4vw, 20px); margin-top: clamp(26px, 3vw, 44px); }
+.q-team figure { margin: 0; position: relative; border-radius: var(--r); overflow: hidden; background: var(--peach); }
+.q-team img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 9; }
+.q-team__a img { aspect-ratio: 720 / 1280; }
+.q-team figcaption { position: absolute; left: 14px; bottom: 14px; background: #fff; color: #161616; border-radius: 99px; padding: 7px 14px; font-weight: 700; font-size: 13px; }
+@media (min-width: 760px) {
+  .q-team { grid-template-columns: .64fr 1fr; grid-template-rows: auto auto; }
+  .q-team__a { grid-row: span 2; }
+  .q-team__a img { aspect-ratio: auto; position: absolute; inset: 0; }
+}
+.q-pin { position: absolute; left: var(--x); top: var(--y); width: var(--d); aspect-ratio: 1; transform: translate(-50%, -50%); pointer-events: none; }
+.q-pin b { position: absolute; left: 50%; bottom: calc(100% + 28px); transform: translateX(-50%); white-space: nowrap; background: var(--or); color: #fff; border-radius: 99px; padding: 6px 13px; font-size: 13px; font-weight: 800; box-shadow: 0 6px 16px rgba(0, 0, 0, .25); }
+.q-pin b::after { content: ""; position: absolute; left: 50%; top: 100%; width: 4px; height: 26px; margin-left: -2px; background: var(--or); box-shadow: 0 0 0 1.5px #fff; }
+.q-pin b::before { content: ""; position: absolute; left: 50%; top: calc(100% + 18px); width: 11px; height: 11px; margin-left: -7px; border: solid var(--or); border-width: 0 4px 4px 0; transform: rotate(45deg); }
+@media (max-width: 520px) { .q-pin b { font-size: 11px; padding: 4px 10px; bottom: calc(100% + 20px); } .q-pin b::after { height: 18px; } .q-pin b::before { top: calc(100% + 10px); } }
