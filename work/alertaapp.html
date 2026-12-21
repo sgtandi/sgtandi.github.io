@@ -11,8 +11,9 @@
   <meta name="description" content="Alerta, an iPhone app that listens for cars, bikes, horns and your name, shows where each sound is coming from, and taps you through your iPhone. Built for Deaf and hard-of-hearing runners and cyclists.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=20261220r">
+  <link rel="stylesheet" href="alerta.css?v=1">
 </head>
 <body>
 
@@ -29,17 +30,30 @@
     </div>
   </header>
 
-  <main class="case">
-    <section class="cs-hero">
-      <div class="dateline mono">
+  <main class="case al">
+    <div class="al-w">
+
+    <section class="al-hero" aria-labelledby="al-title">
+      <div class="al-hero__meta">
         <span>Case study 01 / 04</span>
         <span>Apple Developer Academy, Bali</span>
         <span>2026</span>
       </div>
-      <h1 class="cs-title"><span>Alerta</span></h1>
-      <p class="cs-deck">Know what's coming, and from where. Alerta listens for cars, bikes, horns and your name, shows where each sound is coming from, and taps you through your iPhone. Built for Deaf and hard-of-hearing runners and cyclists.</p>
+      <h1 class="al-word" id="al-title">Alerta</h1>
+      <div class="al-hero__ph">
+        <span class="ph"><img src="../assets/alerta/screen-home.png" alt="Alerta on an iPhone: You're all set, with the microphone, notifications and camera allowed, and a Start button." width="1206" height="2622" fetchpriority="high"></span>
+      </div>
+    </section>
 
-      <dl class="cs-meta mono">
+    <section class="al-intro">
+      <p class="al-stair">
+        <span><b>Know what's coming,</b> and from where.</span>
+        <span><b>Alerta listens</b> for cars, bikes, horns and your name,</span>
+        <span><b>shows where</b> each sound is coming from,</span>
+        <span><b>and taps you</b> through your iPhone.</span>
+        <span><b>Built for Deaf and hard-of-hearing runners and cyclists.</b></span>
+      </p>
+      <dl class="al-meta">
         <div><dt>My role</dt><dd>Design, one of four designers in a team of six</dd></div>
         <div><dt>Context</dt><dd>Apple Developer Academy, Bali</dd></div>
         <div><dt>Platform</dt><dd>iPhone 16 or newer, iOS 27</dd></div>
@@ -49,145 +63,177 @@
       </dl>
     </section>
 
-    <figure class="dl-gallery">
-      <div class="mini__gallery">
-        <img src="../assets/alerta/web/flat-welcome.jpg" alt="Alerta welcome screen on an iPhone: Sense the road, with Sign in with Apple and Continue as guest." width="736" height="920" fetchpriority="high">
+    <figure class="al-shots al-shots--4">
+      <div>
+        <img src="../assets/alerta/web/flat-welcome.jpg" alt="Alerta welcome screen on an iPhone: Sense the road, with Sign in with Apple and Continue as guest." width="736" height="920">
         <img src="../assets/alerta/web/tilt-home.jpg" alt="Alerta Home on a tilted iPhone: Run or Cycle, and a large orange Start run card." width="736" height="920">
         <img src="../assets/alerta/web/hand-all-set.jpg" alt="Alerta on a hand-held iPhone: You're all set, with microphone, notifications, camera and location allowed." width="736" height="920">
         <img src="../assets/alerta/web/hand-countdown.jpg" alt="Alerta countdown on a hand-held iPhone: a large 3, and Keep the mic uncovered." width="736" height="920">
       </div>
-      <figcaption class="cs-figcap mono">Fig. 1: Welcome, Home, all set, and the countdown before a run. From the Alerta V2 design.</figcaption>
+      <figcaption>Fig. 1: Welcome, Home, all set, and the countdown before a run. From the Alerta V2 design.</figcaption>
     </figure>
 
-    <!-- § 01 Problem -->
-    <section class="cs-block" id="problem">
-      <div class="cs-block__label">
-        <span class="mono">§ 01</span>
-        <h2>The problem</h2>
-      </div>
-      <div class="cs-block__body">
-        <p class="lead">How do runners and cyclists who can't rely on hearing stay safe and aware in public spaces?</p>
-        <p>On a road, most warnings arrive as sound: a horn, a bell, a siren, someone calling your name. The person we designed for runs on busy streets in Bali with partial hearing. He wants music while he trains, he had a near miss with a car, and he keeps looking over his shoulder because nothing else tells him what's behind.</p>
-        <p>The first version of Alerta could already hear the road, but it leaned on sound cues and sorted every alert into four urgency levels. For someone who can't count on hearing a spoken cue, that misses the point. A tap you can't tell apart from the last one is just noise. So before adding anything new, the alert itself had to become something you feel and understand at a glance.</p>
-      </div>
-    </section>
-
-    <!-- § 01.1 The moment -->
-    <section class="cs-block" id="moment">
-      <div class="cs-block__label">
-        <span class="mono">§ 01.1</span>
-        <h2>The car you can't hear</h2>
-      </div>
-      <div class="cs-block__body">
-        <p>A cyclist rides at the edge of a road. A car is closing in, four metres behind on the left.</p>
-        <table class="cs-table">
-          <thead class="mono"><tr><th scope="col">Without Alerta</th><th scope="col">With Alerta</th></tr></thead>
-          <tbody>
-            <tr><td>Nothing tells you.</td><td>The phone taps twice and shows the car, how close it is and which side: car, behind left, 4 m.</td></tr>
-          </tbody>
-        </table>
-        <figure class="dl-box">
-          <img src="../assets/alerta/cycling.jpg" alt="Alerta on a phone mounted to bicycle handlebars, showing an orange alert: car, to the right." width="1800" height="2400" loading="lazy">
-          <figcaption class="cs-figcap mono">Fig. 2: On the handlebars, an orange alert: car, to the right. Photo from alerta.id.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- § 02 Options -->
-    <section class="cs-block" id="options">
-      <div class="cs-block__label">
-        <span class="mono">§ 02</span>
-        <h2>The options</h2>
-      </div>
-      <div class="cs-block__body">
-        <p class="lead">Two questions shaped the design: how should a warning reach you, and how should it show where a sound is?</p>
-        <p class="mono cs-sub">How the warning reaches you</p>
-        <div class="table-scroll">
-        <table class="cs-table cs-table--wide">
-          <thead class="mono"><tr><th scope="col">Option</th><th scope="col">What we'd gain</th><th scope="col">What we'd give up</th><th scope="col">Risk</th></tr></thead>
-          <tbody>
-            <tr><td>Spoken and sound cues, as in the first version</td><td>A cue can say exactly what it is: "horn nearby".</td><td>The people it's for, who may not hear it. It also fights with their music.</td><td>The warning that matters is the one that goes unheard.</td></tr>
-            <tr><td>Apple Watch first</td><td>A tap on the wrist is hard to miss.</td><td>A second app to design, build, sync and test before anyone could use it.</td><td>The first release slips, and people without a Watch are left out.</td></tr>
-            <tr class="is-chosen"><td>iPhone, haptics first, with a screen you can read at a glance<span class="cs-pick mono">Chosen</span></td><td>One device people already carry. Works pocketed, on silent and with music playing.</td><td>Where the phone sits changes what the mic hears and how a tap feels.</td><td>If the taps all feel the same, people can't tell one alert from another.</td></tr>
-          </tbody>
-        </table>
+    <!-- 01 Problem -->
+    <section class="al-sec" id="problem">
+      <p class="al-n">01</p>
+      <h2>The <i>problem</i></h2>
+      <div class="al-pb">
+        <p class="al-big">How do runners and cyclists who can't rely on hearing stay safe and aware in public spaces?</p>
+        <div class="al-pb__col">
+          <span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.3"/></svg></span>
+          <p>On a road, most warnings arrive as sound: a horn, a bell, a siren, someone calling your name. The person we designed for runs on busy streets in Bali with partial hearing. He wants music while he trains, he had a near miss with a car, and he keeps looking over his shoulder because nothing else tells him what's behind.</p>
         </div>
-        <p class="mono cs-sub">How it shows where a sound is</p>
-        <div class="table-scroll">
-        <table class="cs-table cs-table--wide">
-          <thead class="mono"><tr><th scope="col">Option</th><th scope="col">What we'd gain</th><th scope="col">What we'd give up</th><th scope="col">Risk</th></tr></thead>
-          <tbody>
-            <tr><td>An arrow on any iPhone, from a best guess</td><td>Works on every phone.</td><td>Accuracy: an ordinary iPhone can't reliably tell where a sound comes from.</td><td>An arrow that points the wrong way is worse than no arrow.</td></tr>
-            <tr><td>"Nearby, direction unknown", with ripples instead of an arrow</td><td>Never misleads.</td><td>The "where", which is half of what a runner needs to know.</td><td>The alert says something is there but not where to look.</td></tr>
-            <tr class="is-chosen"><td>Real direction from the spatial microphones on iPhone 16 and newer<span class="cs-pick mono">Chosen</span></td><td>An arrow you can trust: behind left, ahead right.</td><td>Older iPhones.</td><td>A smaller audience at launch.</td></tr>
-          </tbody>
-        </table>
+        <div class="al-pb__col">
+          <span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3.5" width="8" height="17" rx="2"/><path d="M4.5 9v6M19.5 9v6M2 10.5v3M22 10.5v3"/></svg></span>
+          <p>The first version of Alerta could already hear the road, but it leaned on sound cues and sorted every alert into four urgency levels. For someone who can't count on hearing a spoken cue, that misses the point. A tap you can't tell apart from the last one is just noise. So before adding anything new, the alert itself had to become something you feel and understand at a glance.</p>
         </div>
       </div>
     </section>
 
-    <!-- § 03 Decision -->
-    <section class="cs-block" id="decision">
-      <div class="cs-block__label">
-        <span class="mono">§ 03</span>
-        <h2>The decision</h2>
+    <!-- 01.1 The moment -->
+    <section class="al-sec" id="moment">
+      <figure class="al-banner al-banner--cyc">
+        <img src="../assets/alerta/cycling.jpg" alt="Alerta on a phone mounted to bicycle handlebars, showing an orange alert: car, to the right." width="1800" height="2400" loading="lazy">
+        <div class="al-banner__txt">
+          <p class="al-n">01.1</p>
+          <h2>The car you can't hear</h2>
+          <p>A cyclist rides at the edge of a road. A car is closing in, four metres behind on the left.</p>
+        </div>
+        <dl class="al-float">
+          <div><dt>Without Alerta</dt><dd>Nothing tells you.</dd></div>
+          <div class="is-or"><dt>With Alerta</dt><dd>The phone taps twice and shows the car, how close it is and which side: car, behind left, 4 m.</dd></div>
+        </dl>
+        <figcaption>Fig. 2: On the handlebars, an orange alert: car, to the right. Photo from alerta.id.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 02 Options -->
+    <section class="al-sec" id="options">
+      <p class="al-n">02</p>
+      <h2>The <i>options</i></h2>
+      <p class="al-big al-big--in">Two questions shaped the design: how should a warning reach you, and how should it show where a sound is?</p>
+
+      <h3 class="al-q">How the warning reaches you</h3>
+      <div class="al-opts">
+        <article>
+          <h4>Spoken and sound cues, as in the first version</h4>
+          <dl>
+            <div><dt>What we'd gain</dt><dd>A cue can say exactly what it is: "horn nearby".</dd></div>
+            <div><dt>What we'd give up</dt><dd>The people it's for, who may not hear it. It also fights with their music.</dd></div>
+            <div><dt>Risk</dt><dd>The warning that matters is the one that goes unheard.</dd></div>
+          </dl>
+        </article>
+        <article>
+          <h4>Apple Watch first</h4>
+          <dl>
+            <div><dt>What we'd gain</dt><dd>A tap on the wrist is hard to miss.</dd></div>
+            <div><dt>What we'd give up</dt><dd>A second app to design, build, sync and test before anyone could use it.</dd></div>
+            <div><dt>Risk</dt><dd>The first release slips, and people without a Watch are left out.</dd></div>
+          </dl>
+        </article>
+        <article class="is-chosen">
+          <span class="al-pick">Chosen</span>
+          <h4>iPhone, haptics first, with a screen you can read at a glance</h4>
+          <dl>
+            <div><dt>What we'd gain</dt><dd>One device people already carry. Works pocketed, on silent and with music playing.</dd></div>
+            <div><dt>What we'd give up</dt><dd>Where the phone sits changes what the mic hears and how a tap feels.</dd></div>
+            <div><dt>Risk</dt><dd>If the taps all feel the same, people can't tell one alert from another.</dd></div>
+          </dl>
+        </article>
       </div>
-      <div class="cs-block__body">
-        <p class="lead">Feel it first, then see it, on the phone you already carry.</p>
+
+      <h3 class="al-q">How it shows where a sound is</h3>
+      <div class="al-opts">
+        <article>
+          <h4>An arrow on any iPhone, from a best guess</h4>
+          <dl>
+            <div><dt>What we'd gain</dt><dd>Works on every phone.</dd></div>
+            <div><dt>What we'd give up</dt><dd>Accuracy: an ordinary iPhone can't reliably tell where a sound comes from.</dd></div>
+            <div><dt>Risk</dt><dd>An arrow that points the wrong way is worse than no arrow.</dd></div>
+          </dl>
+        </article>
+        <article>
+          <h4>"Nearby, direction unknown", with ripples instead of an arrow</h4>
+          <dl>
+            <div><dt>What we'd gain</dt><dd>Never misleads.</dd></div>
+            <div><dt>What we'd give up</dt><dd>The "where", which is half of what a runner needs to know.</dd></div>
+            <div><dt>Risk</dt><dd>The alert says something is there but not where to look.</dd></div>
+          </dl>
+        </article>
+        <article class="is-chosen">
+          <span class="al-pick">Chosen</span>
+          <h4>Real direction from the spatial microphones on iPhone 16 and newer</h4>
+          <dl>
+            <div><dt>What we'd gain</dt><dd>An arrow you can trust: behind left, ahead right.</dd></div>
+            <div><dt>What we'd give up</dt><dd>Older iPhones.</dd></div>
+            <div><dt>Risk</dt><dd>A smaller audience at launch.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 Decision -->
+    <section class="al-sec" id="decision">
+      <p class="al-n">03</p>
+      <h2>The <i>decision</i></h2>
+      <p class="al-stmt"><b>Feel it first,</b> then see it, <b>on the phone you already carry.</b></p>
+      <div class="al-cards al-cards--3">
         <p>Haptics came first because touch works for everyone Alerta is for, whatever they can hear. The phone came before the Watch because it is the device people already bring on a run, and a first release that worked mattered more than a wider one that slipped. The Watch is still coming, as an extra place for the same taps.</p>
         <p>For direction, we chose accuracy over reach. Supporting only iPhone 16 and newer leaves some people out, but pointing a runner the wrong way would break the one thing the app has to earn: trust. When the phone can't tell, it says so instead of guessing.</p>
         <p>The same rule decided what waited. Emergency contacts, check-ins, sharing and a fitness log were all on the board. They come later, once the alert itself is something people rely on.</p>
       </div>
     </section>
 
-    <!-- § 03.1 How it works -->
-    <section class="cs-block" id="how">
-      <div class="cs-block__label">
-        <span class="mono">§ 03.1</span>
-        <h2>Three steps, one screen</h2>
-      </div>
-      <div class="cs-block__body">
+    <!-- 03.1 How it works -->
+    <section class="al-sec" id="how">
+      <div class="al-head2">
+        <div>
+          <p class="al-n">03.1</p>
+          <h2>Three steps, <i>one screen</i></h2>
+        </div>
         <p>Set it going before you head out. After that there is nothing to watch or tap; it comes to you.</p>
-        <ol class="cs-steps">
-          <li><span class="mono">01</span><p><strong>Tap Start</strong>No account needed. When Home says you're all set, one button starts your run or ride.</p></li>
-          <li><span class="mono">02</span><p><strong>Pocket it, mic out</strong>A three-second countdown gives you time to pocket the phone face-out or hold it. The microphones stay uncovered.</p></li>
-          <li><span class="mono">03</span><p><strong>Feel it, then see it</strong>The iPhone taps, harder as a sound gets closer. One glance shows what it is and where it's coming from.</p></li>
-        </ol>
       </div>
+      <ol class="al-steps">
+        <li><span>01</span><h3>Tap Start</h3><p>No account needed. When Home says you're all set, one button starts your run or ride.</p></li>
+        <li class="is-or"><span>02</span><h3>Pocket it, mic out</h3><p>A three-second countdown gives you time to pocket the phone face-out or hold it. The microphones stay uncovered.</p></li>
+        <li><span>03</span><h3>Feel it, then see it</h3><p>The iPhone taps, harder as a sound gets closer. One glance shows what it is and where it's coming from.</p></li>
+      </ol>
     </section>
 
-    <!-- § 03.2 What it hears -->
-    <section class="cs-wide" id="hears">
-      <header class="cs-wide__head">
-        <span class="mono">§ 03.2</span>
-        <h2>It hears the road, and the people on it</h2>
-        <p class="mono">Thirteen sounds, each placed around you and graded far, close or very close</p>
-      </header>
-      <div class="scope">
+    <!-- 03.2 What it hears -->
+    <section class="al-sec" id="hears">
+      <div class="al-head2">
         <div>
-          <p class="mono scope__tag">People</p>
+          <p class="al-n">03.2</p>
+          <h2>It hears the road, <i>and the people on it</i></h2>
+        </div>
+        <p>Thirteen sounds, each placed around you and graded far, close or very close</p>
+      </div>
+      <div class="al-hears">
+        <div>
+          <h3>People</h3>
           <ul>
             <li>Someone called you: add your name in the app, and you feel it and see which side</li>
-            <li>Someone warned you: shouted warnings like "watch out" or "careful" are always a high alert</li>
+            <li class="u">Someone warned you: shouted warnings like "watch out" or "careful" are always a high alert</li>
             <li>Shout</li>
-            <li>Scream (always urgent)</li>
+            <li class="u">Scream (always urgent)</li>
           </ul>
         </div>
         <div>
-          <p class="mono scope__tag">Traffic &amp; more</p>
+          <h3>Traffic &amp; more</h3>
           <ul>
             <li>Vehicle: cars, vans, trucks, buses and motorbikes</li>
             <li>Horn</li>
-            <li>Siren (always urgent)</li>
+            <li class="u">Siren (always urgent)</li>
             <li>Bicycle, including bells</li>
             <li>Reversing vehicle</li>
-            <li>Skidding (always urgent)</li>
-            <li>Train (always urgent)</li>
+            <li class="u">Skidding (always urgent)</li>
+            <li class="u">Train (always urgent)</li>
             <li>Dog</li>
           </ul>
         </div>
-        <div>
-          <p class="mono scope__tag">When it can't name it</p>
+        <div class="is-dark">
+          <h3>When it can't name it</h3>
           <ul>
             <li>Something approaching: with the screen off it can't always name the sound, but it still says something is getting closer</li>
           </ul>
@@ -195,108 +241,102 @@
       </div>
     </section>
 
-    <!-- § 03.3 Haptics -->
-    <section class="cs-block" id="haptics">
-      <div class="cs-block__label">
-        <span class="mono">§ 03.3</span>
-        <h2>Closer means stronger</h2>
+    <!-- 03.3 Haptics -->
+    <section class="al-sec" id="haptics">
+      <figure class="al-banner al-banner--run">
+        <img src="../assets/alerta/running.jpg" alt="A runner with Alerta in an armband, showing a red alert: car, to the right." width="1180" height="1360" loading="lazy">
+        <div class="al-banner__txt">
+          <p class="al-n">03.3</p>
+          <h2>Closer means stronger</h2>
+          <p>A different rhythm for each distance, so you can tell how near a car is without looking.</p>
+        </div>
+      </figure>
+      <div class="al-gauges">
+        <div><svg viewBox="0 0 120 66" aria-hidden="true"><path class="tr" d="M10 60a50 50 0 0 1 100 0"/><path class="fl" pathLength="100" stroke-dasharray="30 100" d="M10 60a50 50 0 0 1 100 0"/></svg><p class="al-gauges__v">30%</p><h3>Far</h3><p>Heartbeat: a double beat</p></div>
+        <div><svg viewBox="0 0 120 66" aria-hidden="true"><path class="tr" d="M10 60a50 50 0 0 1 100 0"/><path class="fl" pathLength="100" stroke-dasharray="50 100" d="M10 60a50 50 0 0 1 100 0"/></svg><p class="al-gauges__v">50%</p><h3>Close</h3><p>Rapid: quick taps</p></div>
+        <div class="is-or"><svg viewBox="0 0 120 66" aria-hidden="true"><path class="tr" d="M10 60a50 50 0 0 1 100 0"/><path class="fl" pathLength="100" stroke-dasharray="90 100" d="M10 60a50 50 0 0 1 100 0"/></svg><p class="al-gauges__v">90%</p><h3>Very close</h3><p>S.O.S.: 3 short, 3 long, 3 short</p></div>
       </div>
-      <div class="cs-block__body">
-        <p class="lead">A different rhythm for each distance, so you can tell how near a car is without looking.</p>
-        <table class="cs-table">
-          <thead class="mono"><tr><th scope="col">Distance</th><th scope="col">Pattern</th><th scope="col">Strength</th></tr></thead>
-          <tbody>
-            <tr><td>Far</td><td>Heartbeat: a double beat</td><td>30%</td></tr>
-            <tr><td>Close</td><td>Rapid: quick taps</td><td>50%</td></tr>
-            <tr><td>Very close</td><td>S.O.S.: 3 short, 3 long, 3 short</td><td>90%</td></tr>
-          </tbody>
-        </table>
-        <p>People who prefer their own pattern can record it in the app. Haptics play even on silent, and keep going with the screen off and the phone pocketed. A Live Activity shows what and where on the Lock Screen. Apple Watch support is coming, so alerts can tap the wrist when the phone is out of reach.</p>
+      <p class="al-body">People who prefer their own pattern can record it in the app. Haptics play even on silent, and keep going with the screen off and the phone pocketed. A Live Activity shows what and where on the Lock Screen. Apple Watch support is coming, so alerts can tap the wrist when the phone is out of reach.</p>
+    </section>
+
+    <!-- 03.4 Screens -->
+    <section class="al-sec" id="screens">
+      <div class="al-head2">
+        <div>
+          <p class="al-n">03.4</p>
+          <h2>Screens</h2>
+        </div>
+        <p>During a run: a very close car, a pause, and the session afterwards.</p>
+      </div>
+      <figure class="al-shots al-shots--3">
+        <div>
+          <img src="../assets/alerta/web/flat-alert-red.jpg" alt="Alerta on an iPhone during a run: a red alert, car to the left, with earlier alerts below and Haptics, Sound and pause buttons." width="736" height="920" loading="lazy">
+          <img src="../assets/alerta/web/hand-paused.jpg" alt="Alerta paused on a hand-held iPhone: not listening, with Resume and End session." width="736" height="920" loading="lazy">
+          <img src="../assets/alerta/web/hand-overview.jpg" alt="Alerta session overview on a hand-held iPhone: a 1:15:02 run at Kuta Beach with 112 alerts, alerts by distance and the latest alerts." width="736" height="920" loading="lazy">
+        </div>
+        <figcaption>Fig. 3: A red alert, car to the left; a paused session; and the overview after a run.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 03.5 Privacy -->
+    <section class="al-sec" id="privacy">
+      <p class="al-n">03.5</p>
+      <h2>Private <i>by design</i></h2>
+      <p class="al-big al-big--in">An app that listens all the time should say exactly what happens to what it hears.</p>
+      <div class="al-priv">
+        <div><span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span><h3>Microphone</h3><p>All audio is analysed on the iPhone. Nothing is recorded or uploaded.</p></div>
+        <div><span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5h16v10H9l-5 4z"/></svg></span><h3>Your name &amp; warnings</h3><p>Speech is recognised on the iPhone only. Nothing is recorded or sent anywhere.</p></div>
+        <div><span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><h3>Sign-in</h3><p>Continue as a guest. Sign in with Apple only to sync sessions.</p></div>
+        <div><span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.5 1.5H5zM10 20.5h4"/></svg></span><h3>Notifications</h3><p>Only for hazards. Nothing promotional, ever.</p></div>
+        <div><span class="al-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><h3>Location</h3><p>Used only while a session runs, to save the route on the iPhone and show where each alert happened.</p></div>
+        <div class="al-priv__ph" aria-hidden="true"><span class="ph"><img src="../assets/alerta/screen-alert.png" alt="" width="1206" height="2622" loading="lazy"></span></div>
       </div>
     </section>
 
-    <!-- § 03.4 Screens -->
-    <section class="cs-block" id="screens">
-      <div class="cs-block__label">
-        <span class="mono">§ 03.4</span>
-        <h2>Screens</h2>
+    <!-- 04 Outcome -->
+    <section class="al-sec" id="outcome">
+      <p class="al-n">04</p>
+      <h2>The <i>outcome</i></h2>
+      <p class="al-stmt"><b>Alerta is out now,</b> free on the App Store, <b>in English and Indonesian.</b></p>
+      <div class="al-cards al-cards--3 al-cards--t">
+        <div><h3>What changed</h3><p>Alerts went from sound cues and four urgency levels to taps graded by distance, thirteen named sounds, and a direction you can trust. All of it runs on the iPhone, with nothing recorded or uploaded.</p></div>
+        <div class="is-or"><h3>My part</h3><p>One of four designers on a team of six. I designed the app in Figma, from welcome and home to the live alert, pause and session overview screens, and worked with the engineers as the design was built.</p></div>
+        <div><h3>Measuring it</h3><p>We don't have usage numbers to publish yet. A feedback form went live in November 2026, asking runners and riders whether they can tell alerts apart by touch alone and read them while moving. Battery use is being measured too.</p></div>
       </div>
-      <div class="cs-block__body">
-        <p class="lead">During a run: a very close car, a pause, and the session afterwards.</p>
-      </div>
-    </section>
-
-    <figure class="dl-gallery">
-      <div class="mini__gallery mini__gallery--3">
-        <img src="../assets/alerta/web/flat-alert-red.jpg" alt="Alerta on an iPhone during a run: a red alert, car to the left, with earlier alerts below and Haptics, Sound and pause buttons." width="736" height="920" loading="lazy">
-        <img src="../assets/alerta/web/hand-paused.jpg" alt="Alerta paused on a hand-held iPhone: not listening, with Resume and End session." width="736" height="920" loading="lazy">
-        <img src="../assets/alerta/web/hand-overview.jpg" alt="Alerta session overview on a hand-held iPhone: a 1:15:02 run at Kuta Beach with 112 alerts, alerts by distance and the latest alerts." width="736" height="920" loading="lazy">
-      </div>
-      <figcaption class="cs-figcap mono">Fig. 3: A red alert, car to the left; a paused session; and the overview after a run.</figcaption>
-    </figure>
-
-    <!-- § 03.5 Privacy -->
-    <section class="cs-block" id="privacy">
-      <div class="cs-block__label">
-        <span class="mono">§ 03.5</span>
-        <h2>Private by design</h2>
-      </div>
-      <div class="cs-block__body">
-        <p class="lead">An app that listens all the time should say exactly what happens to what it hears.</p>
-        <table class="cs-table">
-          <tbody>
-            <tr><th scope="row" class="mono">Microphone</th><td>All audio is analysed on the iPhone. Nothing is recorded or uploaded.</td></tr>
-            <tr><th scope="row" class="mono">Your name &amp; warnings</th><td>Speech is recognised on the iPhone only. Nothing is recorded or sent anywhere.</td></tr>
-            <tr><th scope="row" class="mono">Sign-in</th><td>Continue as a guest. Sign in with Apple only to sync sessions.</td></tr>
-            <tr><th scope="row" class="mono">Notifications</th><td>Only for hazards. Nothing promotional, ever.</td></tr>
-            <tr><th scope="row" class="mono">Location</th><td>Used only while a session runs, to save the route on the iPhone and show where each alert happened.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- § 04 Outcome -->
-    <section class="cs-block" id="outcome">
-      <div class="cs-block__label">
-        <span class="mono">§ 04</span>
-        <h2>The outcome</h2>
-      </div>
-      <div class="cs-block__body">
-        <p class="lead">Alerta is out now, free on the App Store, in English and Indonesian.</p>
-        <table class="cs-table">
-          <tbody>
-            <tr><th scope="row" class="mono">What changed</th><td>Alerts went from sound cues and four urgency levels to taps graded by distance, thirteen named sounds, and a direction you can trust. All of it runs on the iPhone, with nothing recorded or uploaded.</td></tr>
-            <tr><th scope="row" class="mono">My part</th><td>One of four designers on a team of six. I designed the app in Figma, from welcome and home to the live alert, pause and session overview screens, and worked with the engineers as the design was built.</td></tr>
-            <tr><th scope="row" class="mono">Measuring it</th><td>We don't have usage numbers to publish yet. A feedback form went live in November 2026, asking runners and riders whether they can tell alerts apart by touch alone and read them while moving. Battery use is being measured too.</td></tr>
-          </tbody>
-        </table>
-        <p class="mono cs-sub">What I learned</p>
-        <ol class="cs-steps">
-          <li><span class="mono">01</span><p><strong>"Unknown" is a valid answer</strong>An alert that admits it can't tell where a sound is keeps people's trust. One that guesses wrong loses it.</p></li>
-          <li><span class="mono">02</span><p><strong>A cue is only useful if you can tell it apart</strong>Every extra vibration costs attention, so each rhythm had to mean one thing.</p></li>
-          <li><span class="mono">03</span><p><strong>Say what it can't do</strong>Wind, loud music or a covered microphone can hide a sound. Alerta is an extra signal, not a replacement for looking around, and the app says so.</p></li>
-        </ol>
-        <p>It isn't finished. We want to keep shaping it with the people it's for: what it should listen for, how strong the taps should feel, and what it gets wrong.</p>
-      </div>
+      <h3 class="al-q">What I learned</h3>
+      <ol class="al-steps al-steps--learn">
+        <li><span>01</span><h3>"Unknown" is a valid answer</h3><p>An alert that admits it can't tell where a sound is keeps people's trust. One that guesses wrong loses it.</p></li>
+        <li><span>02</span><h3>A cue is only useful if you can tell it apart</h3><p>Every extra vibration costs attention, so each rhythm had to mean one thing.</p></li>
+        <li><span>03</span><h3>Say what it can't do</h3><p>Wind, loud music or a covered microphone can hide a sound. Alerta is an extra signal, not a replacement for looking around, and the app says so.</p></li>
+      </ol>
+      <p class="al-body">It isn't finished. We want to keep shaping it with the people it's for: what it should listen for, how strong the taps should feel, and what it gets wrong.</p>
     </section>
 
     <!-- Credits -->
-    <section class="cs-block" id="team">
-      <div class="cs-block__label">
-        <span class="mono">Credits</span>
-        <h2>The team</h2>
-      </div>
-      <div class="cs-block__body">
+    <section class="al-sec" id="team">
+      <div class="al-head2">
+        <div>
+          <p class="al-n">Credits</p>
+          <h2>The <i>team</i></h2>
+        </div>
         <p>Made by six people at the Apple Developer Academy in Bali, 2026.</p>
-        <dl class="credits">
-          <div><dt>Design</dt><dd>Andi Naufal, Alan Frederick, Keiko Serah, Gloria Kesita</dd></div>
-          <div><dt>Engineering</dt><dd>Wahyu Kurniawan, Vincent Gunawan</dd></div>
-          <div><dt>Ex-members</dt><dd>Dimas Nugraha, Risky Insania Ramadhani (engineering); Natchaya Futragoon (design)</dd></div>
-          <div><dt>Mentors</dt><dd>Joe Sibayan, Head of Apple Developer Academy Bali; John Keating, Design Mentor; Antonio Palomba, Tech Mentor</dd></div>
-        </dl>
-        <p><a href="https://alerta.id/" target="_blank" rel="noopener">Get Alerta at alerta.id ↗</a></p>
       </div>
+      <dl class="al-cards al-cards--4 al-credits">
+        <div><dt>Design</dt><dd>Andi Naufal, Alan Frederick, Keiko Serah, Gloria Kesita</dd></div>
+        <div><dt>Engineering</dt><dd>Wahyu Kurniawan, Vincent Gunawan</dd></div>
+        <div><dt>Ex-members</dt><dd>Dimas Nugraha, Risky Insania Ramadhani (engineering); Natchaya Futragoon (design)</dd></div>
+        <div><dt>Mentors</dt><dd>Joe Sibayan, Head of Apple Developer Academy Bali; John Keating, Design Mentor; Antonio Palomba, Tech Mentor</dd></div>
+      </dl>
+      <p><a class="al-btn" href="https://alerta.id/" target="_blank" rel="noopener">Get Alerta at alerta.id ↗</a></p>
     </section>
+
+    <section class="al-end" aria-label="End of case study">
+      <div class="al-hero__meta"><span>Case study 01 / 04</span><span>Apple Developer Academy, Bali</span><span>2026</span></div>
+      <p class="al-end__t">Thanks for reading</p>
+      <p class="al-word" aria-hidden="true">alerta</p>
+    </section>
+
+    </div>
 
     <a class="cs-next" href="doselatch.html">
       <span class="cs-next__label mono">Next case study: 02 / 04</span>
