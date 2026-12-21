@@ -12,9 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261220r">
-  <link rel="stylesheet" href="doselatch.css?v=3">
+    <link rel="stylesheet" href="../styles.css?v=20261220r">
+  <link rel="stylesheet" href="doselatch.css?v=6">
 </head>
 <body>
 
@@ -32,39 +31,43 @@
   </header>
 
   <main class="case d">
-    <section class="d-hero">
-      <div class="dateline mono"><span>Case study 02 / 04</span><span>iPhone app and smart pill box</span><span>2026</span></div>
-      <div class="d-cover">
-        <div class="d-cover__txt">
-          <h1 class="d-brand"><img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320">DoseLatch</h1>
+    <div class="bx">
+      <div class="bx-meta"><span class="bx-meta__brand"><img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320">DoseLatch</span><span>Case study 02 / 04</span><span>iPhone app and smart pill box</span><span>2026</span></div>
+
+      <section class="t t-hero" aria-label="DoseLatch screens">
+        <div class="t-hero__ph"><span class="dp"><img src="../assets/doselatch/cs/lock.webp" alt="" width="1206" height="2622"></span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="1206" height="2622"></span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652"></span></div>
+      </section>
+
+      <section class="g">
+        <div class="t t-icon s5"><img src="../assets/doselatch/cs/icon.webp" alt="DoseLatch app icon" width="320" height="320"></div>
+        <div class="t t-dark t-intro s7">
+          <h1 class="d-brand">DoseLatch</h1>
           <p class="d-tag">The pill box that <mark>knows it was opened</mark></p>
           <p class="d-lead">An iPhone app sets the schedule. A smart box notices when the lid opens. The whole family sees the dose.</p>
+          <ul class="d-band"><li>Personas</li><li>User flow</li><li>UI design</li><li>Design system</li><li>iPhone app</li><li>Smart pill box</li></ul>
         </div>
-        <span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="DoseLatch home screen: a reminder to take Vitamin D3, two pill boxes named Kitchen box and Mom’s box, and the day’s schedule" width="760" height="1652" fetchpriority="high"></span>
-        <ul class="d-band"><li>Personas</li><li>User flow</li><li>UI design</li><li>Design system</li><li>iPhone app</li><li>Smart pill box</li></ul>
-      </div>
-      <dl class="d-facts">
+      </section>
+      <dl class="d-facts g">
         <div><dt>My role</dt><dd>Lead designer: the app’s screens and its design system</dd></div>
         <div><dt>Team</dt><dd>IoTeam, with four developers</dd></div>
         <div><dt>Product</dt><dd>iPhone app and an ESP32 pill box with a lid sensor</dd></div>
         <div><dt>Stage</dt><dd>Working prototype</dd></div>
       </dl>
-    </section>
 
-    <section class="d-after" id="problem">
-      <div class="d-two">
-        <h2>A reminder app can tell you it’s time. It can’t tell if you <mark>opened the box.</mark></h2>
-        <div>
-          <p>Many people forget medicine, most of all when they manage several, or look after someone who does. In many homes the job lands on one worried relative who keeps asking: “Did you take your pills today?”</p>
-          <p>Reminder apps move the problem. They still depend on someone remembering to tap “taken”, and the family still has to take their word for it.</p>
+      <section class="g" id="problem">
+        <div class="t t-box s5"><img src="../assets/doselatch/cs/box.webp" alt="The DoseLatch pill box" width="526" height="607" loading="lazy"></div>
+        <div class="t s7 t-text">
+          <h2>A reminder app can tell you it’s time. It can’t tell if you <mark>opened the box.</mark></h2>
+          <div class="cols">
+            <p>Many people forget medicine, most of all when they manage several, or look after someone who does. In many homes the job lands on one worried relative who keeps asking: “Did you take your pills today?”</p>
+            <p>Reminder apps move the problem. They still depend on someone remembering to tap “taken”, and the family still has to take their word for it.</p>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="personas">
-      <h2><mark>User personas</mark></h2>
-      <p class="d-lead">The three people in our product document. One forgets, one worries, one wants it simple.</p>
-      <div class="d-people">
+      <section id="personas">
+        <div class="t t-head"><h2><mark>User personas</mark></h2><p class="d-lead">The three people in our product document. One forgets, one worries, one wants it simple.</p></div>
+        <div class="d-people">
         <article class="d-person">
           <div class="d-person__top"><span><img src="../assets/doselatch/cs/i-bell.webp" alt="" loading="lazy"></span><div><h3><mark>Rina</mark></h3><p>32, takes medicine daily</p></div></div>
           <dl><dt>Life</dt><dd>Takes supplements and prescribed medicine every day.</dd><dt>Gets stuck on</dt><dd>Forgets the afternoon dose while she’s at work.</dd><dt>Needs</dt><dd>A reminder, and a way to see if she already opened the box.</dd></dl>
@@ -78,10 +81,9 @@
           <dl><dt>Life</dt><dd>Takes medicine several times a day.</dd><dt>Gets stuck on</dt><dd>Finds complicated apps hard to use.</dd><dt>Needs</dt><dd>Something simple that her family can set up for her.</dd></dl>
         </article>
       </div>
-    </section>
+      </section>
 
-    <section id="journey">
-      <div class="d-jm">
+      <section id="journey" class="t t-dark t-jm">
         <h2><mark>Journey map</mark></h2>
         <p class="d-lead">One dose, from setting up the box to knowing it was taken. Adi sets it up, and his mother takes the medicine.</p>
         <div class="d-map">
@@ -91,67 +93,64 @@
         <div><h3>3. Open the box</h3><p data-k="Actions">Opens the lid and takes the medicine.</p><p data-k="Touchpoints">Pill box, lid sensor</p><p class="q" data-k="Thoughts">“Do I have to log this too?”</p><div class="em" data-k="Emotions"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55C25 55 25 32 50 32S75 26 100 26" fill="none" stroke="#ff9100" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><b style="top:32%">Relieved</b></div><p class="bad" data-k="Pain points">Logging is one more thing to remember.</p><p class="good" data-k="Our answer">The box notices the lid. The app asks once, and one tap records it.</p></div>
         <div><h3>4. Check in</h3><p data-k="Actions">Looks at the dose history from anywhere.</p><p data-k="Touchpoints">Home, dose history</p><p class="q" data-k="Thoughts">“Good. I don’t need to call.”</p><div class="em" data-k="Emotions"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C25 26 25 20 50 20S75 20 100 20" fill="none" stroke="#ff9100" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><b style="top:20%">Calm</b></div><p class="bad" data-k="Pain points">Asking every day wears both of them out.</p><p class="good" data-k="Our answer">One shared schedule. If a dose is missed, the family is told.</p></div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="decision">
-      <h2>What should count as <mark>proof?</mark></h2>
-      <p class="d-lead">This was the decision everything else hangs on. We looked at three ways to know a dose was taken.</p>
-      <div class="d-opts">
+      <section id="decision">
+        <div class="t t-head"><h2>What should count as <mark>proof?</mark></h2><p class="d-lead">This was the decision everything else hangs on. We looked at three ways to know a dose was taken.</p></div>
+        <div class="d-opts">
         <div><span class="d-n">Option A</span><h3>A “taken” button in an app</h3><dl><div><dt>What we’d gain</dt><dd>No hardware. Quick to build and try.</dd></div><div><dt>What we’d give up</dt><dd>Proof. It records a tap, and a tap is easy to forget or fake.</dd></div></dl></div>
         <div class="on"><span class="d-n">Option B: chosen</span><h3>A box that notices its lid opening</h3><dl><div><dt>What we’d gain</dt><dd>The act itself leaves a record. Nobody has to remember to log it, and the phone can be in another room.</dd></div><div><dt>What we’d give up</dt><dd>Certainty about the pill. It knows the lid opened, not what was swallowed. So the app asks for one tap to confirm.</dd></div></dl></div>
         <div><span class="d-n">Option C</span><h3>A sensor in each compartment</h3><dl><div><dt>What we’d gain</dt><dd>It would know which pill left the box.</dd></div><div><dt>What we’d give up</dt><dd>Time and cost. More hardware, more pairing, more to break.</dd></div></dl></div>
       </div>
-      <p class="d-note">The box connects over Bluetooth for setup, then reports over Wi-Fi. Matter and Apple Home would have added certification and build time, so they stay open for later.</p>
-    </section>
+        <p class="t t-note">The box connects over Bluetooth for setup, then reports over Wi-Fi. Matter and Apple Home would have added certification and build time, so they stay open for later.</p>
+      </section>
 
-    <section id="flow">
-      <h2><mark>User flow</mark></h2>
-      <p class="d-lead">Four short paths. Three for setting up, and one that happens every day.</p>
-      <div class="d-lanes">
+      <section id="flow" class="t t-flow">
+        <h2><mark>User flow</mark></h2>
+        <p class="d-lead">Four short paths. Three for setting up, and one that happens every day.</p>
+        <div class="d-lanes">
         <div class="d-lane"><h3>First launch</h3><ol><li><span>Open app</span></li><li><span>Sign in with Apple</span></li><li><span class="a">New here?</span></li><li><span>Name and date of birth</span></li><li><span class="s">Create a family or enter a code</span></li><li><span class="m">Home</span></li></ol></div>
         <div class="d-lane"><h3>Add a box</h3><ol><li><span class="m">Home</span></li><li><span>Scan for nearby boxes</span></li><li><span>Name it, join <i>Wi-Fi</i></span></li><li><span class="a">Connected?</span></li><li><div class="d-fork"><span class="ok">Yes: box on Home</span><span class="no">No: help, then retry</span></div></li></ol></div>
         <div class="d-lane"><h3>Add a medicine</h3><ol><li><span class="m">Medicine</span></li><li><span>Name, box and quantity</span></li><li><span>Daily, weekly or hourly</span></li><li><span class="s">Grace period</span></li><li><span>Review every dose</span></li><li><span class="ok">Saved</span></li></ol></div>
         <div class="d-lane"><h3>Every dose</h3><ol><li><span>Scheduled</span></li><li><span class="m">Due: reminder sent</span></li><li><span class="a">Lid opened in time?</span></li><li><div class="d-fork"><span class="">Yes: “Did you take it?”</span><span class="">No: window ends</span></div></li><li><div class="d-fork"><span class="ok">Yes, tapped: taken</span><span class="no">Missed: family told</span></div></li></ol></div>
       </div>
-    </section>
+      </section>
 
-    <section id="reminders">
-      <div class="d-rem">
-        <span class="dp"><img src="../assets/doselatch/cs/lock.webp" alt="iPhone Lock Screen at 09.41 with a DoseLatch notification: Time for your medication. Take Vitamin D3 now." width="760" height="1652" loading="lazy"></span>
-        <div>
-          <h2><mark>Reminders</mark> that know what happened</h2>
-          <p class="d-lead">Four messages, each sent by something real: the clock or the lid. They go to everyone in the family, so nobody has to pass the news on.</p>
-          <div class="d-crop"><img src="../assets/doselatch/cs/lock.webp" alt="The reminder up close: Time for your medication. Take Vitamin D3 now." width="1206" height="2622" loading="lazy"></div>
+      <section id="reminders">
+        <div class="g">
+          <div class="t t-or t-lock s5"><span class="dp"><img src="../assets/doselatch/cs/lock.webp" alt="" width="1206" height="2622" loading="lazy"></span></div>
+          <div class="t s7 t-text t-rem">
+            <h2><mark>Reminders</mark> that know what happened</h2>
+            <p class="d-lead">Four messages, each sent by something real: the clock or the lid. They go to everyone in the family, so nobody has to pass the news on.</p>
+            <div class="d-crop"><img src="../assets/doselatch/cs/lock.webp" alt="" width="1206" height="2622" loading="lazy"></div>
+          </div>
         </div>
-      </div>
-      <ul class="d-cards">
+        <ul class="d-cards">
         <li class="d-card "><div class="d-push"><img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320" loading="lazy"><span><b>Time for your medication</b>Take Vitamin D3 now.</span></div><h3>Due</h3><p>Sent when the dose window opens.</p></li>
         <li class="d-card b"><div class="d-push"><img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320" loading="lazy"><span><b>Confirm medication</b>Did you take Metformin? Please confirm.</span></div><h3>Lid opened</h3><p>Sent when the box is opened inside the window. One tap records it.</p></li>
         <li class="d-card c"><div class="d-push"><img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320" loading="lazy"><span><b>Dose missed</b>Omega-3 was not taken in time.</span></div><h3>Missed</h3><p>Sent when the window closes and the lid never moved.</p></li>
         <li class="d-card e"><div class="d-push"><img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320" loading="lazy"><span><b>Pill box opened</b>Mom’s box was opened.</span></div><h3>Nothing due</h3><p>Sent when the box is opened with no dose planned.</p></li>
       </ul>
-    </section>
+      </section>
 
-    <section id="box">
-      <h2>The app and the box: <mark>one dose, two halves</mark></h2>
-      <p class="d-lead">The phone knows the plan. The box knows what happened. Neither is enough alone.</p>
-      <div class="d-pair">
+      <section id="box">
+        <div class="t t-head"><h2>The app and the box: <mark>one dose, two halves</mark></h2><p class="d-lead">The phone knows the plan. The box knows what happened. Neither is enough alone.</p></div>
+        <div class="d-pair">
         <figure><div class="d-pair__img"><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="Name Device, step 2 of 3: a name for the box and the home Wi-Fi" width="760" height="1652" loading="lazy"></span></div><figcaption><span class="d-n">01</span><h3>Pair it once</h3>The phone finds the box over Bluetooth, gives it a name and passes on the Wi-Fi. A stepper shows how much is left.</figcaption></figure>
         <figure><div class="d-pair__img"><img class="d-pair__box" src="../assets/doselatch/cs/box.webp" alt="The DoseLatch pill box: a clear box of medicine with a handle, a latch and a green status light" width="526" height="607" loading="lazy"></div><figcaption><span class="d-n">02</span><h3>Then it works alone</h3>A magnetic switch on the lid tells the ESP32 board when it opens. If the Wi-Fi drops, the box keeps the event and sends it later.</figcaption></figure>
         <figure><div class="d-pair__img"><span class="dp"><img src="../assets/doselatch/cs/device-light.webp" alt="Device page for Mom’s box: connected, enabled, firmware 1.0.0, and options to rename it or change the Wi-Fi" width="760" height="1652" loading="lazy"></span></div><figcaption><span class="d-n">03</span><h3>Checked from anywhere</h3>Each box has its own page: is it connected, when was it last seen, and a way to move it to new Wi-Fi.</figcaption></figure>
       </div>
-    </section>
+      </section>
 
-    <section id="modes">
-      <h2>Same app, <mark>light and dark</mark></h2>
-      <div class="d-wall" role="img" aria-label="A tilted wall of DoseLatch screens, split down the middle: the left half in light mode, the right half in dark mode"><div><div class="d-wall__in"><span><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/meds-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/profile-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span></div></div><div><div class="d-wall__in"><span><span class="dp"><img src="../assets/doselatch/cs/name-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/meds-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/login-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/profile-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span></div></div></div>
-      <div class="d-cap"><div><h3>Light for the morning dose</h3>White cards on a pale grey, so the orange reminder is the first thing you see.</div><div><h3>Dark for the one before bed</h3>The same layout on near-black. Orange and green keep the same meaning in both.</div></div>
-    </section>
+      <section id="modes">
+        <div class="t t-head"><h2>Same app, <mark>light and dark</mark></h2></div>
+        <div class="d-wall" role="img" aria-label="A tilted wall of DoseLatch screens, split down the middle: the left half in light mode, the right half in dark mode"><div><div class="d-wall__in"><span><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/meds-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/profile-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-light.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="" width="760" height="1652" loading="lazy"></span></span></div></div><div><div class="d-wall__in"><span><span class="dp"><img src="../assets/doselatch/cs/name-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/meds-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/login-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/profile-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/taken-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/name-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span><span><span class="dp"><img src="../assets/doselatch/cs/profile-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/meds-dark.webp" alt="" width="760" height="1652" loading="lazy"></span><span class="dp"><img src="../assets/doselatch/cs/login-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></span></div></div></div>
+        <div class="d-cap"><div class="t"><h3>Light for the morning dose</h3>White cards on a pale grey, so the orange reminder is the first thing you see.</div><div class="t t-dark"><h3>Dark for the one before bed</h3>The same layout on near-black. Orange and green keep the same meaning in both.</div></div>
+      </section>
 
-    <section id="steps">
-      <h2><mark>Step by step</mark></h2>
-      <ol class="d-steps"><svg viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 230C60 130 130 130 200 260S330 430 400 300 530 130 600 260 730 430 800 300 940 180 1000 300" fill="none" stroke="#ff9100" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13" vector-effect="non-scaling-stroke"/></svg>
+      <section id="steps" class="t t-steps">
+        <h2><mark>Step by step</mark></h2>
+        <ol class="d-steps"><svg viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 230C60 130 130 130 200 260S330 430 400 300 530 130 600 260 730 430 800 300 940 180 1000 300" fill="none" stroke="#ff9100" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13" vector-effect="non-scaling-stroke"/></svg>
         <li><span class="dp"><img src="../assets/doselatch/cs/login-light.webp" alt="Sign in screen: Smart Box. Simple Tracking. Safe Family." width="760" height="1652" loading="lazy"></span><h3>1 Sign in</h3><p>One button, with Apple.</p></li>
         <li><span class="dp"><img src="../assets/doselatch/cs/family-light.webp" alt="Manage Family: Sari’s family with three members and an invite code" width="760" height="1652" loading="lazy"></span><h3>2 Share</h3><p>Everyone joins with a short code.</p></li>
         <li><span class="dp"><img src="../assets/doselatch/cs/sched-light.webp" alt="Adding a medicine: quantity, daily schedule at 08.00 and a grace period" width="760" height="1652" loading="lazy"></span><h3>3 Schedule</h3><p>Pick the time, and how early or late is fine.</p></li>
@@ -159,48 +158,49 @@
         <li><span class="dp"><img src="../assets/doselatch/cs/taken-light.webp" alt="Medicine detail for Metformin with a history of taken doses" width="760" height="1652" loading="lazy"></span><h3>5 Done</h3><p>It lands in the dose history.</p></li>
         <li class="d-end">✓ Taken 7.04</li>
       </ol>
-    </section>
+      </section>
 
-    <section id="system">
-      <h2><mark>Design System</mark></h2>
-      <p class="d-lead">Orange, not red. It draws the eye with some urgency but still feels warm. A reminder shouldn’t feel like an alarm, so red is saved for things that went wrong.</p>
-      <ul class="d-sw">
+      <section id="system">
+        <div class="g">
+          <div class="t t-dark t-spec s8" aria-hidden="true"><span class="t-spec__a">Aa</span><span class="t-spec__n">SF Pro</span><svg viewBox="0 0 800 520" preserveAspectRatio="none"><g fill="none" stroke="#fff" stroke-opacity=".22"><path d="M0 120H800M0 395H800M0 470H800M130 0V520M520 0V520"/><circle cx="360" cy="300" r="150"/></g><g fill="#161616" stroke="#fff" stroke-opacity=".5"><rect x="125" y="115" width="10" height="10"/><rect x="515" y="390" width="10" height="10"/><rect x="355" y="145" width="10" height="10"/><rect x="505" y="295" width="10" height="10"/></g></svg></div>
+          <div class="t t-head t-syshead s4"><h2><mark>Design System</mark></h2><p class="d-lead">Orange, not red. It draws the eye with some urgency but still feels warm. A reminder shouldn’t feel like an alarm, so red is saved for things that went wrong.</p></div>
+        </div>
+        <div class="t t-swatch"><ul class="d-sw">
         <li style="background:#ff9100"><b>brandAccent<span>#FF9100</span></b>Reminders, today, and the main button.</li>
         <li style="background:#ff5a00"><b>brandAccentStrong<span>#FF5A00</span></b>The headline on the sign-in screen.</li>
         <li style="background:#ffdaa6"><b>brandAccentLight<span>#FFDAA6</span></b>Steps already done, quiet badges.</li>
         <li style="background:#22c55e"><b>brandSuccess<span>#22C55E</span></b>Taken, enabled, confirm.</li>
         <li style="background:#f4f5f6"><b>brandSurface<span>#F4F5F6</span></b>The page behind the cards.</li>
         <li style="background:#121214;color:#fff"><b>brandSurface, dark<span>#121214</span></b>The same page at night.</li>
-      </ul>
-      <div class="d-ty">
+      </ul><span class="dp"><img src="../assets/doselatch/cs/home-dark.webp" alt="" width="760" height="1652" loading="lazy"></span></div>
+        <div class="d-ty">
         <div><span class="d-ty__aa" aria-hidden="true">Aa</span><div><h3>SF Pro</h3><ul><li style="font-weight:400">Regular</li><li style="font-weight:500">Medium</li><li style="font-weight:600">Semibold</li><li style="font-weight:700">Bold</li></ul></div></div>
         <div class="k"><strong>21 <span>/ 30</span></strong><div><h3>Numbers people act on</h3>Pills left, so nobody runs out by surprise.</div></div>
         <div><ul class="d-badges"><li style="background:#d3f5df;color:#0d5a2a">Taken</li><li style="background:#ffd3cd;color:#8f1d10">Missed</li><li style="background:#ffdaa6;color:#6b3000">1 pill</li><li>Pending</li></ul><div><h3>Status is always a word</h3>Colour helps, but nobody has to rely on it.</div></div>
       </div>
-      <div class="d-lang"><div><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="Home in English" width="760" height="1652" loading="lazy"></span></div><div><span class="dp"><img src="../assets/doselatch/cs/home-id.webp" alt="Home in Indonesian: Beranda, Perlu perhatian, Waktunya minum Vitamin D3" width="760" height="1652" loading="lazy"></span></div></div>
-      <p class="d-note">English and Indonesian, switched from the Profile tab.</p>
-    </section>
+        <div class="d-lang"><div><span class="dp"><img src="../assets/doselatch/cs/home-light.webp" alt="Home in English" width="760" height="1652" loading="lazy"></span></div><div><span class="dp"><img src="../assets/doselatch/cs/home-id.webp" alt="Home in Indonesian: Beranda, Perlu perhatian, Waktunya minum Vitamin D3" width="760" height="1652" loading="lazy"></span></div></div>
+        <p class="t t-note">English and Indonesian, switched from the Profile tab.</p>
+      </section>
 
-    <section id="outcome">
-      <div class="d-two">
-        <h2>The outcome: a <mark>working pair</mark></h2>
-        <div><p>The app and the box talk to a live backend. Opening the lid starts the record, one tap finishes it, and the whole family sees the same schedule.</p><p>It’s a prototype, so there are no usage numbers yet. The next step is testing with families: can they pair a box on their own, and do they trust what the history says?</p></div>
-      </div>
-      <ol class="d-learn">
+      <section id="outcome">
+        <div class="t t-text t-out">
+          <h2>The outcome: a <mark>working pair</mark></h2>
+          <div class="cols"><p>The app and the box talk to a live backend. Opening the lid starts the record, one tap finishes it, and the whole family sees the same schedule.</p><p>It’s a prototype, so there are no usage numbers yet. The next step is testing with families: can they pair a box on their own, and do they trust what the history says?</p></div>
+        </div>
+        <ol class="d-learn">
         <li><h3>Name what the sensor really knows</h3>“Box opened” and “pill taken” aren’t the same thing, and the app shouldn’t pretend they are.</li>
         <li><h3>Design for two people at once</h3>One wants to be left alone. The other wants to know. A shared schedule has to serve both.</li>
         <li><h3>Colour carries tone</h3>The same reminder in red reads as a scolding. In orange it reads as a nudge.</li>
       </ol>
-    </section>
+      </section>
 
-    <section class="d-thanks">
-      <img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320" loading="lazy">
-      <h2>Thanks for reading</h2>
-      <p>Smart box. Simple tracking. Safe family.</p>
-      <p class="d-note" style="margin:14px auto 0">Screens are from the real app, filled with sample people and medicine.</p>
-      <div class="d-thanks__band"></div>
-    </section>
-
+      <section class="t t-dark d-thanks">
+        <img src="../assets/doselatch/cs/icon.webp" alt="" width="320" height="320" loading="lazy">
+        <h2>Thanks for reading</h2>
+        <p>Smart box. Simple tracking. Safe family.</p>
+        <p class="d-note">Screens are from the real app, filled with sample people and medicine.</p>
+      </section>
+    </div>
     <a class="cs-next" href="qourt.html">
       <span class="cs-next__label mono">Next case study: 03 / 04</span>
       <span class="cs-next__title"><span>Qourt</span><span aria-hidden="true">→</span></span>
