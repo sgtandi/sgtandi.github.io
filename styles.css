@@ -454,3 +454,12 @@ main.case { max-width: none; margin: 0; padding: 0 var(--side); }
   .nx__l { margin-top: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .nx__go, .nx__img > img, .nx__fan img { transition: none; } }
+
+/* NusaTravela before/after: screens in a notched iPhone */
+.ba__shot .ip { display: grid; place-items: center; aspect-ratio: 1 / 1; border: 1px solid var(--line); background: #f3f3f3; }
+.ba__shot .ip__f { position: relative; display: block; width: 40%; padding: 1.9%; background: #0b0b0c; border-radius: 16% / 7.4%; container-type: inline-size;
+  box-shadow: 0 0 0 1px #2b2b2d, 0 0 0 2.5px #a7a6a3, 0 0 0 3.5px #4a4947, 0 18px 30px -14px rgba(0,0,0,.4); }
+.ba__shot .ip img { display: block; width: 100%; aspect-ratio: 336 / 776; height: auto; padding: 0; border: 0; border-radius: 12.5% / 5.6%; background: #fff; object-fit: cover; }
+.ba__shot .ip__n { position: absolute; top: 5.2cqw; left: 50%; translate: -50% 0; width: 48cqw; height: 7.4cqw; border-radius: 0 0 4.4cqw 4.4cqw; background: #0b0b0c; }
+.ba__shot .ip__n::before { content: ""; position: absolute; top: 2.6cqw; left: 50%; width: 12cqw; height: 1.4cqw; margin-left: -8cqw; border-radius: 1cqw; background: #2a2b2e; }
+.ba__shot .ip__n::after { content: ""; position: absolute; top: 2.1cqw; left: 50%; width: 2.6cqw; height: 2.6cqw; margin-left: 6.5cqw; border-radius: 50%; background: radial-gradient(circle at 40% 40%, #2c3c6a, #0a0d16 70%); }

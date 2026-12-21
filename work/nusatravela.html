@@ -11,8 +11,9 @@
   <meta name="description" content="NusaTravela, a six-week UX case study for an online travel agent app that surfaces nearby and hidden-gem destinations and lets travellers skip the ticket queue.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261221c">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261221d">
+  <link rel="stylesheet" href="nusatravela.css?v=1">
 </head>
 <body>
 
@@ -31,406 +32,334 @@
     </div>
   </header>
 
-  <main class="case">
-    <section class="cs-hero">
-      <div class="dateline mono">
-        <span>Case study 04 / 04</span>
-        <span>UI/UX case study, mobile</span>
-        <span>2022</span>
+  <main class="case nt">
+   <div class="nt-w">
+
+    <!-- Hero -->
+    <section class="nt-p nt-p--blue nt-hero">
+      <svg class="nt-hero__road" viewBox="0 0 1400 900" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 640 C 260 640 300 330 620 330 S 980 120 1460 160"/><path d="M180 960 C 300 760 520 760 700 720 S 1100 520 1460 560"/><path d="M-40 260 C 200 300 360 140 540 -40" /></svg>
+      <div class="nt-hero__bar">
+        <span class="nt-logo"><span class="nt-logo__m">NT</span>NusaTravela</span>
+        <span class="nt-hero__chips"><span>Case study 04 / 04</span><span>UI/UX case study, mobile</span></span>
       </div>
-      <h1 class="cs-title"><span>NusaTravela</span></h1>
-      <p class="cs-deck">An online travel agent app for the holiday destinations <em>near you</em>, and the end of queuing for a ticket when you get there.</p>
-
-      <dl class="cs-meta mono">
-        <div><dt>Role</dt><dd>UX Lead &amp; UX Researcher</dd></div>
-        <div><dt>Team</dt><dd>5 people: 1 UX lead, 1 UX researcher, 3 UI designers</dd></div>
-        <div><dt>Duration</dt><dd>6 weeks, 2022</dd></div>
-        <div><dt>Tools</dt><dd>Figma, Adobe Photoshop</dd></div>
-        <div><dt>Link</dt><dd><a href="https://www.behance.net/gallery/148865531/NusaTravela-Online-Travel-Agent-App" target="_blank" rel="noopener">Behance case study ↗</a></dd></div>
-      </dl>
-    </section>
-
-    <figure class="cs-cover cs-cover--board">
-      <img class="cs-cover__img" src="../assets/nusatravela/web/board-cover.jpg" alt="NusaTravela cover: 'Book the trip. Skip the queue.' beside two phones, the home screen with nearby destinations and the QR ticket, with four features: destinations near you, e-wallet payment, QR ticket at the gate, Covid-19 rules built in." width="1600" height="1200" fetchpriority="high">
-      <figcaption class="cs-figcap mono">Fig. 1: NusaTravela, the final design.</figcaption>
-    </figure>
-
-    <!-- § 01 Problem -->
-    <section class="cs-block" id="brief">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 01</span>
-        <h2>The problem</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <p class="lead">Travellers need a quick way to find a holiday destination and buy the ticket before they arrive, so they never have to stand in line for it.</p>
-        <p>In 2022 people were travelling again, under Covid-19 rules that kept changing. Tickets for many local attractions still meant a queue at the gate, and the “hidden gem” destinations near you rarely appeared in the travel apps people already used.</p>
-        <div class="cs-split">
-          <div>
-            <p class="kicker mono">The problem</p>
-            <p>Travellers need a way to quickly access and order a ticket to their chosen destination, so they don't have to worry about queuing when they get there.</p>
-          </div>
-          <div>
-            <p class="kicker mono">The goal</p>
-            <p>An app that lets travellers access information about, and order tickets to, the holiday destination of their choice.</p>
-          </div>
+      <div class="nt-hero__txt">
+        <h1 class="nt-h1">NusaTravela</h1>
+        <div class="nt-hero__row">
+          <p class="nt-hero__deck">An online travel agent app for the holiday destinations <em>near you</em>, and the end of queuing for a ticket when you get there.</p>
+          <dl class="nt-hero__meta">
+            <div><dt>Role</dt><dd>UX Lead &amp; UX Researcher</dd></div>
+            <div><dt>Team</dt><dd>5 people: 1 UX lead, 1 UX researcher, 3 UI designers</dd></div>
+            <div><dt>Duration</dt><dd>6 weeks, 2022</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Adobe Photoshop</dd></div>
+            <div><dt>Link</dt><dd><a href="https://www.behance.net/gallery/148865531/NusaTravela-Online-Travel-Agent-App" target="_blank" rel="noopener">Behance case study ↗</a></dd></div>
+          </dl>
         </div>
       </div>
-    </section>
-
-    <!-- § 01.1 Timeline -->
-    <section class="cs-wide" id="timeline">
-      <header class="cs-wide__head reveal">
-        <span class="mono">§ 01.1</span>
-        <h2>Six weeks, five phases</h2>
-        <p class="mono">Empathize → Define → Ideate → Prototype → Test</p>
-      </header>
-      <div class="timeline-grid reveal" role="list">
-        <div class="tl-phase tl-phase--research mono">UX research: weeks 1–4</div>
-        <div class="tl-phase tl-phase--ui mono">UI design: weeks 5–6</div>
-        <div class="tl-week" role="listitem"><span class="mono">Wk 1</span><p>Problem statement, surveys, interviews</p></div>
-        <div class="tl-week" role="listitem"><span class="mono">Wk 2</span><p>Empathy map, SWOT, affinity map, personas</p></div>
-        <div class="tl-week" role="listitem"><span class="mono">Wk 3</span><p>Competitor analysis, journey map, insights</p></div>
-        <div class="tl-week" role="listitem"><span class="mono">Wk 4</span><p>Storyboards, user flow, card sorting</p></div>
-        <div class="tl-week" role="listitem"><span class="mono">Wk 5</span><p>Wireframes, low-fi, usability testing, hi-fi</p></div>
-        <div class="tl-week" role="listitem"><span class="mono">Wk 6</span><p>Prototyping, presentation</p></div>
+      <div class="nt-hero__phones" aria-hidden="true">
+        <span class="nt-ph nt-ph--l"><i></i><img src="../assets/nusatravela/booking-after.png" alt="" width="336" height="776"></span>
+        <span class="nt-ph nt-ph--c"><i></i><img src="../assets/nusatravela/home-after.png" alt="" width="336" height="776"></span>
+        <span class="nt-ph nt-ph--r"><i></i><img src="../assets/nusatravela/home-before.png" alt="" width="336" height="776"></span>
       </div>
     </section>
 
-    <!-- § 01.2 Research -->
-    <section class="cs-block" id="research">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 01.2</span>
-        <h2>What the research said</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <p>An online survey and offline interviews about how people use OTA apps, targeting 20–40-year-olds. Interview answers were affinity-mapped into goals, insights, activities, pain points and features.</p>
+    <!-- Cover -->
+    <section class="nt-p nt-p--grey">
+      <figure class="nt-fig nt-fig--card">
+        <img src="../assets/nusatravela/web/board-cover.jpg?v=2" alt="NusaTravela cover: 'Book the trip. Skip the queue.' beside two phones, the home screen with nearby destinations and the QR ticket, with four features: destinations near you, e-wallet payment, QR ticket at the gate, Covid-19 rules built in." width="1600" height="1200" fetchpriority="high">
+        <figcaption>Fig. 1: NusaTravela, the final design.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 01 Problem -->
+    <section class="nt-p" id="brief">
+      <div class="nt-tag"><span class="nt-num">01</span><span>Brief</span></div>
+      <h2 class="nt-h2">The problem</h2>
+      <p class="nt-lead">Travellers need a quick way to find a holiday destination and buy the ticket before they arrive, so they never have to stand in line for it.</p>
+      <p class="nt-body">In 2022 people were travelling again, under Covid-19 rules that kept changing. Tickets for many local attractions still meant a queue at the gate, and the “hidden gem” destinations near you rarely appeared in the travel apps people already used.</p>
+      <div class="nt-g2 nt-mt">
+        <div class="nt-card"><p class="nt-mono">The problem</p><p class="nt-card__big">Travellers need a way to quickly access and order a ticket to their chosen destination, so they don't have to worry about queuing when they get there.</p></div>
+        <div class="nt-card nt-card--blue"><p class="nt-mono">The goal</p><p class="nt-card__big">An app that lets travellers access information about, and order tickets to, the holiday destination of their choice.</p></div>
       </div>
     </section>
 
-    <section class="cs-wide cs-wide--flush">
-      <dl class="stats reveal">
-        <div><dt class="mono">Android users</dt><dd>93<span>%</span></dd><p>of survey respondents use Android, so the app had to work for them first.</p></div>
-        <div><dt class="mono">Students</dt><dd>69.7<span>%</span></dd><p>of respondents were students, the core audience.</p></div>
-        <div><dt class="mono">Social-first</dt><dd>48.5<span>%</span></dd><p>find out about destinations through social media.</p></div>
-        <div><dt class="mono">Traveloka</dt><dd>51.5<span>%</span></dd><p>already use it because it's easy. That's the bar to clear.</p></div>
+    <!-- 01.1 Timeline -->
+    <section class="nt-p nt-p--grey" id="timeline">
+      <div class="nt-tag"><span class="nt-num">01.1</span><span>Timeline</span></div>
+      <h2 class="nt-h2">Six weeks, five phases</h2>
+      <p class="nt-mono nt-sub">Empathize → Define → Ideate → Prototype → Test</p>
+      <div class="nt-flow" role="list">
+        <div class="nt-flow__ph nt-flow__ph--r">UX research: weeks 1–4</div>
+        <div class="nt-flow__ph nt-flow__ph--u">UI design: weeks 5–6</div>
+        <div class="nt-flow__st" role="listitem"><span class="nt-dot">1</span><p class="nt-mono">Wk 1</p><p>Problem statement, surveys, interviews</p></div>
+        <div class="nt-flow__st" role="listitem"><span class="nt-dot">2</span><p class="nt-mono">Wk 2</p><p>Empathy map, SWOT, affinity map, personas</p></div>
+        <div class="nt-flow__st" role="listitem"><span class="nt-dot">3</span><p class="nt-mono">Wk 3</p><p>Competitor analysis, journey map, insights</p></div>
+        <div class="nt-flow__st" role="listitem"><span class="nt-dot">4</span><p class="nt-mono">Wk 4</p><p>Storyboards, user flow, card sorting</p></div>
+        <div class="nt-flow__st nt-flow__st--u" role="listitem"><span class="nt-dot">5</span><p class="nt-mono">Wk 5</p><p>Wireframes, low-fi, usability testing, hi-fi</p></div>
+        <div class="nt-flow__st nt-flow__st--u" role="listitem"><span class="nt-dot">6</span><p class="nt-mono">Wk 6</p><p>Prototyping, presentation</p></div>
+      </div>
+    </section>
+
+    <!-- 01.2 Research -->
+    <section class="nt-p nt-p--ink" id="research">
+      <div class="nt-tag"><span class="nt-num">01.2</span><span>Research</span></div>
+      <h2 class="nt-h2">What the research said</h2>
+      <p class="nt-body">An online survey and offline interviews about how people use OTA apps, targeting 20–40-year-olds. Interview answers were affinity-mapped into goals, insights, activities, pain points and features.</p>
+      <dl class="nt-stats">
+        <div><dt class="nt-mono">Android users</dt><dd>93<span>%</span></dd><p>of survey respondents use Android, so the app had to work for them first.</p></div>
+        <div><dt class="nt-mono">Students</dt><dd>69.7<span>%</span></dd><p>of respondents were students, the core audience.</p></div>
+        <div><dt class="nt-mono">Social-first</dt><dd>48.5<span>%</span></dd><p>find out about destinations through social media.</p></div>
+        <div><dt class="nt-mono">Traveloka</dt><dd>51.5<span>%</span></dd><p>already use it because it's easy. That's the bar to clear.</p></div>
       </dl>
-      <p class="cs-figcap mono stats__note">Survey respondents skewed young: 78.8% were 11–20, and 69.7% travel less than once a month.</p>
-    </section>
-
-    <section class="cs-wide cs-wide--flush" aria-label="Survey results">
-      <figure class="plate reveal">
+      <p class="nt-note">Survey respondents skewed young: 78.8% were 11–20, and 69.7% travel less than once a month.</p>
+      <figure class="nt-fig nt-fig--card nt-fig--mid nt-mt">
         <img src="../assets/nusatravela/survey.jpg" alt="Survey results as five pie charts: age range, occupation, operating system, source of information and how often people travel." width="1438" height="1400" loading="lazy">
-        <figcaption class="cs-figcap mono">Fig. 2: The full survey results behind those numbers.</figcaption>
+        <figcaption>Fig. 2: The full survey results behind those numbers.</figcaption>
       </figure>
     </section>
 
-    <blockquote class="cs-quote reveal">
-      <p>“I'm just ordering a ticket for one person. Why are there so many steps to go through?”</p>
-      <cite class="mono">Interview participant, from the empathy map</cite>
-    </blockquote>
-
-    <section class="cs-block">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 01.3</span>
-        <h2>Pain points</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <ol class="cs-steps">
-          <li><span class="mono">01</span><p><strong>Irrelevant recommendations</strong>Hard to find anything worth visiting; what's shown doesn't fit.</p></li>
-          <li><span class="mono">02</span><p><strong>Unstable prices</strong>Prices go up and down, so users are never sure what they'll pay.</p></li>
-          <li><span class="mono">03</span><p><strong>Information overload</strong>Too much piled-up information reads as redundant and bores people.</p></li>
-          <li><span class="mono">04</span><p><strong>The wrong wallet</strong>Users want to pay with the e-wallet already on their phone.</p></li>
-        </ol>
-      </div>
+    <!-- Quote -->
+    <section class="nt-p nt-p--blue nt-quote">
+      <blockquote>
+        <p>“I'm just ordering a ticket for one person. Why are there so many steps to go through?”</p>
+        <cite class="nt-mono">Interview participant, from the empathy map</cite>
+      </blockquote>
     </section>
 
-    <section class="cs-wide" aria-labelledby="synthesis-title">
-      <header class="cs-wide__head reveal">
-        <span class="mono">§ 01.4</span>
-        <h2 id="synthesis-title">From interviews to insight</h2>
-        <p class="mono">Affinity map and empathy map</p>
-      </header>
-      <div class="plates plates--two">
-        <figure class="plate reveal">
+    <!-- 01.3 Pain points -->
+    <section class="nt-p">
+      <div class="nt-tag"><span class="nt-num">01.3</span><span>Pain points</span></div>
+      <h2 class="nt-h2">Pain points</h2>
+      <ol class="nt-g4 nt-mt">
+        <li class="nt-card"><span class="nt-chip">01</span><h3>Irrelevant recommendations</h3><p>Hard to find anything worth visiting; what's shown doesn't fit.</p></li>
+        <li class="nt-card"><span class="nt-chip">02</span><h3>Unstable prices</h3><p>Prices go up and down, so users are never sure what they'll pay.</p></li>
+        <li class="nt-card"><span class="nt-chip">03</span><h3>Information overload</h3><p>Too much piled-up information reads as redundant and bores people.</p></li>
+        <li class="nt-card"><span class="nt-chip">04</span><h3>The wrong wallet</h3><p>Users want to pay with the e-wallet already on their phone.</p></li>
+      </ol>
+    </section>
+
+    <!-- 01.4 Synthesis -->
+    <section class="nt-p nt-p--grey" aria-labelledby="synthesis-title">
+      <div class="nt-tag"><span class="nt-num">01.4</span><span>Synthesis</span></div>
+      <h2 class="nt-h2" id="synthesis-title">From interviews to insight</h2>
+      <p class="nt-mono nt-sub">Affinity map and empathy map</p>
+      <div class="nt-g2 nt-g2--top nt-mt">
+        <figure class="nt-fig nt-fig--card">
           <img src="../assets/nusatravela/affinity.jpg" alt="Affinity map sorting interview notes into four groups: goals and needs, general insight, user activity and pain points." width="1438" height="1870" loading="lazy">
-          <figcaption class="cs-figcap mono">Fig. 3: Affinity map. Interview answers grouped into goals, insights, activity and pain points.</figcaption>
+          <figcaption>Fig. 3: Affinity map. Interview answers grouped into goals, insights, activity and pain points.</figcaption>
         </figure>
-        <figure class="plate reveal">
+        <figure class="nt-fig nt-fig--card">
           <img src="../assets/nusatravela/empathy.jpg" alt="Empathy map of the persona: what she says, thinks, feels and does when booking a holiday ticket." width="1438" height="1050" loading="lazy">
-          <figcaption class="cs-figcap mono">Fig. 4: Empathy map. What travellers say, think, feel and do while booking.</figcaption>
+          <figcaption>Fig. 4: Empathy map. What travellers say, think, feel and do while booking.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- § 01.5 Persona + journey -->
-    <section class="cs-block" id="persona">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 01.5</span>
-        <h2>Who it's for</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <div class="persona">
-          <div class="persona__id mono">
-            <p class="persona__name">Vivi Imamah</p>
-            <dl>
-              <div><dt>Age</dt><dd>22</dd></div>
-              <div><dt>Study</dt><dd>Final year, Brawijaya University</dd></div>
-              <div><dt>Lives</dt><dd>Malang, East Java</dd></div>
-              <div><dt>Apps</dt><dd>WhatsApp, YouTube, Instagram, Twitter</dd></div>
-            </dl>
-          </div>
-          <div class="persona__body">
-            <p class="lead">“I want an app I can use to book tickets and trips to holiday destinations near me.”</p>
-            <p>Vivi escapes the pressure of her final year with trips to nature. Her worst experience was a two-hour queue to get into an attraction, and she researches across several social apps before going because information is thin. She wants to pay with the e-wallet on her phone, like DANA or OVO.</p>
-          </div>
+    <!-- 01.5 Persona -->
+    <section class="nt-p" id="persona">
+      <div class="nt-tag"><span class="nt-num">01.5</span><span>Persona</span></div>
+      <h2 class="nt-h2">Who it's for</h2>
+      <div class="nt-persona nt-mt">
+        <div class="nt-card nt-persona__id">
+          <p class="nt-mono">Persona</p>
+          <span class="nt-persona__av" aria-hidden="true">VI</span>
+          <p class="nt-persona__name">Vivi Imamah</p>
+          <dl class="nt-rows">
+            <div><dt>Age</dt><dd>22</dd></div>
+            <div><dt>Study</dt><dd>Final year, Brawijaya University</dd></div>
+            <div><dt>Lives</dt><dd>Malang, East Java</dd></div>
+            <div><dt>Apps</dt><dd>WhatsApp, YouTube, Instagram, Twitter</dd></div>
+          </dl>
+        </div>
+        <div class="nt-card nt-card--ink nt-persona__body">
+          <p class="nt-mono">In her words</p>
+          <p class="nt-persona__q">“I want an app I can use to book tickets and trips to holiday destinations near me.”</p>
+          <p>Vivi escapes the pressure of her final year with trips to nature. Her worst experience was a two-hour queue to get into an attraction, and she researches across several social apps before going because information is thin. She wants to pay with the e-wallet on her phone, like DANA or OVO.</p>
         </div>
       </div>
     </section>
 
-    <section class="cs-wide" id="journey">
-      <header class="cs-wide__head reveal">
-        <span class="mono">§ 01.6</span>
-        <h2>Vivi's journey</h2>
-        <p class="mono">Mood across the four steps of booking a trip</p>
-      </header>
-      <figure class="plate reveal">
+    <!-- 01.6 Journey -->
+    <section class="nt-p nt-p--grey" id="journey">
+      <div class="nt-tag"><span class="nt-num">01.6</span><span>Journey</span></div>
+      <h2 class="nt-h2">Vivi's journey</h2>
+      <p class="nt-mono nt-sub">Mood across the four steps of booking a trip</p>
+      <figure class="nt-fig nt-fig--card nt-fig--mid nt-mt">
         <img src="../assets/nusatravela/journey.jpg" alt="User journey map for Vivi across app registration, searching, booking and payment, with what she does, thinks and says at each step. Her mood dips to confused and overwhelmed while searching, then rises to cheerful and excited." width="1438" height="1560" loading="lazy">
-        <figcaption class="cs-figcap mono">Fig. 5: The mood dips at search, where there's too much to choose from.</figcaption>
+        <figcaption>Fig. 5: The mood dips at search, where there's too much to choose from.</figcaption>
       </figure>
-      <p class="cs-figcap mono">Insight: users also want to know whether a place is crowded, and what its Covid regulations are.</p>
+      <p class="nt-callout"><span class="nt-chip nt-chip--blue">Insight</span>Users also want to know whether a place is crowded, and what its Covid regulations are.</p>
     </section>
 
-    <!-- § 02 Options -->
-    <section class="cs-block" id="options">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 02</span>
-        <h2>The options</h2>
+    <!-- 02 Options -->
+    <section class="nt-p" id="options">
+      <div class="nt-tag"><span class="nt-num">02</span><span>Options</span></div>
+      <h2 class="nt-h2">The options</h2>
+      <p class="nt-lead">Three ways to shape the app, taken from what the leading travel apps already do.</p>
+      <div class="nt-g3 nt-mt">
+        <div class="nt-card nt-opt"><p class="nt-mono">Option A</p><h3>Follow Traveloka: everything on one home screen</h3><dl class="nt-rows"><div><dt>What we'd gain</dt><dd>Familiar. Half our respondents already use it because it's easy.</dd></div><div><dt>What we'd give up</dt><dd>Speed. Its order flow has the most steps of the three.</dd></div><div><dt>Risk</dt><dd>The information overload users already complained about.</dd></div></dl></div>
+        <div class="nt-card nt-opt"><p class="nt-mono">Option B</p><h3>Follow Klook: a short, guided order flow</h3><dl class="nt-rows"><div><dt>What we'd gain</dt><dd>The easiest flow to follow in our comparison.</dd></div><div><dt>What we'd give up</dt><dd>Discovery. Nothing in it surfaces the small destinations near you.</dd></div><div><dt>Risk</dt><dd>It solves the queue but not the irrelevant recommendations.</dd></div></dl></div>
+        <div class="nt-card nt-card--blue nt-opt"><p class="nt-mono">Option C <span class="nt-chip nt-chip--w">Chosen</span></p><h3>Nearby first: hidden gems around you, with a Klook-style short flow to a QR ticket</h3><dl class="nt-rows"><div><dt>What we'd gain</dt><dd>Answers both the queue and the "nothing worth visiting" pain point.</dd></div><div><dt>What we'd give up</dt><dd>Breadth. It books destination tickets, not flights or hotels.</dd></div><div><dt>Risk</dt><dd>Hidden-gem listings depend on local government partners.</dd></div></dl></div>
       </div>
-      <div class="cs-block__body reveal">
-        <p class="lead">Three ways to shape the app, taken from what the leading travel apps already do.</p>
-        <div class="table-scroll">
-        <table class="cs-table cs-table--wide">
-          <thead class="mono"><tr><th scope="col">Option</th><th scope="col">What we'd gain</th><th scope="col">What we'd give up</th><th scope="col">Risk</th></tr></thead>
+    </section>
+
+    <!-- 02.1 Competitors -->
+    <section class="nt-p nt-p--grey" id="competitors">
+      <div class="nt-tag"><span class="nt-num">02.1</span><span>Competitors</span></div>
+      <h2 class="nt-h2">Against the field</h2>
+      <p class="nt-mono nt-sub">Three leading OTA apps in Indonesia</p>
+      <div class="nt-card nt-tablecard nt-mt">
+        <div class="nt-scroll">
+        <table class="nt-table">
+          <thead><tr><th scope="col"></th><th scope="col">Traveloka</th><th scope="col">Klook</th><th scope="col">tiket.com</th></tr></thead>
           <tbody>
-            <tr><td>Follow Traveloka: everything on one home screen</td><td>Familiar. Half our respondents already use it because it's easy.</td><td>Speed. Its order flow has the most steps of the three.</td><td>The information overload users already complained about.</td></tr>
-            <tr><td>Follow Klook: a short, guided order flow</td><td>The easiest flow to follow in our comparison.</td><td>Discovery. Nothing in it surfaces the small destinations near you.</td><td>It solves the queue but not the irrelevant recommendations.</td></tr>
-            <tr class="is-chosen"><td>Nearby first: hidden gems around you, with a Klook-style short flow to a QR ticket<span class="cs-pick mono">Chosen</span></td><td>Answers both the queue and the "nothing worth visiting" pain point.</td><td>Breadth. It books destination tickets, not flights or hotels.</td><td>Hidden-gem listings depend on local government partners.</td></tr>
+            <tr><th scope="row">Order flow</th><td>Lots of steps to get through</td><td>Straightforward, easy to follow</td><td>Fewer payment methods</td></tr>
+            <tr><th scope="row">Features</th><td>Too many on the home screen</td><td>Good use of scrolling for new users</td><td>Incomplete</td></tr>
+            <tr><th scope="row">Typography</th><td>Good overall</td><td>Some text too small to read</td><td>Good</td></tr>
+            <tr><th scope="row">Icons &amp; buttons</th><td>Non-uniform icons; some buttons too small</td><td>Good</td><td>Non-uniform icons, colours, sizes and radii</td></tr>
+            <tr><th scope="row">Images</th><td>Good</td><td>Some destinations have none</td><td>Good</td></tr>
           </tbody>
         </table>
         </div>
       </div>
+      <p class="nt-callout"><span class="nt-chip nt-chip--blue">Takeaway</span>Klook's short order flow, without Traveloka's crowded home screen.</p>
     </section>
 
-    <!-- § 02.1 Competitors -->
-    <section class="cs-wide" id="competitors">
-      <header class="cs-wide__head reveal">
-        <span class="mono">§ 02.1</span>
-        <h2>Against the field</h2>
-        <p class="mono">Three leading OTA apps in Indonesia</p>
-      </header>
-      <div class="table-scroll reveal">
-        <table class="cs-table cs-table--wide">
-          <thead class="mono">
-            <tr><th scope="col"></th><th scope="col">Traveloka</th><th scope="col">Klook</th><th scope="col">tiket.com</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row" class="mono">Order flow</th><td>Lots of steps to get through</td><td>Straightforward, easy to follow</td><td>Fewer payment methods</td></tr>
-            <tr><th scope="row" class="mono">Features</th><td>Too many on the home screen</td><td>Good use of scrolling for new users</td><td>Incomplete</td></tr>
-            <tr><th scope="row" class="mono">Typography</th><td>Good overall</td><td>Some text too small to read</td><td>Good</td></tr>
-            <tr><th scope="row" class="mono">Icons &amp; buttons</th><td>Non-uniform icons; some buttons too small</td><td>Good</td><td>Non-uniform icons, colours, sizes and radii</td></tr>
-            <tr><th scope="row" class="mono">Images</th><td>Good</td><td>Some destinations have none</td><td>Good</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="cs-figcap mono">The takeaway: Klook's short order flow, without Traveloka's crowded home screen.</p>
-    </section>
-
-    <!-- § 03 Decision -->
-    <section class="cs-block" id="decision">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 03</span>
-        <h2>The decision</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <p class="lead">Klook's short order flow, without Traveloka's crowded home screen, built around what's near you.</p>
-        <p>The research pointed the same way every time. Vivi's worst trip was a two-hour queue. Her mood dipped hardest at search, where there was too much to choose from. An interviewee asked why ordering one ticket took so many steps. A home screen that starts from your location, and a booking flow with as few steps as possible, answered all three.</p>
-        <p>The details followed the pain points. Payment uses the e-wallets people already have, like DANA and OVO. The ticket arrives as a QR code you scan at the gate. PeduliLindungi is built in, so the trip's Covid-19 rules are there before you go.</p>
+    <!-- 03 Decision -->
+    <section class="nt-p nt-p--ink" id="decision">
+      <div class="nt-tag"><span class="nt-num">03</span><span>Decision</span></div>
+      <h2 class="nt-h2">The decision</h2>
+      <p class="nt-lead">Klook's short order flow, without Traveloka's crowded home screen, built around what's near you.</p>
+      <div class="nt-g2 nt-mt">
+        <div class="nt-card nt-card--dk"><p>The research pointed the same way every time. Vivi's worst trip was a two-hour queue. Her mood dipped hardest at search, where there was too much to choose from. An interviewee asked why ordering one ticket took so many steps. A home screen that starts from your location, and a booking flow with as few steps as possible, answered all three.</p></div>
+        <div class="nt-card nt-card--dk"><p>The details followed the pain points. Payment uses the e-wallets people already have, like DANA and OVO. The ticket arrives as a QR code you scan at the gate. PeduliLindungi is built in, so the trip's Covid-19 rules are there before you go.</p></div>
       </div>
     </section>
 
-    <!-- § 03.1 Problems -> responses -->
-    <section class="cs-block" id="problems">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 03.1</span>
-        <h2>Problems, answered</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <table class="cs-table">
-          <thead class="mono">
-            <tr><th scope="col">No.</th><th scope="col">What we found</th><th scope="col">What NusaTravela does</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="mono">01</td><td>“Hidden gem” destinations rarely appear in similar OTA apps.</td><td>Lists hidden-gem destinations with help from local government.</td></tr>
-            <tr><td class="mono">02</td><td>Users want to know what's nearby.</td><td>Detects nearby destinations from the device's GPS location.</td></tr>
-            <tr><td class="mono">03</td><td>Users need to know their trip's Covid-19 regulations.</td><td>Builds in PeduliLindungi for national pandemic regulations.</td></tr>
-            <tr><td class="mono">04</td><td>Queuing for an on-the-spot ticket is tiresome.</td><td>Gets the trip, and the ticket, ready wherever you are.</td></tr>
-          </tbody>
-        </table>
-      </div>
+    <!-- 03.1 Problems answered -->
+    <section class="nt-p" id="problems">
+      <div class="nt-tag"><span class="nt-num">03.1</span><span>Answers</span></div>
+      <h2 class="nt-h2">Problems, answered</h2>
+      <ol class="nt-ans nt-mt">
+        <li><span class="nt-chip">01</span><div><p class="nt-mono">What we found</p><p>“Hidden gem” destinations rarely appear in similar OTA apps.</p></div><span class="nt-ans__arr" aria-hidden="true">→</span><div><p class="nt-mono">What NusaTravela does</p><p>Lists hidden-gem destinations with help from local government.</p></div></li>
+        <li><span class="nt-chip">02</span><div><p class="nt-mono">What we found</p><p>Users want to know what's nearby.</p></div><span class="nt-ans__arr" aria-hidden="true">→</span><div><p class="nt-mono">What NusaTravela does</p><p>Detects nearby destinations from the device's GPS location.</p></div></li>
+        <li><span class="nt-chip">03</span><div><p class="nt-mono">What we found</p><p>Users need to know their trip's Covid-19 regulations.</p></div><span class="nt-ans__arr" aria-hidden="true">→</span><div><p class="nt-mono">What NusaTravela does</p><p>Builds in PeduliLindungi for national pandemic regulations.</p></div></li>
+        <li><span class="nt-chip">04</span><div><p class="nt-mono">What we found</p><p>Queuing for an on-the-spot ticket is tiresome.</p></div><span class="nt-ans__arr" aria-hidden="true">→</span><div><p class="nt-mono">What NusaTravela does</p><p>Gets the trip, and the ticket, ready wherever you are.</p></div></li>
+      </ol>
     </section>
 
-    <!-- § 03.2 Design system -->
-    <section class="cs-block" id="system">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 03.2</span>
-        <h2>The system underneath</h2>
+    <!-- 03.2 Design system -->
+    <section class="nt-p nt-p--grey" id="system">
+      <div class="nt-tag"><span class="nt-num">03.2</span><span>Design system</span></div>
+      <h2 class="nt-h2">The system underneath</h2>
+      <p class="nt-body">One library of rules and components so the three UI designers could build screens in parallel without drifting apart.</p>
+      <figure class="nt-fig nt-fig--card nt-mt">
+        <img src="../assets/nusatravela/web/board-guide.jpg" alt="Style guide: an Inter type scale from Super Large 32px down to Navbar 11px, buttons and status tags, and six colour roles (primary blue, secondary orange, dark, light, success, error) with five tints each." width="1600" height="1020" loading="lazy">
+        <figcaption>Fig. 8: Type scale in Inter and six colour roles, five tints each. The library also covers cards for home, orders, wishlist, reviews and profiles, and three header patterns.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 04 Outcome -->
+    <section class="nt-p" id="outcome">
+      <div class="nt-tag"><span class="nt-num">04</span><span>Outcome</span></div>
+      <h2 class="nt-h2">The outcome</h2>
+      <p class="nt-lead">A tested, high-fidelity prototype of the whole trip, in six weeks.</p>
+      <div class="nt-g3 nt-mt">
+        <div class="nt-card"><p class="nt-mono">What changed</p><p>Booking a local attraction went from a queue at the gate to a short flow on your phone. Usability testing then changed three screens before the final design.</p></div>
+        <div class="nt-card nt-card--blue"><p class="nt-mono">My part</p><p>As UX lead and researcher, I led the research: the survey, interviews, affinity and empathy maps, persona and journey map. I ran usability testing, turned its findings into changes, and kept the three UI designers working from one shared library.</p></div>
+        <div class="nt-card"><p class="nt-mono">Measuring it</p><p>Testing tracked time on task, error rate and System Usability Scale. The numbers weren't published with the case study, so I let the before-and-after screens show what changed.</p></div>
       </div>
-      <div class="cs-block__body reveal">
-        <p>One library of rules and components so the three UI designers could build screens in parallel without drifting apart.</p>
-        <figure class="plate plate--board">
-          <img src="../assets/nusatravela/web/board-guide.jpg" alt="Style guide: an Inter type scale from Super Large 32px down to Navbar 11px, buttons and status tags, and six colour roles (primary blue, secondary orange, dark, light, success, error) with five tints each." width="1600" height="1020" loading="lazy">
-          <figcaption class="cs-figcap mono">Fig. 8: Type scale in Inter and six colour roles, five tints each. The library also covers cards for home, orders, wishlist, reviews and profiles, and three header patterns.</figcaption>
+      <p class="nt-mono nt-sub nt-mt">What I learned</p>
+      <ol class="nt-g3 nt-learn">
+        <li class="nt-card nt-card--ink"><span class="nt-chip nt-chip--dk">01</span><h3>People tap where they read</h3><p>Users tapped the date text, not the calendar icon. The fix was to make the text open the calendar, not to teach people the icon.</p></li>
+        <li class="nt-card nt-card--ink"><span class="nt-chip nt-chip--dk">02</span><h3>Fewer steps beat more features</h3><p>The most familiar app wasn't the bar to copy. The shortest path to a ticket was.</p></li>
+        <li class="nt-card nt-card--ink"><span class="nt-chip nt-chip--dk">03</span><h3>A shared library is how a team stays consistent</h3><p>Three designers building in parallel only stayed consistent because the rules were written down first.</p></li>
+      </ol>
+    </section>
+
+    <!-- 04.1 Testing -->
+    <section class="nt-p nt-p--tint" id="testing">
+      <div class="nt-tag"><span class="nt-num">04.1</span><span>Usability testing</span></div>
+      <h2 class="nt-h2">Tested, then changed</h2>
+      <p class="nt-body">We tested the low-fidelity prototype with real users, tracking time on task, error rate and System Usability Scale. Three problems came out of it, and each changed the design.</p>
+      <ol class="nt-g3 nt-mt">
+        <li class="nt-card nt-fix"><span class="nt-chip nt-chip--blue">01</span><p class="nt-mono">Found</p><p>Users got confused choosing a traveller profile to finish payment.</p><p class="nt-mono nt-fix__c">Changed</p><p>Profiles became distinct cards, and “Add new” moved up beside the heading.</p></li>
+        <li class="nt-card nt-fix"><span class="nt-chip nt-chip--blue">02</span><p class="nt-mono">Found</p><p>When choosing a date, users tapped the text field, not the calendar icon.</p><p class="nt-mono nt-fix__c">Changed</p><p>The calendar now opens from the text field itself.</p></li>
+        <li class="nt-card nt-fix"><span class="nt-chip nt-chip--blue">03</span><p class="nt-mono">Found</p><p>Users struggled to find the button to post a review.</p><p class="nt-mono nt-fix__c">Changed</p><p>“Submit Review” moved below the text field; the tab bar was removed on this sub-screen.</p></li>
+      </ol>
+      <p class="nt-note">The home screen's destination cards were also refined.</p>
+    </section>
+
+    <!-- 04.2 Before & after -->
+    <section class="nt-p" id="before-after">
+      <div class="nt-tag"><span class="nt-num">04.2</span><span>Before &amp; after</span></div>
+      <h2 class="nt-h2">Before &amp; after</h2>
+      <p class="nt-mono nt-sub">Low-fidelity prototype → final design</p>
+      <div class="nt-g2 nt-mt">
+        <div class="nt-ba">
+          <div class="nt-ba__row">
+            <figure><p class="nt-chip">Before</p><span class="nt-ph"><i></i><img src="../assets/nusatravela/booking-before.png" alt="Low-fidelity booking screen: grey profile blocks, an 'Add new profile' row below them, and a date field beside a calendar icon." width="336" height="776" loading="lazy"></span></figure>
+            <figure><p class="nt-chip nt-chip--blue">After</p><span class="nt-ph"><i></i><img src="../assets/nusatravela/booking-after.png" alt="Final booking screen: profile cards with photos, an 'Add New' button beside the heading, and a tappable date field." width="336" height="776" loading="lazy"></span></figure>
+          </div>
+          <p class="nt-cap">Fig. 6: Booking. Profiles become cards, “Add New” moves up, the date field opens the calendar. Fixes 01 &amp; 02.</p>
+        </div>
+        <div class="nt-ba">
+          <div class="nt-ba__row">
+            <figure><p class="nt-chip">Before</p><span class="nt-ph"><i></i><img src="../assets/nusatravela/home-before.png" alt="Low-fidelity home screen: greeting, search bar, banner placeholder, trending categories and placeholder destination cards." width="336" height="776" loading="lazy"></span></figure>
+            <figure><p class="nt-chip nt-chip--blue">After</p><span class="nt-ph"><i></i><img src="../assets/nusatravela/home-after.png" alt="Final home screen: current location, search, a promo banner, categories, and 'Near your location' cards for Pulau Bekantan and Pasar Terapung." width="336" height="776" loading="lazy"></span></figure>
+          </div>
+          <p class="nt-cap">Fig. 7: Home. Current location up top, and “Near your location” cards with rating and place.</p>
+        </div>
+      </div>
+      <p class="nt-note">Screens from the original Behance case study.</p>
+    </section>
+
+    <!-- 04.3 What shipped -->
+    <section class="nt-p nt-p--ink" id="shipped">
+      <div class="nt-tag"><span class="nt-num">04.3</span><span>Final screens</span></div>
+      <h2 class="nt-h2">What shipped</h2>
+      <p class="nt-lead">A high-fidelity prototype covering the whole trip, from onboarding to the QR ticket at the gate.</p>
+      <ul class="nt-shots nt-mt">
+        <li><img src="../assets/nusatravela/web/shipped/onboarding.jpg" alt="Three onboarding screens over travel photos" width="600" height="600" loading="lazy"><span><b>01</b>Onboarding</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/login.jpg" alt="Login and sign-up screens on two phones" width="600" height="600" loading="lazy"><span><b>02</b>Login &amp; sign-up</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/home.jpg" alt="Home with current location, categories and destinations near you" width="600" height="600" loading="lazy"><span><b>03</b>Home: nearby &amp; popular</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/detail.jpg" alt="Pulau Bekantan detail with price and Book" width="600" height="600" loading="lazy"><span><b>04</b>Destination detail</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/booking.jpg" alt="Booking with traveller profile cards and the date" width="600" height="600" loading="lazy"><span><b>05</b>Booking &amp; profiles</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/payment.jpg" alt="Choosing DANA, OVO, ShopeePay or a virtual account" width="600" height="600" loading="lazy"><span><b>06</b>Payment: e-wallet &amp; virtual account</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/processing.jpg" alt="Processing the payment, then the success screen" width="600" height="600" loading="lazy"><span><b>07</b>Processing &amp; success</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/orders.jpg" alt="Ongoing and past orders" width="600" height="600" loading="lazy"><span><b>08</b>Orders: ongoing &amp; history</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/ticket.jpg" alt="The paid ticket with its QR code" width="600" height="600" loading="lazy"><span><b>09</b>Ticket with QR code</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/reviews.jpg" alt="Reviews of a destination, and writing a new one" width="600" height="600" loading="lazy"><span><b>10</b>Reviews</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/wishlist.jpg" alt="Saved destinations with a discount banner" width="600" height="600" loading="lazy"><span><b>11</b>Wishlist</span></li>
+        <li><img src="../assets/nusatravela/web/shipped/profile.jpg" alt="Profile and the help centre FAQ" width="600" height="600" loading="lazy"><span><b>12</b>Profile &amp; help centre</span></li>
+      </ul>
+    </section>
+
+    <section class="nt-p nt-p--grey" aria-label="Final screens">
+      <div class="nt-g2 nt-g2--top">
+        <figure class="nt-fig nt-fig--card">
+          <img src="../assets/nusatravela/web/board-grid.jpg" alt="Eight NusaTravela screens in two rows of phones: home, destination detail, booking, payment method, payment details, payment success, the QR ticket and order history." width="1600" height="1200" loading="lazy">
+          <figcaption>Fig. 9: The booking flow, from a destination near you to the QR ticket at the gate.</figcaption>
+        </figure>
+        <figure class="nt-fig nt-fig--card">
+          <img src="../assets/nusatravela/web/board-mosaic.jpg" alt="A tilted mosaic of NusaTravela screens: profile, wishlist, reviews, home, help centre, destination detail, new review, order history, ticket, edit profile, payment success and payment method." width="1600" height="1200" loading="lazy">
+          <figcaption>Fig. 10: The rest of the app: reviews, orders, wishlist, profile and help centre.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- § 04 Outcome -->
-    <section class="cs-block" id="outcome">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 04</span>
-        <h2>The outcome</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <p class="lead">A tested, high-fidelity prototype of the whole trip, in six weeks.</p>
-        <table class="cs-table">
-          <tbody>
-            <tr><th scope="row" class="mono">What changed</th><td>Booking a local attraction went from a queue at the gate to a short flow on your phone. Usability testing then changed three screens before the final design.</td></tr>
-            <tr><th scope="row" class="mono">My part</th><td>As UX lead and researcher, I led the research: the survey, interviews, affinity and empathy maps, persona and journey map. I ran usability testing, turned its findings into changes, and kept the three UI designers working from one shared library.</td></tr>
-            <tr><th scope="row" class="mono">Measuring it</th><td>Testing tracked time on task, error rate and System Usability Scale. The numbers weren't published with the case study, so I let the before-and-after screens show what changed.</td></tr>
-          </tbody>
-        </table>
-        <p class="mono cs-sub">What I learned</p>
-        <ol class="cs-steps">
-          <li><span class="mono">01</span><p><strong>People tap where they read</strong>Users tapped the date text, not the calendar icon. The fix was to make the text open the calendar, not to teach people the icon.</p></li>
-          <li><span class="mono">02</span><p><strong>Fewer steps beat more features</strong>The most familiar app wasn't the bar to copy. The shortest path to a ticket was.</p></li>
-          <li><span class="mono">03</span><p><strong>A shared library is how a team stays consistent</strong>Three designers building in parallel only stayed consistent because the rules were written down first.</p></li>
-        </ol>
-      </div>
+    <!-- Credits -->
+    <section class="nt-p nt-credits">
+      <div class="nt-tag"><span class="nt-num">05</span><span>Credits</span></div>
+      <h2 class="nt-h2">The team</h2>
+      <dl class="nt-team nt-mt">
+        <div class="nt-card nt-card--blue"><span class="nt-team__av" aria-hidden="true">A</span><dt>Andi</dt><dd>UX Lead, UX Researcher</dd></div>
+        <div class="nt-card"><span class="nt-team__av" aria-hidden="true">V</span><dt>Vera</dt><dd>UX Researcher</dd></div>
+        <div class="nt-card"><span class="nt-team__av" aria-hidden="true">A</span><dt>Ande</dt><dd>UI Designer</dd></div>
+        <div class="nt-card"><span class="nt-team__av" aria-hidden="true">I</span><dt>Iwang</dt><dd>UI Designer</dd></div>
+        <div class="nt-card"><span class="nt-team__av" aria-hidden="true">R</span><dt>Rizal</dt><dd>UI Designer</dd></div>
+      </dl>
     </section>
-
-    <!-- § 04.1 Testing -->
-    <section class="cs-block" id="testing">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 04.1</span>
-        <h2>Tested, then changed</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <p>We tested the low-fidelity prototype with real users, tracking time on task, error rate and System Usability Scale. Three problems came out of it, and each changed the design.</p>
-        <ol class="fixes">
-          <li>
-            <span class="fixes__num mono">01</span>
-            <div><p class="mono fixes__label">Found</p><p>Users got confused choosing a traveller profile to finish payment.</p></div>
-            <div><p class="mono fixes__label">Changed</p><p>Profiles became distinct cards, and “Add new” moved up beside the heading.</p></div>
-          </li>
-          <li>
-            <span class="fixes__num mono">02</span>
-            <div><p class="mono fixes__label">Found</p><p>When choosing a date, users tapped the text field, not the calendar icon.</p></div>
-            <div><p class="mono fixes__label">Changed</p><p>The calendar now opens from the text field itself.</p></div>
-          </li>
-          <li>
-            <span class="fixes__num mono">03</span>
-            <div><p class="mono fixes__label">Found</p><p>Users struggled to find the button to post a review.</p></div>
-            <div><p class="mono fixes__label">Changed</p><p>“Submit Review” moved below the text field; the tab bar was removed on this sub-screen.</p></div>
-          </li>
-        </ol>
-        <p>The home screen's destination cards were also refined.</p>
-      </div>
-    </section>
-
-    <section class="cs-wide" id="before-after">
-      <header class="cs-wide__head reveal">
-        <span class="mono">§ 04.2</span>
-        <h2>Before &amp; after</h2>
-        <p class="mono">Low-fidelity prototype → final design</p>
-      </header>
-      <div class="ba">
-        <div class="ba__pair reveal">
-          <figure class="ba__shot">
-            <p class="ba__tag mono">Before</p>
-            <img src="../assets/nusatravela/booking-before.png" alt="Low-fidelity booking screen: grey profile blocks, an 'Add new profile' row below them, and a date field beside a calendar icon." width="336" height="776" loading="lazy">
-          </figure>
-          <figure class="ba__shot">
-            <p class="ba__tag mono">After</p>
-            <img src="../assets/nusatravela/booking-after.png" alt="Final booking screen: profile cards with photos, an 'Add New' button beside the heading, and a tappable date field." width="336" height="776" loading="lazy">
-          </figure>
-          <p class="cs-figcap mono ba__cap">Fig. 6: Booking. Profiles become cards, “Add New” moves up, the date field opens the calendar. Fixes 01 &amp; 02.</p>
-        </div>
-        <div class="ba__pair reveal">
-          <figure class="ba__shot">
-            <p class="ba__tag mono">Before</p>
-            <img src="../assets/nusatravela/home-before.png" alt="Low-fidelity home screen: greeting, search bar, banner placeholder, trending categories and placeholder destination cards." width="336" height="776" loading="lazy">
-          </figure>
-          <figure class="ba__shot">
-            <p class="ba__tag mono">After</p>
-            <img src="../assets/nusatravela/home-after.png" alt="Final home screen: current location, search, a promo banner, categories, and 'Near your location' cards for Pulau Bekantan and Pasar Terapung." width="336" height="776" loading="lazy">
-          </figure>
-          <p class="cs-figcap mono ba__cap">Fig. 7: Home. Current location up top, and “Near your location” cards with rating and place.</p>
-        </div>
-      </div>
-      <p class="cs-figcap mono">Screens from the original Behance case study.</p>
-    </section>
-
-    <!-- § 04.3 What shipped -->
-    <section class="cs-block" id="outcome">
-      <div class="cs-block__label reveal">
-        <span class="mono">§ 04.3</span>
-        <h2>What shipped</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <p class="lead">A high-fidelity prototype covering the whole trip, from onboarding to the QR ticket at the gate.</p>
-        <ul class="screens screens--shots mono">
-          <li><img src="../assets/nusatravela/web/shipped/onboarding.jpg" alt="Three onboarding screens over travel photos" width="600" height="600" loading="lazy"><span>Onboarding</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/login.jpg" alt="Login and sign-up screens on two phones" width="600" height="600" loading="lazy"><span>Login &amp; sign-up</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/home.jpg" alt="Home with current location, categories and destinations near you" width="600" height="600" loading="lazy"><span>Home: nearby &amp; popular</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/detail.jpg" alt="Pulau Bekantan detail with price and Book" width="600" height="600" loading="lazy"><span>Destination detail</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/booking.jpg" alt="Booking with traveller profile cards and the date" width="600" height="600" loading="lazy"><span>Booking &amp; profiles</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/payment.jpg" alt="Choosing DANA, OVO, ShopeePay or a virtual account" width="600" height="600" loading="lazy"><span>Payment: e-wallet &amp; virtual account</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/processing.jpg" alt="Processing the payment, then the success screen" width="600" height="600" loading="lazy"><span>Processing &amp; success</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/orders.jpg" alt="Ongoing and past orders" width="600" height="600" loading="lazy"><span>Orders: ongoing &amp; history</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/ticket.jpg" alt="The paid ticket with its QR code" width="600" height="600" loading="lazy"><span>Ticket with QR code</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/reviews.jpg" alt="Reviews of a destination, and writing a new one" width="600" height="600" loading="lazy"><span>Reviews</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/wishlist.jpg" alt="Saved destinations with a discount banner" width="600" height="600" loading="lazy"><span>Wishlist</span></li>
-          <li><img src="../assets/nusatravela/web/shipped/profile.jpg" alt="Profile and the help centre FAQ" width="600" height="600" loading="lazy"><span>Profile &amp; help centre</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="cs-wide" aria-label="Final screens">
-      <figure class="plate plate--board reveal">
-        <img src="../assets/nusatravela/web/board-grid.jpg" alt="Eight NusaTravela screens in two rows of phones: home, destination detail, booking, payment method, payment details, payment success, the QR ticket and order history." width="1600" height="1200" loading="lazy">
-        <figcaption class="cs-figcap mono">Fig. 9: The booking flow, from a destination near you to the QR ticket at the gate.</figcaption>
-      </figure>
-      <figure class="plate plate--board reveal">
-        <img src="../assets/nusatravela/web/board-mosaic.jpg" alt="A tilted mosaic of NusaTravela screens: profile, wishlist, reviews, home, help centre, destination detail, new review, order history, ticket, edit profile, payment success and payment method." width="1600" height="1200" loading="lazy">
-        <figcaption class="cs-figcap mono">Fig. 10: The rest of the app: reviews, orders, wishlist, profile and help centre.</figcaption>
-      </figure>
-    </section>
-
-    <section class="cs-block cs-credits">
-      <div class="cs-block__label reveal">
-        <span class="mono">Credits</span>
-        <h2>The team</h2>
-      </div>
-      <div class="cs-block__body reveal">
-        <dl class="credits mono">
-          <div><dt>Andi</dt><dd>UX Lead, UX Researcher</dd></div>
-          <div><dt>Vera</dt><dd>UX Researcher</dd></div>
-          <div><dt>Ande</dt><dd>UI Designer</dd></div>
-          <div><dt>Iwang</dt><dd>UI Designer</dd></div>
-          <div><dt>Rizal</dt><dd>UI Designer</dd></div>
-        </dl>
-      </div>
-    </section>
+   </div>
 
     <a class="nx" href="other.html">
       <span class="nx__txt">
