@@ -14,7 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=20261221d">
-  <link rel="stylesheet" href="qourt.css?v=12">
+  <link rel="stylesheet" href="qourt.css?v=13">
 </head>
 <body>
 
@@ -45,7 +45,11 @@
             <p>Everyone knows who’s up next</p>
             <p>Qourt runs a badminton session from the host’s iPhone: the queue, the courts and the score.</p>
           </div>
-          <img class="q-cover__hand" src="../assets/qourt/hand-phone.webp" alt="A hand holding an iPhone with Qourt open on Wednesday Sesh: two courts and a queue of three players" width="1400" height="1803" fetchpriority="high">
+          <div class="q-cover__hand" data-film>
+            <img src="../assets/qourt/hand-phone.webp" alt="A hand holding an iPhone with Qourt open on Wednesday Sesh: two courts and a queue of three players" width="1400" height="1803" fetchpriority="high">
+            <video src="../assets/qourt/hero-loop.mp4" width="652" height="1416" muted loop playsinline preload="metadata" hidden aria-hidden="true"></video>
+            <button class="film__btn" type="button" hidden aria-label="Pause animation"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path class="is-pause" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="is-play" d="M3 1l10 6-10 6z"/></svg></button>
+          </div>
         </div>
       </div>
       <div class="q-about">
@@ -282,6 +286,7 @@
     </div>
   </footer>
 
+  <script src="film.js?v=1" defer></script>
   <script src="../script.js?v=20261220r" defer></script>
 </body>
 </html>
