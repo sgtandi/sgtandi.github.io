@@ -109,6 +109,25 @@
     vw = innerWidth; vh = innerHeight; unit = vh * 0.55;
     const i = shown; size(); jump(middle + i, 'instant'); draw(); });
 
+  // A cover that has a film plays it while the project is open. The still stays underneath until the film
+  // is really running, and with reduced motion it waits for the play button.
+  const film = (it, on) => {
+    const v = it.querySelector('.mini__vid');
+    if (!v) return;
+    const b = it.querySelector('.mini__play');
+    if (!b.onclick) {
+      b.onclick = () => (v.paused ? v.play().catch(() => {}) : v.pause());
+      const mark = () => { b.classList.toggle('is-paused', v.paused); b.setAttribute('aria-label', v.paused ? 'Play animation' : 'Pause animation'); };
+      v.addEventListener('playing', () => { v.classList.add('is-on'); mark(); });
+      v.addEventListener('pause', mark);
+      mark();
+    }
+    v.hidden = b.hidden = false;
+    if (!on) { v.pause(); return; }
+    v.muted = true;
+    if (!reduce) { v.currentTime = 0; v.play().catch(() => {}); }
+  };
+
   let home = null;
   function open(i) {
     if (sheet.open) return;
@@ -119,11 +138,13 @@
     document.documentElement.classList.add('is-locked');
     sheet.showModal();
     sheet.scrollTop = 0;
+    film(home, true);
     history.replaceState(null, '', `#${home.id}`);
   }
   sheet.querySelector('.sheet__x').addEventListener('click', () => sheet.close());
   sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
   sheet.addEventListener('close', () => {
+    film(home, false);
     document.documentElement.classList.remove('is-locked');
     history.replaceState(null, '', location.pathname + location.search);
     const i = items.indexOf(home);
