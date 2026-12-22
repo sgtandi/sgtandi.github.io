@@ -3,7 +3,7 @@
 .al { --or: #ff5a1f; --or2: #e3361d; --ink: #262626; --grey: #9a948c; --cream: #f7f3ec; --card: #fff; --line: #e9e3d8;
   --r: clamp(16px, 1.6vw, 24px); --R: clamp(22px, 2.6vw, 40px); --pad: clamp(20px, 2.2vw, 32px);
   --f: "Outfit", "Inter Tight", sans-serif; font-family: var(--f); color: var(--ink); font-size: 16px; line-height: 1.55; font-weight: 300; }
-main.case.al { padding: 0 clamp(8px, 1vw, 14px); }
+main.case.al { padding: 20px clamp(8px, 1vw, 14px) 0; }
 .al-w { max-width: 1480px; margin: 0 auto; background: var(--cream); border-radius: var(--R); padding: clamp(8px, 1vw, 14px); }
 .al b { font-weight: 400; color: var(--ink); }
 .al a { color: inherit; }

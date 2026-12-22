@@ -4,7 +4,7 @@
   --r: clamp(14px, 1.4vw, 20px); --R: clamp(20px, 2.4vw, 36px); --pad: clamp(18px, 1.8vw, 28px);
   --f: "Geist", "Inter Tight", sans-serif; --m: "Geist Mono", ui-monospace, monospace;
   font-family: var(--f); color: var(--ink); font-size: 16px; line-height: 1.55; }
-main.case.nt { padding: 0 clamp(8px, 1vw, 14px); }
+main.case.nt { padding: 20px clamp(8px, 1vw, 14px) 0; }
 .nt-w { max-width: 1480px; margin: 0 auto; display: grid; gap: clamp(8px, 1vw, 14px); }
 .nt section { border: 0; }
 .nt a { color: inherit; }
