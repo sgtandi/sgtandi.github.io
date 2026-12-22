@@ -213,3 +213,10 @@ main.case.al { padding: 0 clamp(8px, 1vw, 14px); }
 .al-team img { display: block; width: 100%; height: auto; aspect-ratio: 1080 / 1350; }
 .al-team + .al-cards { margin-top: 10px; }
 @media (max-width: 760px) { .al-team { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } }
+
+/* exhibition photos: cropped from the top, where there is only ceiling */
+.al-expo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: clamp(30px, 3.4vw, 52px) 0 0 clamp(0px, 4.2vw, 64px); }
+.al-expo figure { margin: 0; border-radius: var(--r); overflow: hidden; background: var(--card); }
+.al-expo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 100%; }
+.al-expo figure figcaption { margin: 0; color: #3a3835; padding: 16px 20px 18px; font-size: 15px; line-height: 1.35; }
+@media (max-width: 760px) { .al-expo { grid-template-columns: 1fr; gap: 8px; } }
