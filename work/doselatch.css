@@ -241,3 +241,14 @@
   .d-lang .dp { --w: 40vw; } .d-lang > div { height: 62vw; padding-top: 16px; }
 }
 @media (max-width: 1100px) and (min-width: 761px) { .d-facts > div { grid-column: span 6; } }
+
+/* project photos */
+.d-proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.d-proof figure { margin: 0; border-radius: var(--r); background: var(--tile); overflow: hidden; }
+.d-proof img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.d-proof figcaption { padding: 16px 20px 18px; font-size: 15px; line-height: 1.35; color: var(--ink2); }
+@media (max-width: 760px) {
+  .d-proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .d-proof figure:first-child { grid-column: 1 / -1; }
+  .d-proof figcaption { padding: 12px 14px 14px; font-size: 14px; }
+}
