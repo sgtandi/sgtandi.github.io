@@ -141,9 +141,12 @@
     film(home, true);
     history.replaceState(null, '', `#${home.id}`);
   }
-  sheet.querySelector('.sheet__x').addEventListener('click', () => sheet.close());
-  sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
+  // The close event can arrive late, so stop the film straight away and ignore the event if a project is open again.
+  const shut = () => { film(home, false); sheet.close(); };
+  sheet.querySelector('.sheet__x').addEventListener('click', shut);
+  sheet.addEventListener('click', (e) => { if (e.target === sheet) shut(); });
   sheet.addEventListener('close', () => {
+    if (sheet.open) return;
     film(home, false);
     document.documentElement.classList.remove('is-locked');
     history.replaceState(null, '', location.pathname + location.search);
@@ -157,7 +160,7 @@
   const fromHash = () => {
     const i = items.findIndex((it) => `#${it.id}` === location.hash);
     if (i < 0) return;
-    if (sheet.open) sheet.close();
+    if (sheet.open) shut();
     go(i, 'instant'); draw(); open(i);
   };
   addEventListener('hashchange', fromHash);
