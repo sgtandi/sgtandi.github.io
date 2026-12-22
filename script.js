@@ -19,8 +19,7 @@ if (wave) {
   const base = [...track.children];
   const tocRows = [...document.querySelectorAll('.toc > li')];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const loop = fine && !reduce; // drifting, endless strip; otherwise a plain scrollable row
+  const loop = !reduce; // drifting, endless strip; with reduced motion a plain scrollable row
   if (loop) {
     for (let k = 0; k < 2; k++) base.forEach((c) => {
       const d = c.cloneNode(true);
@@ -47,6 +46,31 @@ if (wave) {
     if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; // leave normal page scrolling alone
     offset += e.deltaX; e.preventDefault();
   }, { passive: false });
+  // Touch: swipe the strip sideways, it glides on and then drifts again. Up and down still scrolls the page.
+  let drag = null, glide = 0, dragged = false;
+  if (loop) {
+    wave.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' || !e.isPrimary) return;
+      drag = { id: e.pointerId, x: e.clientX, x0: e.clientX, t: e.timeStamp }; glide = 0; dragged = false;
+    });
+    wave.addEventListener('pointermove', (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = drag.x - e.clientX, ms = Math.max(1, e.timeStamp - drag.t);
+      if (Math.abs(e.clientX - drag.x0) > 8) dragged = true;
+      offset += dx;
+      glide = glide * 0.6 + (dx / ms) * 0.4;
+      drag.x = e.clientX; drag.t = e.timeStamp;
+    });
+    const drop = (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      if (!dragged || e.timeStamp - drag.t > 80) glide = 0;
+      glide = Math.max(-2.5, Math.min(2.5, glide));
+      drag = null;
+    };
+    ['pointerup', 'pointercancel'].forEach((n) => addEventListener(n, drop));
+    // a swipe that ends on a card isn't a tap on it
+    wave.addEventListener('click', (e) => { if (dragged) { e.preventDefault(); dragged = false; } }, true);
+  }
   // Keyboard: the focused card stops the drift and sits on the crest.
   base.forEach((c, i) => {
     const a = c.querySelector('a');
@@ -64,7 +88,9 @@ if (wave) {
     const dt = Math.min(64, last ? t - last : 16); last = t;
     const vw = wave.clientWidth;
     if (loop) {
-      if (!hover && focusI < 0) offset += dt * 0.035;
+      if (drag) { /* the finger moves it */ }
+      else if (Math.abs(glide) > 0.035) { offset += glide * dt; glide *= Math.exp(-dt / 420); }
+      else if (!hover && focusI < 0) offset += dt * 0.035;
       offset = ((offset % setW) + setW) % setW;
       wave.scrollLeft = 0;
       track.style.transform = `translateX(${-offset}px)`;
@@ -75,7 +101,7 @@ if (wave) {
     else if (target !== null) goal = target;
     else goal = loop ? vw * (0.5 + 0.3 * Math.sin(t / 2800)) : vw / 2;
     crest = crest === null || reduce ? goal : crest + (goal - crest) * Math.min(1, dt / 160);
-    const drop = cardH * 0.5, spread = Math.max(220, vw * 0.16);
+    const drop = loop ? cardH * 0.5 : 0, spread = vw < 760 ? vw * 0.34 : Math.max(220, vw * 0.16);
     let best = -1, bestD = Infinity;
     all.forEach((c, i) => {
       const x = centers[i] - scroll;

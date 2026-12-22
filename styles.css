@@ -422,7 +422,15 @@ main.case { max-width: none; margin: 0; padding: 0 var(--side); }
 .wave.is-native { overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
 .wave.is-native::-webkit-scrollbar { display: none; }
 .wave.is-native .wave__card { scroll-snap-align: center; }
-@media (max-width: 759px) { .wave { --ch: 62vw; padding-top: 48px; } }
+.wave:not(.is-native) { touch-action: pan-y; }
+.wave__card a { -webkit-touch-callout: none; }
+@media (max-width: 759px) {
+  .wave { --ch: 40vw; padding-top: 40px; }
+  .wave__track { gap: 10px; }
+  .wave__n { top: 6px; right: 6px; width: 20px; height: 20px; font-size: 10px; }
+  .wave__meta { overflow: hidden; text-overflow: ellipsis; }
+  .wave__label { max-width: calc(var(--ch) * 4 / 3); }
+}
 
 /* Next project: the end of every case study is one big button to the next one */
 .nx, .case a.nx { position: relative; left: 50%; translate: -50% 0; width: min(1480px, calc(100vw - 2 * clamp(8px, 1vw, 14px))); margin-top: clamp(40px, 5vw, 72px);
