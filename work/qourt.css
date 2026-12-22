@@ -47,13 +47,7 @@ body:has(.q) { --side: max(16px, 5vw); }
 /* the film sits exactly on the phone's screen in hand-phone.webp (1400 x 1803) */
 .q-cover__hand video { position: absolute; left: 39.93%; top: 2%; width: 46.57%; height: 78.48%; object-fit: fill; border-radius: 12.4% / 5.7%; }
 .q-cover__hand video:not(.is-on) { opacity: 0; } /* not display: none, Safari won't start a film it isn't drawing */
-.film__btn { position: absolute; right: 0; bottom: 16px; z-index: 2; width: 44px; height: 44px; border: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(16, 16, 16, .6); color: #fff; cursor: pointer; }
-.q-cover__hand video[hidden], .film__btn[hidden] { display: none; }
-.film__btn:hover { background: #161616; }
-.film__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-.film__btn path { fill: currentColor; }
-.film__btn .is-play, .film__btn.is-paused .is-pause { display: none; }
-.film__btn.is-paused .is-play { display: block; }
+.q-cover__hand video[hidden] { display: none; }
 
 /* about */
 .q-about { display: grid; gap: 32px clamp(32px, 8vw, 140px); margin-top: clamp(40px, 5vw, 76px); }

@@ -52,13 +52,7 @@
 .t-hero { position: relative; }
 .t-hero video { position: absolute; top: calc(var(--w) * .028); left: calc(var(--w) * .028); width: calc(100% - var(--w) * .056); height: auto; aspect-ratio: 1206 / 2622; object-fit: cover; object-position: top; border-radius: 14.8% / 6.8%; }
 .t-hero video:not(.is-on) { opacity: 0; } /* not display: none, Safari won't start a film it isn't drawing */
-.film__btn { position: absolute; right: 16px; bottom: 16px; z-index: 2; width: 44px; height: 44px; border: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(16, 16, 16, .6); color: #fff; cursor: pointer; }
-.t-hero video[hidden], .film__btn[hidden] { display: none; }
-.film__btn:hover { background: #161616; }
-.film__btn:focus-visible { outline: 2px solid #161616; outline-offset: 2px; }
-.film__btn path { fill: currentColor; }
-.film__btn .is-play, .film__btn.is-paused .is-pause { display: none; }
-.film__btn.is-paused .is-play { display: block; }
+.t-hero video[hidden] { display: none; }
 
 .t-icon { display: grid; place-items: center; min-height: clamp(300px, 30vw, 460px); background: radial-gradient(circle at 50% 46%, #fff, var(--tile) 70%); }
 .t-icon img { width: clamp(120px, 13vw, 200px); border-radius: 23%; box-shadow: 0 30px 50px rgba(0, 0, 0, .14); }

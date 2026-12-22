@@ -110,22 +110,16 @@
     const i = shown; size(); jump(middle + i, 'instant'); draw(); });
 
   // A cover that has a film plays it while the project is open. The still stays underneath until the film
-  // is really running, and with reduced motion it waits for the play button.
+  // is really running, and with reduced motion the still is all there is.
   const film = (it, on) => {
     const v = it.querySelector('.mini__vid');
-    if (!v) return;
-    const b = it.querySelector('.mini__play');
-    if (!b.onclick) {
-      b.onclick = () => (v.paused ? v.play().catch(() => {}) : v.pause());
-      const mark = () => { b.classList.toggle('is-paused', v.paused); b.setAttribute('aria-label', v.paused ? 'Play animation' : 'Pause animation'); };
-      v.addEventListener('playing', () => { v.classList.add('is-on'); mark(); });
-      v.addEventListener('pause', mark);
-      mark();
-    }
-    v.hidden = b.hidden = false;
+    if (!v || reduce) return;
+    v.onplaying = () => v.classList.add('is-on');
+    v.hidden = false;
     if (!on) { v.pause(); return; }
     v.muted = true;
-    if (!reduce) { v.currentTime = 0; v.play().catch(() => {}); }
+    v.currentTime = 0;
+    v.play().catch(() => {});
   };
 
   let home = null;
